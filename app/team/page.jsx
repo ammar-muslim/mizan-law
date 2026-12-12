@@ -1,3 +1,4 @@
+import { ar } from '../../lib/num';
 import Link from 'next/link';
 import { team } from '../../lib/data';
 import Contents from '../../components/Contents';
@@ -35,7 +36,7 @@ export default function Team() {
           {team.map((m, i) => (
             <Reveal key={m.slug} delay={i * 40}>
               <Link href={`/team/${m.slug}`} className="group grid items-baseline gap-x-8 gap-y-2 border-b border-ink/15 py-7 transition-colors hover:bg-white/40 sm:grid-cols-12">
-                <span className="font-mono text-[10.5px] text-copper2 sm:col-span-1">{String(i + 1).padStart(2, '0')}</span>
+                <span className="num text-[13px] sm:col-span-1">{ar(i + 1)}</span>
                 <span className="display text-[clamp(1.35rem,2.2vw,1.9rem)] transition-colors group-hover:text-copper sm:col-span-3">{m.name}</span>
                 <span className="text-[13.5px] text-ink/80 sm:col-span-3">{m.role}</span>
                 <span className="text-[13px] text-ink/70 sm:col-span-2">{m.focus}</span>

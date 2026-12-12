@@ -1,4 +1,6 @@
 'use client';
+
+import { ar } from '../lib/num';
 import { useState } from 'react';
 
 const versions = {
@@ -56,7 +58,7 @@ export default function ClauseCompare() {
           <ol className="space-y-3 border-s border-ink/15 ps-5">
             {v.notes.map((n, i) => (
               <li key={n} className="text-[13px] leading-[1.95] text-ink/75">
-                <span className="me-2 font-mono text-[10px] text-copper">{String(i + 1).padStart(2, '0')}</span>
+                <span className="num me-2 text-[12px]">{ar(i + 1)}</span>
                 {n}
               </li>
             ))}

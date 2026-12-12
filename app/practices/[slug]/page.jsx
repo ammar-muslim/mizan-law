@@ -1,3 +1,4 @@
+import { ar } from '../../../lib/num';
 import Link from 'next/link';
 import { practices } from '../../../lib/practices';
 import { team } from '../../../lib/data';
@@ -76,7 +77,7 @@ export default async function Practice({ params }) {
                 {p.actions.map((a, idx) => (
                   <Reveal key={a} delay={idx * 50}>
                     <li className="flex items-baseline gap-6 border-t border-ink/15 py-5 last:border-b">
-                      <span className="font-mono text-[10px] text-copper2">{String(idx + 1).padStart(2, '0')}</span>
+                      <span className="num text-[13px]">{ar(idx + 1)}</span>
                       <span className="text-[16px] leading-[1.85] text-ink/88">{a}</span>
                     </li>
                   </Reveal>
@@ -120,7 +121,7 @@ export default async function Practice({ params }) {
                 <p className="label-ar mb-4">في هذه الصفحة</p>
                 <ol className="space-y-2.5 text-[13px] text-ink/68">
                   {[['intro', 'نظرة عامة'], ['actions', 'ما نفعله'], ['start', 'كيف نبدأ'], ['faq', 'أسئلة يطرحها العملاء']].map(([id, l], n) => (
-                    <li key={id}><a href={`#${id}`} className="flex gap-3 hover:text-copper"><span className="font-mono text-[10px] text-copper2">0{n + 1}</span>{l}</a></li>
+                    <li key={id}><a href={`#${id}`} className="flex gap-3 hover:text-copper"><span className="num text-[12px]">{ar(n + 1)}</span>{l}</a></li>
                   ))}
                 </ol>
               </div>

@@ -26,7 +26,7 @@ export default async function Member({ params }) {
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <h1 className="h1">{m.name}</h1>
-            <p className="mt-4 text-[15px] text-copper">{m.role} · {m.focus}</p>
+            <p className="mt-4 text-[15px] text-copper2">{m.role} · {m.focus}</p>
             <p className="body mt-8 max-w-[60ch]">{m.bio}</p>
           </div>
           <div className="lg:col-span-4 lg:pt-4">

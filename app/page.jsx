@@ -20,7 +20,7 @@ export default function Home() {
             <h1 className="h1">
               <span className="block">مشورة قانونية</span>
               <span className="block">تُبنى على فهم السوق،</span>
-              <span className="block text-copper">لا على حفظ النصوص.</span>
+              <span className="block text-copper2">لا على حفظ النصوص.</span>
             </h1>
           </div>
           <div className="lg:col-span-4 lg:pt-4">
@@ -166,7 +166,7 @@ export default function Home() {
                 </Link>
               </Reveal>
             ))}
-            <p className="border-t border-ink/20 pt-7 text-[12px] text-ink/55">محتوى تعريفي عام، وليس استشارة قانونية.</p>
+            <p className="border-t border-ink/20 pt-7 text-[12px] text-ink/65">محتوى تعريفي عام، وليس استشارة قانونية.</p>
           </div>
         </div>
       </section>

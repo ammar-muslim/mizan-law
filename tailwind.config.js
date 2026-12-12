@@ -7,6 +7,7 @@ module.exports = {
         ink: '#0E1B2A',
         paper: '#F3EFE7',
         copper: '#A8814E',
+        copper2: '#8A6437',
       },
       fontFamily: {
         display: ['"Aref Ruqaa"', '"Noto Naskh Arabic"', 'serif'],

@@ -95,7 +95,7 @@ export default function About() {
               <p className="label mb-2">{o.en}</p>
               <p className="display text-[22px]">{o.city}</p>
               <p className="small mt-2">{o.line}</p>
-              <p className="mt-1 text-[12px] text-ink/55">{o.note}</p>
+              <p className="mt-1 text-[12px] text-ink/65">{o.note}</p>
               <p className="mt-2 text-[12.5px] text-ink/68" dir="ltr">{o.tel}</p>
             </div>
           ))}

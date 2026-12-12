@@ -3,6 +3,7 @@ import { articles } from '../../../lib/data';
 import { site, img } from '../../../lib/site';
 import WhatsApp from '../../../components/WhatsApp';
 import ReadingProgress from '../../../components/ReadingProgress';
+import ClauseCompare from '../../../components/ClauseCompare';
 
 const ART_IMG = { 'penalty-clause': 'desk', 'shareholders-agreement': 'city', 'due-diligence': 'detail-library' };
 
@@ -46,6 +47,7 @@ export default async function Article({ params }) {
                 <div key={s.h}>
                   <h2>{s.h}</h2>
                   <p>{s.p}</p>
+                  {idx === 1 && a.slug === 'penalty-clause' && <ClauseCompare />}
                   {idx === 1 && (
                     <figure className="my-12 -mx-6 sm:-mx-10 lg:mx-0">
                       <div className="aspect-[3/2] w-full overflow-hidden bg-ink/5">

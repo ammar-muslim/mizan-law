@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { articles } from '../../../lib/data';
 import { site, img } from '../../../lib/site';
 import WhatsApp from '../../../components/WhatsApp';
+import ReadingProgress from '../../../components/ReadingProgress';
 
 const ART_IMG = { 'penalty-clause': 'desk', 'shareholders-agreement': 'city', 'due-diligence': 'detail-library' };
 
@@ -19,6 +20,7 @@ export default async function Article({ params }) {
   const more = articles.filter((x) => x.slug !== slug);
   return (
     <>
+      <ReadingProgress />
       <article>
         <header className="shell pt-10">
           <div className="flex items-center gap-3 text-[11.5px] text-ink/60">

@@ -43,7 +43,6 @@ export default function Contact() {
                 </div>
               ))}
             </div>
-            <p className="mt-8 text-[11px] leading-[1.9] text-ink/65">بيانات الترخيص ورقم القيد تُضاف عند التسليم.</p>
           </div>
         </div>
       </section>

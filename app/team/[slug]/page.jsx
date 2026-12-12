@@ -39,7 +39,7 @@ export default async function Member({ params }) {
               ))}
             </dl>
             <div className="mt-6">
-              <p className="label mb-3">التأهيل</p>
+              <p className="label-ar mb-3">التأهيل</p>
               <ul className="space-y-2 text-[13px] text-ink/72">
                 {m.edu.map((e) => <li key={e} className="border-b border-ink/10 pb-2">{e}</li>)}
               </ul>
@@ -64,7 +64,7 @@ export default async function Member({ params }) {
           </div>
           <div className="lg:col-span-5 lg:col-start-8">
             <div className="border border-ink/20 p-7">
-              <p className="label mb-3">Direct</p>
+              <p className="label-ar mb-3">Direct</p>
               <p className="text-[13px] text-ink/80" dir="ltr">{site.phone}</p>
               <p className="mt-1 text-[13px] text-ink/80">{site.email}</p>
               <Link href="/contact" className="btn-solid mt-5 w-full">تواصل بشأن ملف</Link>
@@ -72,7 +72,7 @@ export default async function Member({ params }) {
             </div>
             {authored.length > 0 && (
               <div className="mt-8">
-                <p className="label mb-3">يكتب</p>
+                <p className="label-ar mb-3">يكتب</p>
                 {authored.map((a) => (
                   <Link key={a.slug} href={`/insights/${a.slug}`} className="block border-t border-ink/15 py-3 text-[14px] hover:text-copper">{a.title}</Link>
                 ))}

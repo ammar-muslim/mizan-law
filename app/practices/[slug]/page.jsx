@@ -70,7 +70,7 @@ export default async function Practice({ params }) {
             </figure>
 
             <div id="actions" className="mt-16 scroll-mt-28">
-              <p className="label mb-4">Scope</p>
+              <p className="label-ar mb-4">Scope</p>
               <h2 className="h2 mb-8">ما نفعله</h2>
               <ul>
                 {p.actions.map((a, idx) => (
@@ -85,7 +85,7 @@ export default async function Practice({ params }) {
             </div>
 
             <div id="start" className="mt-16 scroll-mt-28">
-              <p className="label mb-4">Method</p>
+              <p className="label-ar mb-4">Method</p>
               <h2 className="h2 mb-8">كيف نبدأ</h2>
               <div className="grid gap-px bg-ink/15 sm:grid-cols-2">
                 {p.start.map((s, idx) => (
@@ -98,7 +98,7 @@ export default async function Practice({ params }) {
             </div>
 
             <div id="faq" className="mt-16 scroll-mt-28">
-              <p className="label mb-4">Questions</p>
+              <p className="label-ar mb-4">Questions</p>
               <h2 className="h2 mb-8">أسئلة يطرحها العملاء</h2>
               <div className="border-t border-ink/15">
                 {p.faqs.map((f) => (
@@ -117,7 +117,7 @@ export default async function Practice({ params }) {
           <aside className="lg:col-span-4">
             <div className="lg:sticky lg:top-28">
               <div className="border-t border-ink/20 pt-5">
-                <p className="label mb-4">في هذه الصفحة</p>
+                <p className="label-ar mb-4">في هذه الصفحة</p>
                 <ol className="space-y-2.5 text-[13px] text-ink/68">
                   {[['intro', 'نظرة عامة'], ['actions', 'ما نفعله'], ['start', 'كيف نبدأ'], ['faq', 'أسئلة يطرحها العملاء']].map(([id, l], n) => (
                     <li key={id}><a href={`#${id}`} className="flex gap-3 hover:text-copper"><span className="font-mono text-[10px] text-copper2">0{n + 1}</span>{l}</a></li>
@@ -140,7 +140,7 @@ export default async function Practice({ params }) {
       <section className="shell mt-24 border-t border-ink/15 pt-8">
         <Link href={`/practices/${next.slug}`} className="group block">
           <div className="flex w-full items-center justify-between gap-6">
-            <p className="label">المجال التالي</p>
+            <p className="label-ar">المجال التالي</p>
             <span className="text-copper transition-transform duration-300 group-hover:-translate-x-2">←</span>
           </div>
           <p className="h3 mt-5 w-full transition-colors group-hover:text-copper">{next.title}</p>

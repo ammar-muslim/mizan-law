@@ -62,16 +62,16 @@ export default function CasePath() {
       <div className="path-panel" key={i}>
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <p className="label mb-3">المرحلة {s.n} من ٠٥</p>
+            <p className="label-ar mb-3">المرحلة {s.n} من ٠٥</p>
             <p className="display text-[clamp(1.4rem,2.6vw,2.1rem)]">{s.t}</p>
             <p className="body mt-4 max-w-[46ch]">{s.d}</p>
           </div>
           <div className="lg:col-span-3">
-            <p className="label mb-3">ما تستلمه</p>
+            <p className="label-ar mb-3">ما تستلمه</p>
             <p className="text-[14px] leading-[2] text-ink/75">{s.out}</p>
           </div>
           <div className="lg:col-span-3">
-            <p className="label mb-3">المدة المعتادة</p>
+            <p className="label-ar mb-3">المدة المعتادة</p>
             <p className="display text-[19px] text-copper">{s.dur}</p>
             <p className="small mt-2">المدة تختلف بحسب جاهزية الوثائق وطرف النزاع.</p>
           </div>

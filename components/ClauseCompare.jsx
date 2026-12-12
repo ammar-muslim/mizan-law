@@ -32,7 +32,7 @@ export default function ClauseCompare() {
   return (
     <div className="my-14 border border-ink/20 bg-white/40">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-ink/15 px-6 py-4">
-        <p className="label">صياغتان لبند واحد</p>
+        <p className="label-ar">صياغتان لبند واحد</p>
         <div className="flex gap-1">
           {Object.entries(versions).map(([key, val]) => (
             <button
@@ -49,7 +49,7 @@ export default function ClauseCompare() {
         <div className="lg:col-span-7">
           <p className={`text-[15.5px] leading-[2.1] ${k === 'weak' ? 'text-ink/60' : 'text-ink'}`}>{v.text}</p>
           {k === 'weak' && (
-            <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-copper">ما ينقص هذه الصياغة</p>
+            <p className="mt-4 text-[11px] text-copper2">ما ينقص هذه الصياغة</p>
           )}
         </div>
         <div className="lg:col-span-5">

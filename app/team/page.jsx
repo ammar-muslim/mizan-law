@@ -42,7 +42,7 @@ export default function Team() {
                 <span className="text-[11.5px] leading-[1.8] text-ink/65 sm:col-span-2">
                   {m.degree} · {m.langs}
                 </span>
-                <span className="hidden text-end font-mono text-[9.5px] uppercase tracking-[0.14em] text-ink/65 transition-colors group-hover:text-copper sm:col-span-1 sm:block">الملف ←</span>
+                <span className="hidden text-end text-[11px] text-ink/65 transition-colors group-hover:text-copper sm:col-span-1 sm:block">الملف ←</span>
               </Link>
             </Reveal>
           ))}

@@ -81,7 +81,7 @@ export default async function Article({ params }) {
       </article>
 
       <section className="shell mt-24 border-t border-ink/15 pt-10">
-        <p className="label mb-6">اقرأ أيضًا</p>
+        <p className="label-ar mb-6">اقرأ أيضًا</p>
         <div className="grid gap-8 md:grid-cols-2">
           {more.map((m) => (
             <Link key={m.slug} href={`/insights/${m.slug}`} className="group border-t border-ink/20 pt-5">

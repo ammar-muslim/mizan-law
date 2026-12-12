@@ -15,7 +15,7 @@ export default function Footer() {
           </p>
         </div>
         <div className="lg:col-span-3">
-          <p className="mb-5 font-mono text-[9px] uppercase tracking-[0.2em] text-copper">المجالات</p>
+          <p className="mb-5 text-[11.5px] text-copper">المجالات</p>
           <ul className="space-y-2.5 text-[13.5px] text-paper/60">
             {practices.slice(0, 6).map((p) => (
               <li key={p.slug}><Link href={`/practices/${p.slug}`} className="transition-colors hover:text-copper">{p.title}</Link></li>
@@ -24,7 +24,7 @@ export default function Footer() {
           </ul>
         </div>
         <div className="lg:col-span-3">
-          <p className="mb-5 font-mono text-[9px] uppercase tracking-[0.2em] text-copper">المكاتب</p>
+          <p className="mb-5 text-[11.5px] text-copper">المكاتب</p>
           <ul className="space-y-4 text-[13px] text-paper/55">
             {site.offices.map((o) => (
               <li key={o.city}>
@@ -35,7 +35,7 @@ export default function Footer() {
           </ul>
         </div>
         <div className="lg:col-span-2">
-          <p className="mb-5 font-mono text-[9px] uppercase tracking-[0.2em] text-copper">تواصل</p>
+          <p className="mb-5 text-[11.5px] text-copper">تواصل</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
             <li dir="ltr" className="text-right">{site.phone}</li>
             <li>{site.email}</li>
@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-paper/10">
-        <div className="shell flex flex-col gap-3 pb-10 pt-5 text-[11px] sm:py-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell flex flex-col gap-3 pb-28 pt-5 text-[11px] sm:pb-24 sm:pt-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© ٢٠٢٦ {site.legal}</p>
           <p className="flex items-center gap-3">
             <span className="border border-paper/25 px-2 py-0.5 text-paper/60">نموذج تصميمي</span>

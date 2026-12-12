@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 @layer base {
+  .grid > *, .flex > * { min-width: 0; }
+  img { max-width: 100%; }
   html { scroll-behavior: smooth; }
   body { @apply bg-ivory text-ink font-sans antialiased; }
   ::selection { @apply bg-bronze/25; }

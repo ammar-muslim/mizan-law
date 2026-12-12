@@ -3,6 +3,8 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { site } from '../lib/site';
 
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#111111' };
+
 export const metadata = {
   title: { default: `${site.legal} | ${site.tagline}`, template: `%s | ${site.name}` },
   description: 'شركة محاماة سعودية تعمل مع الشركات والمستثمرين والجهات الحكومية في المعاملات والمنازعات والامتثال.',

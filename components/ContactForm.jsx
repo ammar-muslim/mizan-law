@@ -24,8 +24,9 @@ export default function ContactForm() {
         </label>
       </div>
       <label className="block border-b border-ink/25 pb-2 transition-colors focus-within:border-copper">
-        <span className="label-ar mb-2 block">المسألة</span>
-        <select className="w-full bg-transparent text-[15px] text-ink caret-copper outline-none">
+        <span className="label-ar mb-2 flex items-center justify-between">المسألة<span className="text-copper" aria-hidden="true">⌄</span></span>
+        <select className="w-full appearance-none bg-transparent text-[15px] text-ink caret-copper outline-none">
+          <option value="">اختر المجال</option>
           <option>شركات وتجاري</option><option>اندماج واستحواذ</option><option>تحكيم</option><option>تقاضي ومنازعات</option>
           <option>عمل وتوظيف</option><option>عقارات وإنشاءات</option><option>أنظمة وامتثال</option><option>ملكية فكرية</option>
         </select>
@@ -35,7 +36,7 @@ export default function ContactForm() {
         <textarea required rows={4} className="w-full resize-none bg-transparent text-[15px] leading-[2] text-ink caret-copper outline-none placeholder:text-ink/35" placeholder="ما القرار الذي تحتاجه؟" />
       </label>
       <div className="flex flex-wrap items-center gap-6">
-        <button type="submit" className="btn-solid">إرسال الطلب</button>
+        <button type="submit" className="btn-solid w-full sm:w-auto">إرسال الطلب</button>
         <p className="text-[11.5px] text-ink/65">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
       </div>
     </form>

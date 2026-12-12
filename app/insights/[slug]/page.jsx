@@ -45,7 +45,7 @@ export default async function Article({ params }) {
             <p className="lede mb-12 max-w-[60ch]">{a.excerpt}</p>
             <div className="prose max-w-[62ch]">
               {a.body.map((s, idx) => (
-                <div key={s.h}>
+                <div className="sec" key={s.h}>
                   <h2>{s.h}</h2>
                   <p>{s.p}</p>
                   {idx === 1 && a.slug === 'penalty-clause' && <ClauseCompare />}

@@ -40,6 +40,9 @@
   .prose > p { @apply body mb-6; }
   .prose > h2 { @apply h3 mt-14 mb-4; }
   .prose > h3 { @apply h4 mt-10 mb-3; }
+  .prose .sec > h2 { @apply h3 mt-14 mb-4; }
+  .prose .sec > p { @apply body; }
+  .prose .sec:first-child > h2 { margin-top: 0; }
   .prose > blockquote { @apply my-10 border-s-2 border-copper ps-6 text-[19px] leading-[1.9] text-ink/85; }
 }
 

@@ -146,7 +146,7 @@ export default function Home() {
           {team.slice(0, 4).map((m) => (
             <Link key={m.slug} href={`/team/${m.slug}`} className="group">
               <div className="mb-4 grid aspect-[4/5] place-items-center border border-ink/10 bg-ivory2 transition group-hover:border-bronze/60">
-                <span className="font-display text-4xl text-ink/25">{m.initials}</span>
+                <span className="font-display text-4xl text-ink/40">{m.initials}</span>
               </div>
               <h3 className="font-display text-lg group-hover:text-bronze">{m.name}</h3>
               <p className="text-[12.5px] text-slate2">{m.role} · {m.practice}</p>

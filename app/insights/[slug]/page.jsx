@@ -49,7 +49,7 @@ export default async function Article({ params }) {
                   {idx === 1 && (
                     <figure className="my-12 -mx-6 sm:-mx-10 lg:mx-0">
                       <div className="aspect-[3/2] w-full overflow-hidden bg-ink/5">
-                        <img src={img(ART_IMG[a.slug] || 'library')} alt="" className="h-full w-full object-cover" />
+                        <img src={img(ART_IMG[a.slug] || 'library')} alt={a.title} loading="lazy" className="h-full w-full object-cover" />
                       </div>
                       <figcaption className="caption">
                         <span className="text-copper">—</span>

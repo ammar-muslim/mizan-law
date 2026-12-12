@@ -9,6 +9,14 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 export const metadata = {
   title: { default: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, template: `%s — ${site.name}` },
   description: 'شركة محاماة سعودية تعمل مع الشركات والمستثمرين والجهات الحكومية في المعاملات والمنازعات والامتثال. الرياض · جدة · دبي.',
+  openGraph: {
+    type: 'website',
+    locale: 'ar_SA',
+    siteName: site.name,
+    title: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`,
+    description: 'معاملات ومنازعات وامتثال، مع محامٍ مسؤول واحد يعرف ملفك من الداخل.',
+    images: ['https://ammar-muslim.github.io/mizan-law/images/hero.jpg'],
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -20,8 +28,9 @@ export default function RootLayout({ children }) {
         <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
       </head>
       <body>
+        <a href="#main" className="skip-link">تجاوز إلى المحتوى</a>
         <Header />
-        <main>{children}</main>
+        <main id="main">{children}</main>
         <WhatsApp />
         <Footer />
       </body>

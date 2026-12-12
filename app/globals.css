@@ -86,3 +86,7 @@
   .prose > h2 { margin-top: 2.25rem; }
   .body { font-size: 16px; line-height: 2; }
 }
+
+.skip-link { position: fixed; inset-inline-start: 1rem; top: -4rem; z-index: 100; background: #0E1B2A; color: #F3EFE7; padding: .6rem 1rem; font-size: 13px; transition: top .25s; }
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 2px solid #A8814E; outline-offset: 3px; }

@@ -36,7 +36,7 @@ export default function ContactForm() {
       </label>
       <div className="flex flex-wrap items-center gap-6">
         <button type="submit" className="btn-solid">إرسال الطلب</button>
-        <p className="text-[11px] text-ink/40">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
+        <p className="text-[11px] text-ink/55">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
       </div>
     </form>
   );

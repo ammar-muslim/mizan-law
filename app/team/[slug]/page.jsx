@@ -20,7 +20,7 @@ export default async function Member({ params }) {
   return (
     <>
       <section className="shell pt-10">
-        <div className="flex items-center gap-3 text-[11.5px] text-ink/45">
+        <div className="flex items-center gap-3 text-[11.5px] text-ink/60">
           <Link href="/team" className="hover:text-copper">الفريق</Link><span className="text-ink/20">/</span><span>{m.name}</span>
         </div>
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
@@ -33,14 +33,14 @@ export default async function Member({ params }) {
             <dl className="border-t border-ink/20">
               {[['درجة الترافع', m.degree], ['الخبرة', m.years], ['اللغات', m.langs]].map(([k, v]) => (
                 <div key={k} className="flex items-baseline justify-between border-b border-ink/15 py-3">
-                  <dt className="text-[11.5px] text-ink/45">{k}</dt>
+                  <dt className="text-[11.5px] text-ink/60">{k}</dt>
                   <dd className="text-[13.5px]">{v}</dd>
                 </div>
               ))}
             </dl>
             <div className="mt-6">
               <p className="label mb-3">التأهيل</p>
-              <ul className="space-y-2 text-[13px] text-ink/60">
+              <ul className="space-y-2 text-[13px] text-ink/72">
                 {m.edu.map((e) => <li key={e} className="border-b border-ink/10 pb-2">{e}</li>)}
               </ul>
             </div>
@@ -57,7 +57,7 @@ export default async function Member({ params }) {
               {related.length ? related.map((p) => (
                 <Link key={p.slug} href={`/practices/${p.slug}`} className="group flex items-baseline justify-between gap-4 border-b border-ink/15 py-4">
                   <span className="display text-[18px] transition-colors group-hover:text-copper">{p.title}</span>
-                  <span className="font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/35">{p.en}</span>
+                  <span className="font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/50">{p.en}</span>
                 </Link>
               )) : <p className="small py-4">تُحدد المجالات بحسب التكليف.</p>}
             </div>
@@ -65,8 +65,8 @@ export default async function Member({ params }) {
           <div className="lg:col-span-5 lg:col-start-8">
             <div className="border border-ink/20 p-7">
               <p className="label mb-3">Direct</p>
-              <p className="text-[13px] text-ink/70" dir="ltr">{site.phone}</p>
-              <p className="mt-1 text-[13px] text-ink/70">{site.email}</p>
+              <p className="text-[13px] text-ink/80" dir="ltr">{site.phone}</p>
+              <p className="mt-1 text-[13px] text-ink/80">{site.email}</p>
               <Link href="/contact" className="btn-solid mt-5 w-full">تواصل بشأن ملف</Link>
               <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
             </div>

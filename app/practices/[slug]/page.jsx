@@ -23,7 +23,7 @@ export default async function Practice({ params }) {
   return (
     <>
       <section className="shell pt-10">
-        <div className="flex items-center gap-3 text-[11.5px] text-ink/45">
+        <div className="flex items-center gap-3 text-[11.5px] text-ink/60">
           <Link href="/practices" className="hover:text-copper">المجالات</Link>
           <span className="text-ink/20">/</span>
           <span>{p.en}</span>
@@ -77,7 +77,7 @@ export default async function Practice({ params }) {
                   <Reveal key={a} delay={idx * 50}>
                     <li className="flex items-baseline gap-6 border-t border-ink/15 py-5 last:border-b">
                       <span className="font-mono text-[10px] text-copper/70">{String(idx + 1).padStart(2, '0')}</span>
-                      <span className="text-[16px] leading-[1.85] text-ink/80">{a}</span>
+                      <span className="text-[16px] leading-[1.85] text-ink/88">{a}</span>
                     </li>
                   </Reveal>
                 ))}
@@ -91,7 +91,7 @@ export default async function Practice({ params }) {
                 {p.start.map((s, idx) => (
                   <div key={s} className="bg-paper p-7">
                     <span className="num text-[13px]">٠{idx + 1}</span>
-                    <p className="mt-3 text-[15px] leading-[1.9] text-ink/80">{s}</p>
+                    <p className="mt-3 text-[15px] leading-[1.9] text-ink/88">{s}</p>
                   </div>
                 ))}
               </div>
@@ -107,7 +107,7 @@ export default async function Practice({ params }) {
                       <span className="display text-[19px] leading-[1.6]">{f.q}</span>
                       <span className="mt-1 text-copper transition group-open:rotate-45" aria-hidden>+</span>
                     </summary>
-                    <p className="mt-3 max-w-[62ch] text-[15px] leading-[2] text-ink/70">{f.a}</p>
+                    <p className="mt-3 max-w-[62ch] text-[15px] leading-[2] text-ink/80">{f.a}</p>
                   </details>
                 ))}
               </div>
@@ -118,7 +118,7 @@ export default async function Practice({ params }) {
             <div className="lg:sticky lg:top-28">
               <div className="border-t border-ink/20 pt-5">
                 <p className="label mb-4">في هذه الصفحة</p>
-                <ol className="space-y-2.5 text-[13px] text-ink/55">
+                <ol className="space-y-2.5 text-[13px] text-ink/68">
                   {[['intro', 'نظرة عامة'], ['actions', 'ما نفعله'], ['start', 'كيف نبدأ'], ['faq', 'أسئلة يطرحها العملاء']].map(([id, l], n) => (
                     <li key={id}><a href={`#${id}`} className="flex gap-3 hover:text-copper"><span className="font-mono text-[10px] text-copper/60">0{n + 1}</span>{l}</a></li>
                   ))}
@@ -128,7 +128,7 @@ export default async function Practice({ params }) {
                 <p className="label mb-3">Contact</p>
                 <p className="display text-[19px]">{p.lead}</p>
                 <p className="small mt-1">{site.hours}</p>
-                <p className="mt-3 text-[13px] text-ink/70" dir="ltr">{site.phone}</p>
+                <p className="mt-3 text-[13px] text-ink/80" dir="ltr">{site.phone}</p>
                 <Link href="/contact" className="btn-solid mt-5 w-full">اطلب استشارة</Link>
                 <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
               </div>

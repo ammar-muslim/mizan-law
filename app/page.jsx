@@ -3,18 +3,19 @@ import { img, site } from '../lib/site';
 import { practices } from '../lib/practices';
 import { articles, stats } from '../lib/data';
 import PracticeIndex from '../components/PracticeIndex';
+import CasePath from '../components/CasePath';
 import Reveal from '../components/Reveal';
 import WhatsApp from '../components/WhatsApp';
 
 export default function Home() {
   return (
     <>
-      <section className="shell pt-12 lg:pt-16">
+      <section className="shell pt-10 lg:pt-12">
         <div className="flex items-baseline justify-between">
           <p className="label">Legal Counsel — Riyadh · Jeddah · Dubai</p>
           <p className="label-ar hidden sm:block">منذ ١٩٩٨</p>
         </div>
-        <div className="mt-10 grid gap-12 lg:grid-cols-12">
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <h1 className="h1">
               <span className="block">مشورة قانونية</span>
@@ -61,7 +62,7 @@ export default function Home() {
                 <Link key={x.n} href={x.h} className="group border-t border-ink/20 pt-4">
                   <span className="num block text-[15px]">{x.n}</span>
                   <span className="mt-3 block display text-[19px] transition-colors group-hover:text-copper">{x.t}</span>
-                  <span className="mt-2 block text-[12.5px] leading-[1.9] text-ink/50">{x.d}</span>
+                  <span className="mt-2 block text-[12.5px] leading-[1.9] text-ink/65">{x.d}</span>
                 </Link>
               ))}
             </div>
@@ -75,7 +76,7 @@ export default function Home() {
             <Reveal>
               <p className="h2">
                 المكتب ليس مجموعة نصوص.
-                <span className="block text-ink/35">هو طريقة في قراءة الملف.</span>
+                <span className="block text-ink/50">هو طريقة في قراءة الملف.</span>
               </p>
             </Reveal>
           </div>
@@ -115,7 +116,7 @@ export default function Home() {
               <p className="label mb-4">Index of Practice</p>
               <h2 className="h2">فهرس المجالات</h2>
             </div>
-            <p className="hidden max-w-[18rem] text-[12.5px] leading-[1.9] text-ink/50 sm:block">
+            <p className="hidden max-w-[18rem] text-[12.5px] leading-[1.9] text-ink/65 sm:block">
               ثمانية مجالات مرتبة كما تُقرأ في فهرس كتاب: الرقم، ثم العنوان، ثم ما يميزه.
             </p>
           </div>
@@ -128,7 +129,7 @@ export default function Home() {
           {stats.map((s) => (
             <div key={s.l} className="px-1">
               <p className="num text-[44px] leading-none">{s.k}</p>
-              <p className="mt-3 text-[12px] text-ink/50">{s.l}</p>
+              <p className="mt-3 text-[12px] text-ink/65">{s.l}</p>
             </div>
           ))}
         </div>
@@ -165,9 +166,22 @@ export default function Home() {
                 </Link>
               </Reveal>
             ))}
-            <p className="border-t border-ink/20 pt-7 text-[12px] text-ink/40">محتوى تعريفي عام، وليس استشارة قانونية.</p>
+            <p className="border-t border-ink/20 pt-7 text-[12px] text-ink/55">محتوى تعريفي عام، وليس استشارة قانونية.</p>
           </div>
         </div>
+      </section>
+
+      <section className="shell mt-24">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-6 border-b border-ink/15 pb-6">
+          <div>
+            <p className="label mb-4">The File Path</p>
+            <h2 className="h2">مسار الملف</h2>
+          </div>
+          <p className="max-w-[20rem] text-[13px] leading-[2] text-ink/65">
+            من أول قراءة إلى الإقفال. اضغط على أي مرحلة لترى ما يحدث فيها وما تستلمه في نهايتها.
+          </p>
+        </div>
+        <CasePath />
       </section>
 
       <section className="shell mt-24">
@@ -177,7 +191,7 @@ export default function Home() {
               <p className="label mb-2">{o.en}</p>
               <p className="display text-[22px]">{o.city}</p>
               <p className="small mt-2">{o.line}</p>
-              <p className="mt-2 text-[12.5px] text-ink/45" dir="ltr">{o.tel}</p>
+              <p className="mt-2 text-[12.5px] text-ink/60" dir="ltr">{o.tel}</p>
             </div>
           ))}
         </div>

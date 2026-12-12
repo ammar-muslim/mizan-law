@@ -26,7 +26,7 @@ export default function TeamGrid() {
             <button
               key={r}
               onClick={() => setRole(r)}
-              className={`border px-3 py-1.5 text-[12px] transition ${role === r ? 'border-bronze bg-bronze text-white' : 'border-ink/15 text-ink/60 hover:border-ink/40'}`}
+              className={`border px-3 py-1.5 text-[12px] transition ${role === r ? 'border-bronze bg-bronze text-white' : 'border-ink/15 text-ink/72 hover:border-ink/40'}`}
             >{r}</button>
           ))}
         </div>
@@ -36,11 +36,11 @@ export default function TeamGrid() {
         {list.map((m) => (
           <Link key={m.slug} href={`/team/${m.slug}`} className="group">
             <div className="mb-4 grid aspect-[4/5] place-items-center border border-ink/10 bg-ivory2 transition group-hover:border-bronze/60">
-              <span className="font-display text-4xl text-ink/40">{m.initials}</span>
+              <span className="font-display text-4xl text-ink/55">{m.initials}</span>
             </div>
             <h3 className="font-display text-lg group-hover:text-bronze">{m.name}</h3>
             <p className="text-[12.5px] text-slate2">{m.role}</p>
-            <p className="mt-1 text-[11.5px] text-ink/45">{m.practice}</p>
+            <p className="mt-1 text-[11.5px] text-ink/60">{m.practice}</p>
           </Link>
         ))}
       </div>

@@ -21,7 +21,7 @@ export default function Logo({ className = '', markSize = 30, showEn = true }) {
       <span className="text-copper"><Mark size={markSize} /></span>
       <span className="leading-none">
         <span className="block display text-[25px] leading-none">ميزان وشركاه</span>
-        {showEn && <span className="mt-1 block font-mono text-[8px] uppercase tracking-[0.26em] text-ink/40">Mizan &amp; Partners</span>}
+        {showEn && <span className="mt-1 block font-mono text-[8px] uppercase tracking-[0.26em] text-ink/55">Mizan &amp; Partners</span>}
       </span>
     </Link>
   );

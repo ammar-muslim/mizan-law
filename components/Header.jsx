@@ -24,8 +24,8 @@ export default function Header() {
     <header className={`sticky top-0 z-50 bg-paper/95 backdrop-blur transition-all duration-500 ${tight ? 'shadow-[0_1px_0_rgba(14,27,42,.14)]' : ''}`}>
       <div className="hidden border-b border-ink/10 md:block">
         <div className="shell flex h-9 items-center justify-between">
-          <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/45">Riyadh · Jeddah · Dubai · Since 1998</p>
-          <div className="flex items-center gap-6 text-[11px] text-ink/50">
+          <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">Riyadh · Jeddah · Dubai · Since 1998</p>
+          <div className="flex items-center gap-6 text-[11px] text-ink/65">
             <span>{site.hours}</span>
             <span className="h-3 w-px bg-ink/15" />
             <a href={`tel:${site.phoneHref}`} dir="ltr" className="hover:text-copper">{site.phone}</a>
@@ -36,7 +36,7 @@ export default function Header() {
         <Logo markSize={tight ? 26 : 30} />
         <nav className="hidden items-center gap-9 lg:flex">
           {nav.map((n) => (
-            <Link key={n.href} href={n.href} className="group relative text-[13.5px] text-ink/70 transition-colors hover:text-ink">
+            <Link key={n.href} href={n.href} className="group relative text-[13.5px] text-ink/80 transition-colors hover:text-ink">
               {n.label}
               <span className="absolute -bottom-1 start-0 h-px w-0 bg-copper transition-all duration-300 group-hover:w-full" />
             </Link>

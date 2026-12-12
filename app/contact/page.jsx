@@ -27,10 +27,10 @@ export default function Contact() {
           <div className="lg:col-span-4 lg:col-start-9">
             <div className="border-t border-ink/20 pt-5">
               <p className="label mb-4">Direct</p>
-              <ul className="space-y-4 text-[13.5px] text-ink/70">
-                <li><span className="block text-[11px] text-ink/40">الهاتف</span><span dir="ltr">{site.phone}</span></li>
-                <li><span className="block text-[11px] text-ink/40">البريد</span>{site.email}</li>
-                <li><span className="block text-[11px] text-ink/40">الساعات</span>{site.hours}</li>
+              <ul className="space-y-4 text-[13.5px] text-ink/80">
+                <li><span className="block text-[11px] text-ink/55">الهاتف</span><span dir="ltr">{site.phone}</span></li>
+                <li><span className="block text-[11px] text-ink/55">البريد</span>{site.email}</li>
+                <li><span className="block text-[11px] text-ink/55">الساعات</span>{site.hours}</li>
               </ul>
               <div className="mt-6"><WhatsApp variant="inline" /></div>
             </div>
@@ -38,12 +38,12 @@ export default function Contact() {
               <p className="label mb-4">Offices</p>
               {site.offices.map((o) => (
                 <div key={o.city} className="mb-4">
-                  <p className="text-[13.5px]">{o.city} <span className="text-[11px] text-ink/40">— {o.note}</span></p>
-                  <p className="text-[12px] text-ink/50">{o.line}</p>
+                  <p className="text-[13.5px]">{o.city} <span className="text-[11px] text-ink/55">— {o.note}</span></p>
+                  <p className="text-[12px] text-ink/65">{o.line}</p>
                 </div>
               ))}
             </div>
-            <p className="mt-8 text-[11px] leading-[1.9] text-ink/40">بيانات الترخيص ورقم القيد تُضاف عند التسليم.</p>
+            <p className="mt-8 text-[11px] leading-[1.9] text-ink/55">بيانات الترخيص ورقم القيد تُضاف عند التسليم.</p>
           </div>
         </div>
       </section>

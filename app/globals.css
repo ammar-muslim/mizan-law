@@ -14,8 +14,8 @@
 @layer components {
   .shell { @apply mx-auto w-full max-w-shell px-6 sm:px-10 lg:px-14; }
   .rule { @apply h-px w-full bg-ink/15; }
-  .label { @apply font-mono text-[10px] uppercase; letter-spacing: 0.18em; color: #0E1B2A99; }
-  .label-ar { @apply text-[11.5px] text-ink/50; }
+  .label { @apply font-mono text-[10.5px] uppercase; letter-spacing: 0.16em; color: #0E1B2AB8; }
+  .label-ar { @apply text-[12px] text-ink/70; }
 
   .display { @apply font-display; line-height: 1.28; letter-spacing: 0; }
   .h1 { @apply display text-[clamp(2.6rem,6.2vw,5.4rem)]; }
@@ -25,7 +25,7 @@
 
   .lede { @apply text-[clamp(1.05rem,1.35vw,1.3rem)] text-ink/75; line-height: 1.95; }
   .body { @apply text-[16.5px] text-ink/80; line-height: 2.05; }
-  .small { @apply text-[13.5px] text-ink/55; line-height: 1.9; }
+  .small { @apply text-[13.5px] text-ink/70; line-height: 1.9; }
 
   .btn { @apply inline-flex items-center justify-center gap-3 border border-ink px-7 py-3.5 text-[13px] transition-colors duration-300; }
   .btn-solid { @apply btn bg-ink text-paper hover:bg-copper hover:border-copper; }
@@ -35,7 +35,7 @@
   .num { @apply font-display text-copper; line-height: 1; }
   .hair-t { @apply border-t border-ink/15; }
   .hair-b { @apply border-b border-ink/15; }
-  .caption { @apply mt-3 flex items-start gap-2 font-mono text-[10.5px] uppercase; letter-spacing: 0.14em; color: #0E1B2A66; }
+  .caption { @apply mt-3 flex items-start gap-2 font-mono text-[10.5px] uppercase; letter-spacing: 0.14em; color: #0E1B2A9E; }
   .prose > p { @apply body mb-6; }
   .prose > h2 { @apply h3 mt-14 mb-4; }
   .prose > h3 { @apply h4 mt-10 mb-3; }
@@ -59,3 +59,20 @@
 .idx-row:hover .idx-n { opacity: 1; }
 .idx-sub { display: block; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .5s ease, opacity .4s ease; }
 .idx-row:hover .idx-sub { max-height: 5rem; opacity: 1; }
+
+/* signature: file path */
+.path-rail { position: relative; }
+.path-track { position: absolute; top: 13px; left: 0; right: 0; height: 1px; background: rgba(14,27,42,.18); }
+.path-fill { position: absolute; inset-inline-start: 0; top: 0; height: 1px; background: #A8814E; transition: width .55s cubic-bezier(.2,.7,.2,1); }
+.path-steps { display: flex; gap: .25rem; overflow-x: auto; scrollbar-width: none; }
+.path-steps::-webkit-scrollbar { display: none; }
+.path-step { flex: 1 0 auto; min-width: 7.5rem; padding-top: 1.9rem; text-align: start; position: relative; }
+.path-num { display: block; font-family: var(--font-display); font-size: 15px; color: rgba(14,27,42,.45); transition: color .3s; }
+.path-step::before { content: ''; position: absolute; top: 9px; inset-inline-start: 0; width: 9px; height: 9px; border: 1px solid rgba(14,27,42,.35); background: #F3EFE7; border-radius: 50%; transition: all .35s; }
+.path-step.is-past::before, .path-step.is-on::before { background: #A8814E; border-color: #A8814E; }
+.path-step.is-on::before { box-shadow: 0 0 0 4px rgba(168,129,78,.18); }
+.path-title { display: block; margin-top: .35rem; font-size: 14px; color: rgba(14,27,42,.62); transition: color .3s; }
+.path-step.is-on .path-title, .path-step:hover .path-title { color: #0E1B2A; }
+.path-step.is-on .path-num { color: #A8814E; }
+.path-panel { margin-top: 2.5rem; border-top: 1px solid rgba(14,27,42,.18); padding-top: 2rem; animation: pathIn .5s ease both; }
+@keyframes pathIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

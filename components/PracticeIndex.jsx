@@ -14,10 +14,10 @@ export default function PracticeIndex({ items = practices }) {
               <span className="idx-dots hidden sm:block" aria-hidden />
             </span>
             <span className="idx-sub">
-              <span className="mt-2 block max-w-2xl text-[12.5px] leading-[1.9] text-ink/50">{p.tagline}</span>
+              <span className="mt-2 block max-w-2xl text-[12.5px] leading-[1.9] text-ink/65">{p.tagline}</span>
             </span>
           </span>
-          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/35 sm:block">{p.en}</span>
+          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/50 sm:block">{p.en}</span>
         </Link>
       ))}
     </div>

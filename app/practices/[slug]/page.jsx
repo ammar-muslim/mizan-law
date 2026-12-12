@@ -129,7 +129,7 @@ export default async function Practice({ params }) {
                 <p className="label mb-3">Contact</p>
                 <p className="display text-[19px]">{p.lead}</p>
                 <p className="small mt-1">{site.hours}</p>
-                <p className="mt-3 text-[13px] text-ink/80" dir="ltr">{site.phone}</p>
+                <p className="mt-3 text-[13px] text-ink/80" dir="ltr">{site.email}</p>
                 <Link href="/contact" className="btn-solid mt-5 w-full">اطلب استشارة</Link>
                 <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
               </div>

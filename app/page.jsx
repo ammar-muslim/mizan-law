@@ -191,7 +191,7 @@ export default function Home() {
               <p className="label mb-2">{o.en}</p>
               <p className="display text-[22px]">{o.city}</p>
               <p className="small mt-2">{o.line}</p>
-              <p className="mt-2 text-[12.5px] text-ink/60" dir="ltr">{o.tel}</p>
+              
             </div>
           ))}
         </div>

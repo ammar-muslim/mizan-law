@@ -65,7 +65,7 @@ export default async function Member({ params }) {
           <div className="lg:col-span-5 lg:col-start-8">
             <div className="border border-ink/20 p-7">
               <p className="label-ar mb-3">Direct</p>
-              <p className="text-[13px] text-ink/80" dir="ltr">{site.phone}</p>
+              <p className="text-[13px] text-ink/80" dir="ltr">{site.email}</p>
               <p className="mt-1 text-[13px] text-ink/80">{site.email}</p>
               <Link href="/contact" className="btn-solid mt-5 w-full">تواصل بشأن ملف</Link>
               <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>

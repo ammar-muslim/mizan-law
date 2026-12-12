@@ -37,7 +37,6 @@ export default function Footer() {
         <div className="lg:col-span-2">
           <p className="mb-5 text-[11.5px] text-copper">تواصل</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
-            <li dir="ltr" className="text-right">{site.phone}</li>
             <li>{site.email}</li>
             <li><Link href="/contact" className="text-copper">نموذج التواصل</Link></li>
           </ul>

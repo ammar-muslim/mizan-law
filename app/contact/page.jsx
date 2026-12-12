@@ -28,7 +28,6 @@ export default function Contact() {
             <div className="border-t border-ink/20 pt-5">
               <p className="label mb-4">Direct</p>
               <ul className="space-y-4 text-[13.5px] text-ink/80">
-                <li><span className="block text-[11px] text-ink/65">الهاتف</span><span dir="ltr">{site.phone}</span></li>
                 <li><span className="block text-[11px] text-ink/65">البريد</span>{site.email}</li>
                 <li><span className="block text-[11px] text-ink/65">الساعات</span>{site.hours}</li>
               </ul>

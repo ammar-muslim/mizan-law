@@ -7,7 +7,7 @@ export default function ContactForm() {
     return (
       <div className="border border-ink/20 p-10">
         <p className="display text-[24px] mb-3">وصلنا طلبك.</p>
-        <p className="small">في الموقع الفعلي يصلك رد من محامٍ مسؤول خلال يوم عمل. هذا نموذج تصميمي، ولم تُرسل البيانات إلى أي جهة.</p>
+        <p className="small">هذا نموذج تصميمي ولا يرسل شيئًا. لا تكتب تفاصيل قضية حقيقية في أي حقل.</p>
       </div>
     );
   }

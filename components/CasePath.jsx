@@ -62,7 +62,7 @@ export default function CasePath() {
       <div className="path-panel" key={i}>
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <p className="label mb-3">Stage {s.n}</p>
+            <p className="label mb-3">المرحلة {s.n} من ٠٥</p>
             <p className="display text-[clamp(1.4rem,2.6vw,2.1rem)]">{s.t}</p>
             <p className="body mt-4 max-w-[46ch]">{s.d}</p>
           </div>

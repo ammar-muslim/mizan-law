@@ -66,12 +66,12 @@
 .path-fill { position: absolute; inset-inline-start: 0; top: 0; height: 1px; background: #A8814E; transition: width .55s cubic-bezier(.2,.7,.2,1); }
 .path-steps { display: flex; gap: .25rem; overflow-x: auto; scrollbar-width: none; }
 .path-steps::-webkit-scrollbar { display: none; }
-.path-step { flex: 1 0 auto; min-width: 7.5rem; padding-top: 1.9rem; text-align: start; position: relative; }
-.path-num { display: block; font-family: var(--font-display); font-size: 15px; color: rgba(14,27,42,.45); transition: color .3s; }
+.path-step { flex: 1 0 auto; min-width: 8rem; padding-top: 2.1rem; text-align: start; position: relative; }
+.path-num { display: block; font-family: var(--font-display); font-size: 18px; color: rgba(14,27,42,.45); transition: color .3s; }
 .path-step::before { content: ''; position: absolute; top: 9px; inset-inline-start: 0; width: 9px; height: 9px; border: 1px solid rgba(14,27,42,.35); background: #F3EFE7; border-radius: 50%; transition: all .35s; }
 .path-step.is-past::before, .path-step.is-on::before { background: #A8814E; border-color: #A8814E; }
 .path-step.is-on::before { box-shadow: 0 0 0 4px rgba(168,129,78,.18); }
-.path-title { display: block; margin-top: .35rem; font-size: 14px; color: rgba(14,27,42,.62); transition: color .3s; }
+.path-title { display: block; margin-top: .4rem; font-size: 14.5px; color: rgba(14,27,42,.62); transition: color .3s; }
 .path-step.is-on .path-title, .path-step:hover .path-title { color: #0E1B2A; }
 .path-step.is-on .path-num { color: #A8814E; }
 .path-panel { margin-top: 2.5rem; border-top: 1px solid rgba(14,27,42,.18); padding-top: 2rem; animation: pathIn .5s ease both; }

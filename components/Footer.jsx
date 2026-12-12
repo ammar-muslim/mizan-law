@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-paper/10">
-        <div className="shell flex flex-col gap-3 py-5 text-[11px] text-paper/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell flex flex-col gap-3 pb-24 pt-5 text-[11px] sm:py-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© ٢٠٢٦ {site.legal}</p>
           <p className="flex items-center gap-3">
             <span className="border border-paper/25 px-2 py-0.5 text-paper/60">نموذج تصميمي</span>

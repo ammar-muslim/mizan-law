@@ -138,12 +138,12 @@ export default async function Practice({ params }) {
       </section>
 
       <section className="shell mt-24 border-t border-ink/15 pt-8">
-        <Link href={`/practices/${next.slug}`} className="group flex items-end justify-between gap-6">
-          <div>
-            <p className="label mb-3">Next</p>
-            <p className="h3 transition-colors group-hover:text-copper">{next.title}</p>
+        <Link href={`/practices/${next.slug}`} className="group block">
+          <div className="flex w-full items-center justify-between gap-6">
+            <p className="label">المجال التالي</p>
+            <span className="text-copper transition-transform duration-300 group-hover:-translate-x-2">←</span>
           </div>
-          <span className="text-copper">←</span>
+          <p className="h3 mt-5 w-full transition-colors group-hover:text-copper">{next.title}</p>
         </Link>
       </section>
     </>

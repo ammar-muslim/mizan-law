@@ -42,7 +42,7 @@ export default async function Practice({ params }) {
             </div>
           </div>
         </div>
-        <div className="mt-12">
+        <div className="mt-12 lg:hidden">
           <Contents items={[
             { id: 'intro', label: 'نظرة عامة' },
             { id: 'actions', label: 'ما نفعله' },

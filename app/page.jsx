@@ -109,7 +109,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mt-24 border-y border-ink/15 bg-white/40">
+      <section id="index" className="mt-24 border-y border-ink/15 bg-white/40">
         <div className="shell py-16 lg:py-20">
           <div className="mb-12 flex items-end justify-between gap-6">
             <div>
@@ -171,7 +171,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="shell mt-24">
+      <section id="path" className="shell mt-24 scroll-mt-24">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-6 border-b border-ink/15 pb-6">
           <div>
             <p className="label mb-4">The File Path</p>

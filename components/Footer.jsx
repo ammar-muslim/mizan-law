@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="shell grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3 text-copper"><Mark size={34} /><p className="display text-[32px] leading-none text-paper">{site.name}</p></div>
-          <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.24em] text-paper/40">Mizan &amp; Partners · Since {site.founded}</p>
+          <p dir="ltr" className="mt-3 text-start font-mono text-[9px] uppercase tracking-[0.24em] text-paper/40">Mizan &amp; Partners · Since {site.founded}</p>
           <p className="mt-6 max-w-xs text-[13.5px] leading-[2] text-paper/55">
             {site.legal}. نعمل مع الشركات والمستثمرين والجهات الحكومية في المعاملات والمنازعات والامتثال.
           </p>

@@ -10,11 +10,11 @@ export const metadata = { title: 'عن المكتب' };
 export default function About() {
   return (
     <>
-      <section className="shell pt-12 lg:pt-16">
+      <section className="shell pt-10 lg:pt-12">
         <p className="label">The Firm</p>
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            <h1 className="h1">
+            <h1 className="h1 text-[clamp(2rem,4.3vw,3.7rem)] leading-[1.42]">
               <span className="block">مكتب صغير بما يكفي</span>
               <span className="block">ليعرف ملفك، وكبير بما يكفي</span>
               <span className="block text-copper">ليحمله.</span>

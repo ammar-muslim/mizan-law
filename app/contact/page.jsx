@@ -19,7 +19,7 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="shell mt-16">
+      <section className="shell mt-10 lg:mt-12">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <ContactForm />

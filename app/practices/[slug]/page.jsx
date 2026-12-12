@@ -22,19 +22,19 @@ export default async function Practice({ params }) {
   const next = practices[(i + 1) % practices.length];
   return (
     <>
-      <section className="shell pt-10">
+      <section className="shell pt-8 lg:pt-10">
         <div className="flex items-center gap-3 text-[11.5px] text-ink/60">
           <Link href="/practices" className="hover:text-copper">المجالات</Link>
           <span className="text-ink/20">/</span>
           <span>{p.en}</span>
         </div>
-        <div className="mt-8 grid gap-10 lg:grid-cols-12">
+        <div className="mt-6 grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <p className="num mb-4 text-[15px]">{p.no}</p>
             <h1 className="h1">{p.title}</h1>
             <p className="lede mt-6 max-w-2xl">{p.tagline}</p>
           </div>
-          <div className="lg:col-span-4 lg:pt-16">
+          <div className="lg:col-span-4 lg:pt-10">
             <div className="border-t border-ink/20 pt-4">
               <p className="label mb-2">Responsible Partner</p>
               <p className="display text-[19px]">{p.lead}</p>

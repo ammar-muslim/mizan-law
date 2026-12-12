@@ -76,3 +76,13 @@
 .path-step.is-on .path-num { color: #A8814E; }
 .path-panel { margin-top: 2.5rem; border-top: 1px solid rgba(14,27,42,.18); padding-top: 2rem; animation: pathIn .5s ease both; }
 @keyframes pathIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 640px) {
+  .path-track { display: none; }
+  .path-steps { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem 1rem; overflow: visible; }
+  .path-step { min-width: 0; padding-top: 1.7rem; }
+  .path-step::before { top: 6px; }
+  .path-panel { margin-top: 1.75rem; }
+  .prose > h2 { margin-top: 2.25rem; }
+  .body { font-size: 16px; line-height: 2; }
+}

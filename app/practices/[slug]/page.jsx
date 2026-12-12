@@ -1,96 +1,150 @@
 import Link from 'next/link';
-import { practices, team, articles } from '../../../lib/data';
-import { site } from '../../../lib/site';
+import { practices } from '../../../lib/practices';
+import { team } from '../../../lib/data';
+import { site, img } from '../../../lib/site';
+import Contents from '../../../components/Contents';
+import Reveal from '../../../components/Reveal';
+import WhatsApp from '../../../components/WhatsApp';
 
 export const dynamicParams = false;
-export function generateStaticParams() {
-  return practices.map((p) => ({ slug: p.slug }));
-}
+export function generateStaticParams() { return practices.map((p) => ({ slug: p.slug })); }
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = practices.find((x) => x.slug === slug);
-  return { title: p ? p.title : 'مجال' };
+  return { title: p ? p.title : 'مجال', description: p ? p.tagline : '' };
 }
 
 export default async function Practice({ params }) {
   const { slug } = await params;
   const p = practices.find((x) => x.slug === slug);
   const lead = team.find((m) => m.name === p.lead);
-  const rel = articles.slice(0, 2);
+  const i = practices.findIndex((x) => x.slug === slug);
+  const next = practices[(i + 1) % practices.length];
   return (
     <>
-      <section className="border-b border-ink/10">
-        <div className="wrap py-14 lg:py-20">
-          <div className="mb-6 flex items-center gap-2 text-[11.5px] text-slate2">
-            <Link href="/practices" className="hover:text-bronze">مجالات العمل</Link>
-            <span className="text-ink/20">/</span>
-            <span>{p.group}</span>
+      <section className="shell pt-10">
+        <div className="flex items-center gap-3 text-[11.5px] text-ink/45">
+          <Link href="/practices" className="hover:text-copper">المجالات</Link>
+          <span className="text-ink/20">/</span>
+          <span>{p.en}</span>
+        </div>
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <p className="num mb-4 text-[15px]">{p.no}</p>
+            <h1 className="h1">{p.title}</h1>
+            <p className="lede mt-6 max-w-2xl">{p.tagline}</p>
           </div>
-          <div className="grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <h1 className="h1 mb-6">{p.title}</h1>
-              <p className="lede max-w-2xl">{p.intro}</p>
-            </div>
-            <div className="lg:col-span-5">
-              <div className="border border-ink/10 p-7">
-                <p className="eyebrow mb-3">المحامي المسؤول</p>
-                <p className="font-display text-xl">{p.lead}</p>
-                <p className="mt-1 text-[13px] text-slate2">{lead ? lead.role : ''}</p>
-                <div className="mt-5 border-t border-ink/10 pt-5 text-[13px] text-slate2">
-                  <p>للتواصل المباشر بشأن هذا المجال:</p>
-                  <p dir="ltr" className="mt-1 text-right text-ink">{site.phone}</p>
-                </div>
-                <Link href="/contact" className="btn-ghost mt-5 w-full">اطلب استشارة</Link>
-              </div>
+          <div className="lg:col-span-4 lg:pt-16">
+            <div className="border-t border-ink/20 pt-4">
+              <p className="label mb-2">Responsible Partner</p>
+              <p className="display text-[19px]">{p.lead}</p>
+              <p className="small mt-1">{lead ? lead.role + ' · ' + lead.degree : ''}</p>
             </div>
           </div>
         </div>
+        <div className="mt-12">
+          <Contents items={[
+            { id: 'intro', label: 'نظرة عامة' },
+            { id: 'actions', label: 'ما نفعله' },
+            { id: 'start', label: 'كيف نبدأ' },
+            { id: 'faq', label: 'أسئلة يطرحها العملاء' },
+          ]} />
+        </div>
       </section>
 
-      <section className="wrap grid gap-14 py-16 lg:grid-cols-12">
-        <div className="lg:col-span-7">
-          <h2 className="h2 mb-8">ما نقدمه</h2>
-          <div className="grid gap-px bg-ink/10 sm:grid-cols-2">
-            {p.items.map((it) => (
-              <div key={it} className="bg-ivory p-6">
-                <p className="text-[14px] leading-[1.8]">{it}</p>
+      <section className="shell mt-14">
+        <div className="grid gap-14 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <div id="intro" className="prose max-w-[62ch] scroll-mt-28">
+              {p.intro.map((par) => <p key={par.slice(0, 24)}>{par}</p>)}
+            </div>
+
+            <figure className="mt-14 -mx-6 sm:-mx-10 lg:mx-0">
+              <div className="aspect-[16/9] w-full overflow-hidden bg-ink/5">
+                <img src={img(p.image)} alt="" className="h-full w-full object-cover" />
               </div>
-            ))}
+              <figcaption className="caption mt-3">
+                <span className="text-copper">—</span>
+                <span>صورة تعبيرية · {p.en}</span>
+              </figcaption>
+            </figure>
+
+            <div id="actions" className="mt-16 scroll-mt-28">
+              <p className="label mb-4">Scope</p>
+              <h2 className="h2 mb-8">ما نفعله</h2>
+              <ul>
+                {p.actions.map((a, idx) => (
+                  <Reveal key={a} delay={idx * 50}>
+                    <li className="flex items-baseline gap-6 border-t border-ink/15 py-5 last:border-b">
+                      <span className="font-mono text-[10px] text-copper/70">{String(idx + 1).padStart(2, '0')}</span>
+                      <span className="text-[16px] leading-[1.85] text-ink/80">{a}</span>
+                    </li>
+                  </Reveal>
+                ))}
+              </ul>
+            </div>
+
+            <div id="start" className="mt-16 scroll-mt-28">
+              <p className="label mb-4">Method</p>
+              <h2 className="h2 mb-8">كيف نبدأ</h2>
+              <div className="grid gap-px bg-ink/15 sm:grid-cols-2">
+                {p.start.map((s, idx) => (
+                  <div key={s} className="bg-paper p-7">
+                    <span className="num text-[13px]">٠{idx + 1}</span>
+                    <p className="mt-3 text-[15px] leading-[1.9] text-ink/80">{s}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div id="faq" className="mt-16 scroll-mt-28">
+              <p className="label mb-4">Questions</p>
+              <h2 className="h2 mb-8">أسئلة يطرحها العملاء</h2>
+              <div className="border-t border-ink/15">
+                {p.faqs.map((f) => (
+                  <details key={f.q} className="group border-b border-ink/15 py-6">
+                    <summary className="flex cursor-pointer items-start justify-between gap-6 marker:content-none">
+                      <span className="display text-[19px] leading-[1.6]">{f.q}</span>
+                      <span className="mt-1 text-copper transition group-open:rotate-45" aria-hidden>+</span>
+                    </summary>
+                    <p className="mt-3 max-w-[62ch] text-[15px] leading-[2] text-ink/70">{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
           </div>
-        </div>
-        <div className="lg:col-span-5">
-          <h2 className="h2 mb-8">كيف نعمل</h2>
-          <ol className="space-y-6">
-            {[
-              { n: '٠١', t: 'جلسة نطاق', d: 'نحدد المسألة والقرار المطلوب والوقت المتاح.' },
-              { n: '٠٢', t: 'قراءة الملف', d: 'الوقائع والوثائق، وتحديد ما ينقص.' },
-              { n: '٠٣', t: 'خيارات ومخاطر', d: 'مذكرة قصيرة: خيارات، تكلفة، أثر.' },
-              { n: '٠٤', t: 'تنفيذ ومتابعة', d: 'صياغة أو ترافع أو تفاوض، مع تحديث دوري.' },
-            ].map((s) => (
-              <li key={s.n} className="flex gap-5 border-t border-ink/10 pt-5">
-                <span className="num text-[12px] text-bronze">{s.n}</span>
-                <div>
-                  <h3 className="mb-1 font-display text-lg">{s.t}</h3>
-                  <p className="text-[13px] leading-[1.9] text-slate2">{s.d}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+
+          <aside className="lg:col-span-4">
+            <div className="lg:sticky lg:top-28">
+              <div className="border-t border-ink/20 pt-5">
+                <p className="label mb-4">في هذه الصفحة</p>
+                <ol className="space-y-2.5 text-[13px] text-ink/55">
+                  {[['intro', 'نظرة عامة'], ['actions', 'ما نفعله'], ['start', 'كيف نبدأ'], ['faq', 'أسئلة يطرحها العملاء']].map(([id, l], n) => (
+                    <li key={id}><a href={`#${id}`} className="flex gap-3 hover:text-copper"><span className="font-mono text-[10px] text-copper/60">0{n + 1}</span>{l}</a></li>
+                  ))}
+                </ol>
+              </div>
+              <div className="mt-10 border border-ink/20 p-6">
+                <p className="label mb-3">Contact</p>
+                <p className="display text-[19px]">{p.lead}</p>
+                <p className="small mt-1">{site.hours}</p>
+                <p className="mt-3 text-[13px] text-ink/70" dir="ltr">{site.phone}</p>
+                <Link href="/contact" className="btn-solid mt-5 w-full">اطلب استشارة</Link>
+                <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
+              </div>
+            </div>
+          </aside>
         </div>
       </section>
 
-      <section className="border-t border-ink/10 bg-white/40">
-        <div className="wrap py-16">
-          <h2 className="h2 mb-8">مقالات ذات صلة</h2>
-          <div className="grid gap-8 md:grid-cols-2">
-            {rel.map((x) => (
-              <Link key={x.slug} href={`/insights/${x.slug}`} className="group border-t border-ink/20 pt-5">
-                <p className="mb-2 text-[11px] text-slate2">{x.date} · {x.minutes} دقائق</p>
-                <h3 className="font-display text-xl leading-snug group-hover:text-bronze">{x.title}</h3>
-              </Link>
-            ))}
+      <section className="shell mt-24 border-t border-ink/15 pt-8">
+        <Link href={`/practices/${next.slug}`} className="group flex items-end justify-between gap-6">
+          <div>
+            <p className="label mb-3">Next</p>
+            <p className="h3 transition-colors group-hover:text-copper">{next.title}</p>
           </div>
-        </div>
+          <span className="text-copper">←</span>
+        </Link>
       </section>
     </>
   );

@@ -2,16 +2,13 @@ import Link from 'next/link';
 
 export default function NotFound() {
   return (
-    <section className="wrap flex min-h-[60vh] flex-col items-start justify-center py-24">
-      <p className="eyebrow mb-5">خطأ ٤٠٤</p>
-      <h1 className="h1 mb-5">الصفحة غير موجودة.</h1>
-      <p className="lede max-w-xl mb-8">
-        قد يكون الرابط قديمًا أو مكتوبًا بشكل غير صحيح. يمكنك العودة إلى الرئيسية أو استعراض مجالات العمل.
-      </p>
-      <div className="flex flex-wrap gap-3">
-        <Link href="/" className="btn-primary">الرئيسية</Link>
-        <Link href="/practices" className="btn-ghost">مجالات العمل</Link>
-        <Link href="/contact" className="btn-ghost">تواصل</Link>
+    <section className="shell flex min-h-[62vh] flex-col justify-center py-24">
+      <p className="label mb-6">404 — Not Found</p>
+      <h1 className="h1 max-w-[18ch]">هذه الصفحة غير موجودة.</h1>
+      <p className="body mt-6 max-w-lg">قد يكون الرابط قديمًا أو مكتوبًا بشكل غير صحيح. يمكنك العودة إلى الرئيسية أو استعراض فهرس المجالات.</p>
+      <div className="mt-10 flex flex-wrap gap-4">
+        <Link href="/" className="btn-solid">الرئيسية</Link>
+        <Link href="/practices" className="btn-line">فهرس المجالات</Link>
       </div>
     </section>
   );

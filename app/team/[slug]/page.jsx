@@ -1,82 +1,83 @@
 import Link from 'next/link';
-import { team, practices, articles } from '../../../lib/data';
+import { team, articles } from '../../../lib/data';
+import { practices } from '../../../lib/practices';
+import { site } from '../../../lib/site';
+import WhatsApp from '../../../components/WhatsApp';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return team.map((m) => ({ slug: m.slug })); }
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const m = team.find((x) => x.slug === slug);
-  return { title: m ? m.name : 'محامٍ' };
+  return { title: m ? m.name : 'الفريق' };
 }
 
-export default async function Profile({ params }) {
+export default async function Member({ params }) {
   const { slug } = await params;
   const m = team.find((x) => x.slug === slug);
-  const authored = articles.filter((x) => x.author === m.name);
+  const related = practices.filter((p) => m.focus.includes(p.title.split(' ')[0])).slice(0, 4);
+  const authored = articles.filter((a) => a.author === m.name);
   return (
     <>
-      <section className="border-b border-ink/10">
-        <div className="wrap py-14 lg:py-20">
-          <div className="mb-6 flex items-center gap-2 text-[11.5px] text-slate2">
-            <Link href="/team" className="hover:text-bronze">الفريق</Link>
-            <span className="text-ink/20">/</span>
-            <span>{m.name}</span>
+      <section className="shell pt-10">
+        <div className="flex items-center gap-3 text-[11.5px] text-ink/45">
+          <Link href="/team" className="hover:text-copper">الفريق</Link><span className="text-ink/20">/</span><span>{m.name}</span>
+        </div>
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <h1 className="h1">{m.name}</h1>
+            <p className="mt-4 text-[15px] text-copper">{m.role} · {m.focus}</p>
+            <p className="body mt-8 max-w-[60ch]">{m.bio}</p>
           </div>
-          <div className="grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-4">
-              <div className="grid aspect-[4/5] place-items-center border border-ink/10 bg-ivory2">
-                <span className="font-display text-6xl text-ink/20">{m.initials}</span>
-              </div>
-            </div>
-            <div className="lg:col-span-8">
-              <h1 className="h1 mb-2">{m.name}</h1>
-              <p className="mb-6 text-[15px] text-bronze">{m.role} · {m.practice}</p>
-              <p className="body-p max-w-2xl mb-8">{m.bio}</p>
-              <div className="grid gap-px bg-ink/10 sm:grid-cols-2">
-                <div className="bg-ivory p-5">
-                  <p className="eyebrow mb-2">درجة الترافع</p>
-                  <p className="text-[14px]">{m.degree}</p>
+          <div className="lg:col-span-4 lg:pt-4">
+            <dl className="border-t border-ink/20">
+              {[['درجة الترافع', m.degree], ['الخبرة', m.years], ['اللغات', m.langs]].map(([k, v]) => (
+                <div key={k} className="flex items-baseline justify-between border-b border-ink/15 py-3">
+                  <dt className="text-[11.5px] text-ink/45">{k}</dt>
+                  <dd className="text-[13.5px]">{v}</dd>
                 </div>
-                <div className="bg-ivory p-5">
-                  <p className="eyebrow mb-2">اللغات</p>
-                  <p className="text-[14px]">{m.langs}</p>
-                </div>
-                <div className="bg-ivory p-5">
-                  <p className="eyebrow mb-2">التركيز</p>
-                  <p className="text-[14px]">{m.focus.join(' · ')}</p>
-                </div>
-                <div className="bg-ivory p-5">
-                  <p className="eyebrow mb-2">التأهيل</p>
-                  <ul className="space-y-1 text-[13.5px]">{m.edu.map((e) => <li key={e}>{e}</li>)}</ul>
-                </div>
-              </div>
+              ))}
+            </dl>
+            <div className="mt-6">
+              <p className="label mb-3">التأهيل</p>
+              <ul className="space-y-2 text-[13px] text-ink/60">
+                {m.edu.map((e) => <li key={e} className="border-b border-ink/10 pb-2">{e}</li>)}
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="wrap py-16">
+      <section className="shell mt-16">
         <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <h2 className="h2 mb-6">مجالات مرتبطة</h2>
-            <div className="grid gap-px bg-ink/10 sm:grid-cols-2">
-              {practices.filter((p) => m.practice.includes(p.title.split(' ')[0])).slice(0, 4).map((p) => (
-                <Link key={p.slug} href={`/practices/${p.slug}`} className="bg-ivory p-6 hover:bg-white">
-                  <h3 className="font-display text-lg hover:text-bronze">{p.title}</h3>
-                  <p className="mt-1 text-[12.5px] text-slate2">{p.group}</p>
+          <div className="lg:col-span-6">
+            <p className="label mb-4">Practice</p>
+            <h2 className="h3 mb-6">مجالات مرتبطة</h2>
+            <div className="border-t border-ink/15">
+              {related.length ? related.map((p) => (
+                <Link key={p.slug} href={`/practices/${p.slug}`} className="group flex items-baseline justify-between gap-4 border-b border-ink/15 py-4">
+                  <span className="display text-[18px] transition-colors group-hover:text-copper">{p.title}</span>
+                  <span className="font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/35">{p.en}</span>
                 </Link>
-              ))}
+              )) : <p className="small py-4">تُحدد المجالات بحسب التكليف.</p>}
             </div>
           </div>
-          <div className="lg:col-span-5">
-            <h2 className="h2 mb-6">كتابات</h2>
-            {authored.length ? authored.map((x) => (
-              <Link key={x.slug} href={`/insights/${x.slug}`} className="mb-4 block border-t border-ink/15 pt-4">
-                <h3 className="font-display text-lg hover:text-bronze">{x.title}</h3>
-                <p className="mt-1 text-[11.5px] text-slate2">{x.date}</p>
-              </Link>
-            )) : <p className="text-[13.5px] text-slate2">لا توجد مقالات منشورة بعد.</p>}
-            <Link href="/contact" className="btn-primary mt-6">تواصل مع {m.name.split(' ')[0]}</Link>
+          <div className="lg:col-span-5 lg:col-start-8">
+            <div className="border border-ink/20 p-7">
+              <p className="label mb-3">Direct</p>
+              <p className="text-[13px] text-ink/70" dir="ltr">{site.phone}</p>
+              <p className="mt-1 text-[13px] text-ink/70">{site.email}</p>
+              <Link href="/contact" className="btn-solid mt-5 w-full">تواصل بشأن ملف</Link>
+              <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
+            </div>
+            {authored.length > 0 && (
+              <div className="mt-8">
+                <p className="label mb-3">يكتب</p>
+                {authored.map((a) => (
+                  <Link key={a.slug} href={`/insights/${a.slug}`} className="block border-t border-ink/15 py-3 text-[14px] hover:text-copper">{a.title}</Link>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </section>

@@ -1,35 +1,41 @@
 import Link from 'next/link';
 import { articles } from '../../lib/data';
+import Reveal from '../../components/Reveal';
 
 export const metadata = { title: 'مقالات' };
 
 export default function Insights() {
   return (
     <>
-      <section className="border-b border-ink/10">
-        <div className="wrap py-16 lg:py-20">
-          <p className="eyebrow mb-5">مقالات</p>
-          <h1 className="h1 max-w-3xl mb-6">ما نكتبه، نكتبه لأننا نراه في الملفات.</h1>
-          <p className="lede max-w-2xl">محتوى تعريفي عام، وليس استشارة قانونية. لكل ملف وقائعه.</p>
+      <section className="shell pt-12 lg:pt-16">
+        <p className="label">Notes from the File</p>
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-7"><h1 className="h1">مقالات</h1></div>
+          <div className="lg:col-span-5 lg:pt-4">
+            <p className="lede">ما نراه في الملفات، مكتوبًا بعمق. محتوى تعريفي عام، وليس استشارة قانونية.</p>
+          </div>
         </div>
       </section>
-      <div className="wrap py-16">
-        <div className="divide-y divide-ink/10">
-          {articles.map((x) => (
-            <Link key={x.slug} href={`/insights/${x.slug}`} className="group grid gap-6 py-10 md:grid-cols-12">
-              <div className="md:col-span-3">
-                <p className="text-[12px] text-slate2">{x.date}</p>
-                <p className="mt-1 text-[11.5px] text-ink/45">{x.minutes} دقائق قراءة</p>
-              </div>
-              <div className="md:col-span-9">
-                <h2 className="mb-3 font-display text-2xl leading-snug group-hover:text-bronze">{x.title}</h2>
-                <p className="max-w-2xl text-[13.5px] leading-[1.9] text-slate2">{x.excerpt}</p>
-                <p className="mt-4 text-[11.5px] text-ink/45">{x.author}</p>
-              </div>
-            </Link>
+      <section className="shell mt-14">
+        <div className="border-t border-ink/20">
+          {articles.map((a, i) => (
+            <Reveal key={a.slug} delay={i * 60}>
+              <Link href={`/insights/${a.slug}`} className="group grid gap-x-10 gap-y-4 border-b border-ink/15 py-10 lg:grid-cols-12">
+                <div className="lg:col-span-3">
+                  <p className="label">{a.kicker}</p>
+                  <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/35">{a.date}</p>
+                  <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/35">{a.minutes} MIN</p>
+                </div>
+                <div className="lg:col-span-9">
+                  <h2 className="h3 max-w-3xl transition-colors group-hover:text-copper">{a.title}</h2>
+                  <p className="body mt-3 max-w-2xl">{a.excerpt}</p>
+                  <p className="mt-4 text-[12px] text-ink/40">{a.author}</p>
+                </div>
+              </Link>
+            </Reveal>
           ))}
         </div>
-      </div>
+      </section>
     </>
   );
 }

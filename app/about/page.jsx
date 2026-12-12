@@ -1,89 +1,108 @@
 import Link from 'next/link';
-import { BASE, site } from '../../lib/site';
+import { site } from '../../lib/site';
+import { timeline } from '../../lib/data';
+import Contents from '../../components/Contents';
+import Reveal from '../../components/Reveal';
+import WhatsApp from '../../components/WhatsApp';
 
 export const metadata = { title: 'عن المكتب' };
 
 export default function About() {
   return (
     <>
-      <section className="border-b border-ink/10">
-        <div className="wrap py-16 lg:py-20">
-          <p className="eyebrow mb-5">عن المكتب</p>
-          <h1 className="h1 max-w-3xl">مكتب صغير بما يكفي ليعرف ملفك، وكبير بما يكفي ليحمله.</h1>
+      <section className="shell pt-12 lg:pt-16">
+        <p className="label">The Firm</p>
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <h1 className="h1">
+              <span className="block">مكتب صغير بما يكفي</span>
+              <span className="block">ليعرف ملفك، وكبير بما يكفي</span>
+              <span className="block text-copper">ليحمله.</span>
+            </h1>
+          </div>
+        </div>
+        <div className="mt-10">
+          <Contents items={[{ id: 'story', label: 'الحكاية' }, { id: 'method', label: 'المنهج' }, { id: 'timeline', label: 'التاريخ' }, { id: 'offices', label: 'المكاتب' }]} />
         </div>
       </section>
 
-      <section className="wrap grid gap-14 py-16 lg:grid-cols-12">
-        <div className="lg:col-span-7">
-          <div className="prose-ar max-w-2xl">
-            <p>
-              تأسس المكتب على فكرة واحدة: أن العميل لا يشتري صفحات من نصوص الأنظمة، بل يشتري قرارًا
-              يمكن الدفاع عنه أمام مجلس إدارة أو محكمة أو جهة تنظيمية.
-            </p>
-            <p>
-              لذلك يبدأ كل تكليف بجلسة نطاق: ما المسألة، وما القرار المطلوب، وما الوقت المتاح، وما
-              التكلفة. نخرج من الجلسة بورقة واحدة تحدد ذلك، ويُسند التكليف إلى محامٍ مسؤول يعرفه
-              بالاسم حتى النهاية.
-            </p>
-            <h2>كيف نعمل</h2>
-            <p>
-              نقرأ الوقائع والوثائق أولًا، ثم نحدد الخيارات ومخاطر كل خيار، ثم نوصي. لا نبدأ بالدعوى
-              إلا إذا كانت هي الطريق الأقل تكلفة، ونقول ذلك صريحًا حين لا تكون.
-            </p>
-            <p>
-              في المنازعات، نضع تقييمًا أوليًا مكتوبًا قبل الجلسة الأولى: ما يمكن استعادته، وما تكلفة
-              الوصول إليه، وما البديل بالتسوية. هذا التقييم يُحدَّث كلما تغيرت الوقائع.
-            </p>
-            <h2>اللغات والترخيص</h2>
-            <p>
-              نعمل بالعربية والإنجليزية. جميع المحامين المرافعين في المكتب مقيّدون في جدول المحامين
-              المشتغلين، ومستشارونا يعملون تحت مسؤولية المكتب. رقم الترخيص وبيانات القيد تُضاف في
-              صفحة التواصل عند التسليم.
-            </p>
+      <section id="story" className="shell mt-14 scroll-mt-24">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <div className="prose max-w-[62ch]">
+              <p>تأسس المكتب عام {site.founded} على فكرة واحدة: أن العميل لا يشتري صفحات من نصوص الأنظمة، بل يشتري قرارًا يمكن الدفاع عنه أمام مجلس إدارة أو محكمة أو جهة تنظيمية.</p>
+              <p>لذلك يبدأ كل تكليف بجلسة نطاق: ما المسألة، وما القرار المطلوب، وما الوقت المتاح، وما الكلفة. نخرج من الجلسة بورقة واحدة تحدد ذلك، ويُسند التكليف إلى محامٍ مسؤول يعرفه بالاسم حتى النهاية.</p>
+            </div>
           </div>
-        </div>
-        <div className="lg:col-span-5">
-          <div className="mb-8 overflow-hidden border border-ink/10">
-            <img src={`${BASE}/images/detail-library.jpg`} alt="مكتبة المكتب" className="h-full w-full object-cover" />
-          </div>
-          <div className="border border-ink/10 p-7">
-            <h3 className="mb-4 font-display text-lg">المكاتب</h3>
-            <ul className="space-y-4">
-              {site.offices.map((o) => (
-                <li key={o.city} className="border-b border-ink/5 pb-4 last:border-0 last:pb-0">
-                  <div className="flex items-center justify-between">
-                    <span className="font-display text-base">{o.city}</span>
-                    <span className="tag">{o.note}</span>
-                  </div>
-                  <p className="mt-1 text-[13px] text-slate2">{o.line}</p>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-6 border-t border-ink/10 pt-5 text-[13px] text-slate2">
-              <p>{site.hours}</p>
-              <p dir="ltr" className="mt-1 text-right">{site.phone}</p>
+          <div className="lg:col-span-4 lg:col-start-9">
+            <div className="border-t border-ink/20 pt-4">
+              <p className="label mb-2">Branches</p>
+              <p className="display text-[19px]">الرياض · جدة · دبي</p>
+              <p className="small mt-2">{site.hours}</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-ink/10 bg-white/40">
-        <div className="wrap py-16">
-          <h2 className="h2 mb-10">أربعة التزامات نكتبها في كل تكليف</h2>
-          <div className="grid gap-px bg-ink/10 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              { t: 'نطاق مكتوب', d: 'ما نعمله وما لا نعمله، قبل البدء.' },
-              { t: 'محامٍ مسؤول', d: 'اسم واحد يعرف الملف ويجيب.' },
-              { t: 'تقييم صريح', d: 'الخيارات ومخاطرها، لا توصية واحدة.' },
-              { t: 'تحديث دوري', d: 'المستجدات الجوهرية تصلك دون سؤال.' },
-            ].map((x) => (
-              <div key={x.t} className="bg-ivory p-7">
-                <h3 className="mb-2 font-display text-lg">{x.t}</h3>
-                <p className="text-[13px] leading-[1.9] text-slate2">{x.d}</p>
+      <section id="method" className="mt-24 border-y border-ink/15 bg-white/40 scroll-mt-24">
+        <div className="shell py-16">
+          <div className="grid gap-12 lg:grid-cols-12">
+            <div className="lg:col-span-4">
+              <p className="label mb-4">Method</p>
+              <h2 className="h2">كيف نعمل</h2>
+              <p className="body mt-4 max-w-sm">أربع خطوات نعلنها في كل تكليف، ونلتزم بها حتى لو تغيّرت الظروف.</p>
+            </div>
+            <div className="lg:col-span-8">
+              <div className="grid gap-px bg-ink/15 sm:grid-cols-2">
+                {[
+                  ['جلسة نطاق', 'نحدد المسألة والقرار المطلوب والوقت والكلفة في ورقة واحدة.'],
+                  ['قراءة الملف', 'الوقائع والوثائق أولًا، ثم تحديد ما ينقص من مستندات.'],
+                  ['مذكرة خيارات', 'خيارات، وأثر كل خيار، وتوصية واضحة مع أساسها.'],
+                  ['تنفيذ ومتابعة', 'صياغة أو ترافع أو تفاوض، مع تحديث دوري للمستجدات.'],
+                ].map(([t, d], i) => (
+                  <div key={t} className="bg-paper p-7">
+                    <span className="num text-[13px]">٠{i + 1}</span>
+                    <p className="h4 mt-3">{t}</p>
+                    <p className="small mt-1.5">{d}</p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
-          <Link href="/contact" className="btn-primary mt-10">تحدث مع المكتب</Link>
+        </div>
+      </section>
+
+      <section id="timeline" className="shell mt-20 scroll-mt-24">
+        <p className="label mb-6">History</p>
+        <div className="border-t border-ink/20">
+          {timeline.map((t, i) => (
+            <Reveal key={t.y} delay={i * 60}>
+              <div className="grid items-baseline gap-x-10 gap-y-2 border-b border-ink/15 py-7 sm:grid-cols-12">
+                <span className="num text-[20px] sm:col-span-2">{t.y}</span>
+                <span className="display text-[19px] sm:col-span-4">{t.t}</span>
+                <span className="text-[13.5px] leading-[1.9] text-ink/60 sm:col-span-6">{t.d}</span>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section id="offices" className="shell mt-20 scroll-mt-24">
+        <p className="label mb-6">Offices</p>
+        <div className="grid gap-10 border-t border-ink/20 pt-8 lg:grid-cols-3">
+          {site.offices.map((o) => (
+            <div key={o.city}>
+              <p className="label mb-2">{o.en}</p>
+              <p className="display text-[22px]">{o.city}</p>
+              <p className="small mt-2">{o.line}</p>
+              <p className="mt-1 text-[12px] text-ink/40">{o.note}</p>
+              <p className="mt-2 text-[12.5px] text-ink/55" dir="ltr">{o.tel}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-12 flex flex-wrap items-center gap-6">
+          <Link href="/contact" className="btn-solid">تواصل مع المكتب</Link>
+          <WhatsApp variant="inline" />
         </div>
       </section>
     </>

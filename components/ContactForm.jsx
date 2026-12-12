@@ -5,44 +5,39 @@ export default function ContactForm() {
   const [sent, setSent] = useState(false);
   if (sent) {
     return (
-      <div className="border border-bronze/40 bg-white p-8">
-        <h3 className="mb-2 font-display text-xl">شكرًا، وصلنا طلبك.</h3>
-        <p className="text-[13.5px] leading-[1.9] text-slate2">
-          في الموقع الفعلي يصلك رد من محامٍ مسؤول خلال يوم عمل. هذا نموذج تصميمي، ولم تُرسل البيانات
-          إلى أي جهة.
-        </p>
+      <div className="border border-ink/20 p-10">
+        <p className="display text-[24px] mb-3">وصلنا طلبك.</p>
+        <p className="small">في الموقع الفعلي يصلك رد من محامٍ مسؤول خلال يوم عمل. هذا نموذج تصميمي، ولم تُرسل البيانات إلى أي جهة.</p>
       </div>
     );
   }
   return (
-    <form onSubmit={(e) => { e.preventDefault(); setSent(true); }} className="space-y-5">
-      <div className="grid gap-5 sm:grid-cols-2">
-        <label className="block">
-          <span className="mb-2 block text-[12px] text-slate2">الاسم</span>
-          <input required className="w-full border border-ink/15 bg-white px-4 py-3 text-sm outline-none focus:border-bronze" />
+    <form onSubmit={(e) => { e.preventDefault(); setSent(true); }} className="space-y-7">
+      <div className="grid gap-7 sm:grid-cols-2">
+        <label className="block border-b border-ink/20 pb-2">
+          <span className="label-ar mb-2 block">الاسم</span>
+          <input required className="w-full bg-transparent text-[15px] outline-none placeholder:text-ink/25" placeholder="الاسم الكامل" />
         </label>
-        <label className="block">
-          <span className="mb-2 block text-[12px] text-slate2">الجوال أو البريد</span>
-          <input required className="w-full border border-ink/15 bg-white px-4 py-3 text-sm outline-none focus:border-bronze" />
+        <label className="block border-b border-ink/20 pb-2">
+          <span className="label-ar mb-2 block">الجوال أو البريد</span>
+          <input required className="w-full bg-transparent text-[15px] outline-none placeholder:text-ink/25" placeholder="للتواصل" />
         </label>
       </div>
-      <label className="block">
-        <span className="mb-2 block text-[12px] text-slate2">نوع المسألة</span>
-        <select className="w-full border border-ink/15 bg-white px-4 py-3 text-sm outline-none focus:border-bronze">
-          <option>شركات وتجاري</option>
-          <option>منازعة أو تحكيم</option>
-          <option>عقارات وإنشاءات</option>
-          <option>عمل وتوظيف</option>
-          <option>أحوال شخصية وتركات</option>
-          <option>غير ذلك</option>
+      <label className="block border-b border-ink/20 pb-2">
+        <span className="label-ar mb-2 block">المسألة</span>
+        <select className="w-full bg-transparent text-[15px] outline-none">
+          <option>شركات وتجاري</option><option>اندماج واستحواذ</option><option>تحكيم</option><option>تقاضي ومنازعات</option>
+          <option>عمل وتوظيف</option><option>عقارات وإنشاءات</option><option>أنظمة وامتثال</option><option>ملكية فكرية</option>
         </select>
       </label>
-      <label className="block">
-        <span className="mb-2 block text-[12px] text-slate2">المسألة في ثلاث جمل</span>
-        <textarea required rows={5} className="w-full border border-ink/15 bg-white px-4 py-3 text-sm outline-none focus:border-bronze" />
+      <label className="block border-b border-ink/20 pb-2">
+        <span className="label-ar mb-2 block">المسألة في ثلاث جمل</span>
+        <textarea required rows={4} className="w-full resize-none bg-transparent text-[15px] outline-none placeholder:text-ink/25" placeholder="ما القرار الذي تحتاجه؟" />
       </label>
-      <button type="submit" className="btn-primary w-full sm:w-auto">إرسال الطلب</button>
-      <p className="text-[11.5px] text-ink/45">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
+      <div className="flex flex-wrap items-center gap-6">
+        <button type="submit" className="btn-solid">إرسال الطلب</button>
+        <p className="text-[11px] text-ink/40">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
+      </div>
     </form>
   );
 }

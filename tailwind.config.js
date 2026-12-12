@@ -4,20 +4,17 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#0F1D2B',
-        ink2: '#16293B',
-        ivory: '#F6F2EA',
-        ivory2: '#EDE7DB',
-        bronze: '#A8834F',
-        bronze2: '#8C6B3E',
-        slate2: '#5B6773',
+        ink: '#0E1B2A',
+        paper: '#F3EFE7',
+        copper: '#A8814E',
       },
       fontFamily: {
-        display: ['"Noto Naskh Arabic"', 'Amiri', 'serif'],
+        display: ['"Aref Ruqaa"', '"Noto Naskh Arabic"', 'serif'],
         sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
       },
-      maxWidth: { wrap: '1200px' },
-      letterSpacing: { tight2: '-0.02em' },
+      maxWidth: { shell: '1320px' },
+      screens: { '3xl': '1700px' },
     },
   },
   plugins: [],

@@ -1,194 +1,200 @@
 import Link from 'next/link';
-import { BASE, site } from '../lib/site';
-import { practices, sectors, team, articles, stats } from '../lib/data';
-import QuickFind from '../components/QuickFind';
+import { img, site } from '../lib/site';
+import { practices } from '../lib/practices';
+import { articles, stats } from '../lib/data';
+import PracticeIndex from '../components/PracticeIndex';
+import Reveal from '../components/Reveal';
+import WhatsApp from '../components/WhatsApp';
 
 export default function Home() {
   return (
     <>
-      <section className="border-b border-ink/10">
-        <div className="wrap grid items-center gap-12 py-16 lg:grid-cols-12 lg:py-24">
-          <div className="lg:col-span-6">
-            <p className="eyebrow mb-6">شركة محاماة سعودية · الرياض · جدة · دبي</p>
-            <h1 className="h1 mb-6">
-              مشورة قانونية تُبنى على فهم السوق،<br />
-              <span className="text-bronze">لا على حفظ النصوص.</span>
+      <section className="shell pt-12 lg:pt-16">
+        <div className="flex items-baseline justify-between">
+          <p className="label">Legal Counsel — Riyadh · Jeddah · Dubai</p>
+          <p className="label-ar hidden sm:block">منذ ١٩٩٨</p>
+        </div>
+        <div className="mt-10 grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            <h1 className="h1">
+              <span className="block">مشورة قانونية</span>
+              <span className="block">تُبنى على فهم السوق،</span>
+              <span className="block text-copper">لا على حفظ النصوص.</span>
             </h1>
-            <p className="lede max-w-xl">
+          </div>
+          <div className="lg:col-span-4 lg:pt-4">
+            <p className="lede">
               نعمل مع مجالس الإدارة والمساهمين والمستثمرين على المعاملات والمنازعات والامتثال.
               نبدأ بالسؤال الذي يهم: ما القرار الذي ستتخذه، وما الذي يترتب عليه؟
             </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <Link href="/contact" className="btn-primary">اطلب استشارة</Link>
-              <Link href="/practices" className="btn-ghost">مجالات العمل</Link>
-            </div>
-          </div>
-          <div className="lg:col-span-6">
-            <div className="relative">
-              <div className="aspect-[4/3] w-full overflow-hidden bg-ivory2">
-                <img src={`${BASE}/images/hero-office.jpg`} alt="مكتب المحاماة" className="h-full w-full object-cover" />
-              </div>
-              <div className="absolute -bottom-6 start-6 hidden max-w-[260px] border border-ink/10 bg-ivory p-5 sm:block">
-                <p className="font-display text-lg leading-snug">«الرأي الجيد يقول لك ما لا تريد سماعه، قبل أن تدفع ثمنه.»</p>
-                <p className="mt-3 text-[11.5px] tracking-[0.14em] text-slate2">منهج العمل في المكتب</p>
-              </div>
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link href="/contact" className="btn-solid">اطلب استشارة</Link>
+              <WhatsApp variant="inline" />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-b border-ink/10 bg-white/40">
-        <div className="wrap py-6">
-          <QuickFind />
-        </div>
-      </section>
-
-      <section className="border-b border-ink/10">
-        <div className="wrap grid grid-cols-2 divide-ink/10 md:grid-cols-4 md:divide-x md:divide-x-reverse">
-          {stats.map((s) => (
-            <div key={s.v} className="px-2 py-8 text-center md:py-10">
-              <div className="num font-display text-3xl text-bronze">{s.k}</div>
-              <div className="mt-1 text-[12px] tracking-wide text-slate2">{s.v}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="wrap grid gap-14 py-20 lg:grid-cols-12">
-        <div className="lg:col-span-5">
-          <p className="eyebrow mb-5">عن المكتب</p>
-          <h2 className="h2 mb-6">فريق واحد يتحدث بلغة القرار، لا بلغة النص فقط.</h2>
-          <p className="body-p mb-4">
-            نتعامل مع المسألة القانونية كجزء من قرار تجاري: نراجع الوقائع والوثائق، نحدد الخيارات،
-            ونكتب ما يترتب على كل خيار قبل أن نوصي بواحد.
-          </p>
-          <p className="body-p">
-            نعمل بالعربية والإنجليزية، ونرافق التكليف من الصياغة الأولى حتى التنفيذ، مع محامٍ مسؤول
-            يعرف ملفك من الداخل.
-          </p>
-          <Link href="/about" className="mt-8 inline-flex items-center gap-2 text-sm text-bronze hover:gap-3 transition-all">
-            تعرّف على منهج العمل <span aria-hidden>←</span>
-          </Link>
-        </div>
-        <div className="lg:col-span-7">
-          <div className="grid gap-px bg-ink/10 sm:grid-cols-2">
-            {[
-              { t: 'استقلال في التقييم', d: 'نقول رأينا كما نراه قانونًا، ونوضح أساسه.' },
-              { t: 'وضوح في النطاق', d: 'كل تكليف له نطاق مكتوب ومسؤول محدد ومدة.' },
-              { t: 'سرية بلا استثناء', d: 'لا نناقش ملف عميل خارج فريق التكليف.' },
-              { t: 'تنفيذ لا ينتظر', d: 'نبلغ المستجدات الجوهرية دون أن تسأل.' },
-            ].map((v) => (
-              <div key={v.t} className="bg-ivory p-7">
-                <h3 className="mb-2 font-display text-lg">{v.t}</h3>
-                <p className="text-[13.5px] leading-[1.9] text-slate2">{v.d}</p>
-              </div>
-            ))}
+      <Reveal className="mt-14">
+        <figure>
+          <div className="h-[44vh] w-full overflow-hidden bg-ink/5 sm:h-[60vh]">
+            <img src={img('hero')} alt="قاعة معمارية بأقواس حجرية" className="h-full w-full object-cover" />
           </div>
-        </div>
-      </section>
+          <figcaption className="shell caption">
+            <span className="text-copper">—</span>
+            <span>صورة تعبيرية · العمارة الكلاسيكية للمكاتب القانونية</span>
+          </figcaption>
+        </figure>
+      </Reveal>
 
-      <section className="border-y border-ink/10 bg-white/40">
-        <div className="wrap py-20">
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="eyebrow mb-4">مجالات العمل</p>
-              <h2 className="h2">اثنا عشر مجالًا، وفريق واحد يقرأ الملف كاملًا.</h2>
-            </div>
-            <Link href="/practices" className="text-sm text-bronze hover:underline">كل المجالات ←</Link>
-          </div>
-          <div className="grid gap-px bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
-            {practices.map((p, i) => (
-              <Link key={p.slug} href={`/practices/${p.slug}`} className="group bg-ivory p-7 transition hover:bg-white">
-                <div className="mb-6 flex items-center justify-between">
-                  <span className="num text-[11px] tracking-[0.2em] text-bronze">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="text-[11px] text-ink/40">{p.group}</span>
-                </div>
-                <h3 className="mb-2 font-display text-xl group-hover:text-bronze">{p.title}</h3>
-                <p className="text-[13px] leading-[1.9] text-slate2">{p.excerpt}</p>
-                <span className="mt-5 inline-block text-[12px] text-bronze opacity-0 transition group-hover:opacity-100">تفاصيل المجال ←</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-ink text-ivory">
-        <div className="wrap py-20">
-          <div className="grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-4">
-              <p className="eyebrow mb-4 text-bronze">القطاعات</p>
-              <h2 className="h2 mb-5 text-ivory">نعرف القطاع قبل أن نقرأ العقد.</h2>
-              <p className="text-[14px] leading-[1.9] text-ivory/60">
-                الخبرة القطاعية تغيّر صياغة السؤال. لذلك نعمل بفريق يعرف المصطلح التجاري، لا القانوني فقط.
-              </p>
-            </div>
-            <div className="grid gap-px bg-ivory/10 sm:grid-cols-2 lg:col-span-8">
-              {sectors.map((s) => (
-                <div key={s.title} className="bg-ink p-6">
-                  <h3 className="mb-1.5 font-display text-lg text-ivory">{s.title}</h3>
-                  <p className="text-[12.5px] leading-[1.85] text-ivory/55">{s.line}</p>
-                </div>
+      <section className="shell mt-20">
+        <div className="grid gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-3"><p className="label">Contents</p></div>
+          <div className="lg:col-span-9">
+            <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { n: '٠١', t: 'المجالات', d: 'ثمانية مجالات، كل مجال بفريق يعرفه من الداخل.', h: '/practices' },
+                { n: '٠٢', t: 'الفريق', d: 'ثمانية محامين، بأسماء ودرجات ترافع.', h: '/team' },
+                { n: '٠٣', t: 'مقالات', d: 'ما نراه في الملفات، مكتوبًا بعمق.', h: '/insights' },
+                { n: '٠٤', t: 'عن المكتب', d: 'منهج العمل، المكاتب، والتاريخ.', h: '/about' },
+              ].map((x) => (
+                <Link key={x.n} href={x.h} className="group border-t border-ink/20 pt-4">
+                  <span className="num block text-[15px]">{x.n}</span>
+                  <span className="mt-3 block display text-[19px] transition-colors group-hover:text-copper">{x.t}</span>
+                  <span className="mt-2 block text-[12.5px] leading-[1.9] text-ink/50">{x.d}</span>
+                </Link>
               ))}
             </div>
           </div>
         </div>
       </section>
 
-      <section className="wrap py-20">
-        <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow mb-4">الفريق</p>
-            <h2 className="h2">من يعمل على ملفك، تعرفه بالاسم.</h2>
+      <section className="shell mt-24">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <Reveal>
+              <p className="h2">
+                المكتب ليس مجموعة نصوص.
+                <span className="block text-ink/35">هو طريقة في قراءة الملف.</span>
+              </p>
+            </Reveal>
           </div>
-          <Link href="/team" className="text-sm text-bronze hover:underline">كل المحامين ←</Link>
-        </div>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {team.slice(0, 4).map((m) => (
-            <Link key={m.slug} href={`/team/${m.slug}`} className="group">
-              <div className="mb-4 grid aspect-[4/5] place-items-center border border-ink/10 bg-ivory2 transition group-hover:border-bronze/60">
-                <span className="font-display text-4xl text-ink/40">{m.initials}</span>
+          <div className="lg:col-span-6 lg:col-start-7">
+            <Reveal delay={120}>
+              <p className="body mb-6">
+                نتعامل مع المسألة القانونية كجزء من قرار تجاري: نقرأ الوقائع والوثائق، نحدد الخيارات،
+                ونكتب ما يترتب على كل خيار قبل أن نوصي بواحد. المذكرة التي لا تساعدك على اتخاذ قرار
+                ليست مذكرة جيدة، حتى لو كانت صحيحة.
+              </p>
+              <p className="body">
+                نعمل بالعربية والإنجليزية، ونرافق التكليف من الصياغة الأولى حتى التنفيذ، مع محامٍ
+                مسؤول واحد يعرف ملفك من الداخل ويجيب على أسئلتك.
+              </p>
+              <div className="mt-10 grid gap-x-8 gap-y-6 border-t border-ink/15 pt-8 sm:grid-cols-2">
+                {[
+                  ['استقلال في التقييم', 'نقول رأينا كما نراه، ونوضح أساسه.'],
+                  ['وضوح في النطاق', 'لكل تكليف نطاق مكتوب ومسؤول ومدة.'],
+                  ['سرية بلا استثناء', 'لا يُناقش ملف عميل خارج فريق التكليف.'],
+                  ['تنفيذ لا ينتظر', 'المستجدات الجوهرية تصلك دون سؤال.'],
+                ].map(([t, d]) => (
+                  <div key={t}>
+                    <p className="h4">{t}</p>
+                    <p className="small mt-1.5">{d}</p>
+                  </div>
+                ))}
               </div>
-              <h3 className="font-display text-lg group-hover:text-bronze">{m.name}</h3>
-              <p className="text-[12.5px] text-slate2">{m.role} · {m.practice}</p>
-            </Link>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section className="mt-24 border-y border-ink/15 bg-white/40">
+        <div className="shell py-16 lg:py-20">
+          <div className="mb-12 flex items-end justify-between gap-6">
+            <div>
+              <p className="label mb-4">Index of Practice</p>
+              <h2 className="h2">فهرس المجالات</h2>
+            </div>
+            <p className="hidden max-w-[18rem] text-[12.5px] leading-[1.9] text-ink/50 sm:block">
+              ثمانية مجالات مرتبة كما تُقرأ في فهرس كتاب: الرقم، ثم العنوان، ثم ما يميزه.
+            </p>
+          </div>
+          <PracticeIndex />
+        </div>
+      </section>
+
+      <section className="shell mt-16">
+        <div className="grid grid-cols-2 gap-y-10 border-b border-ink/15 pb-12 lg:grid-cols-4">
+          {stats.map((s) => (
+            <div key={s.l} className="px-1">
+              <p className="num text-[44px] leading-none">{s.k}</p>
+              <p className="mt-3 text-[12px] text-ink/50">{s.l}</p>
+            </div>
           ))}
         </div>
       </section>
 
-      <section className="border-t border-ink/10 bg-white/40">
-        <div className="wrap py-20">
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="eyebrow mb-4">مقالات</p>
-              <h2 className="h2">ما نكتبه، نكتبه لأننا نراه في الملفات.</h2>
-            </div>
-            <Link href="/insights" className="text-sm text-bronze hover:underline">كل المقالات ←</Link>
+      <section className="shell mt-24">
+        <div className="mb-10 flex items-end justify-between gap-6">
+          <div>
+            <p className="label mb-4">Notes</p>
+            <h2 className="h2">ما نكتبه</h2>
           </div>
-          <div className="grid gap-8 md:grid-cols-3">
-            {articles.map((x) => (
-              <Link key={x.slug} href={`/insights/${x.slug}`} className="group border-t border-ink/20 pt-6">
-                <div className="mb-3 flex items-center gap-3 text-[11px] text-slate2">
-                  <span>{x.date}</span><span className="text-ink/20">·</span><span>{x.minutes} دقائق قراءة</span>
-                </div>
-                <h3 className="mb-3 font-display text-xl leading-snug group-hover:text-bronze">{x.title}</h3>
-                <p className="text-[13px] leading-[1.9] text-slate2">{x.excerpt}</p>
-              </Link>
+          <Link href="/insights" className="btn-quiet">كل المقالات ←</Link>
+        </div>
+        <div className="grid gap-12 lg:grid-cols-12">
+          <Reveal className="lg:col-span-8">
+            <Link href={`/insights/${articles[0].slug}`} className="group block">
+              <div className="aspect-[16/10] overflow-hidden bg-ink/5">
+                <img src={img('library')} alt="" className="h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.03]" />
+              </div>
+              <div className="mt-6">
+                <p className="label mb-3">{articles[0].kicker} · {articles[0].date}</p>
+                <h3 className="h3 max-w-xl transition-colors group-hover:text-copper">{articles[0].title}</h3>
+                <p className="body mt-3 max-w-xl">{articles[0].excerpt}</p>
+              </div>
+            </Link>
+          </Reveal>
+          <div className="lg:col-span-3 lg:col-start-10">
+            {articles.slice(1).map((a, i) => (
+              <Reveal key={a.slug} delay={i * 100}>
+                <Link href={`/insights/${a.slug}`} className="group block border-t border-ink/20 py-7">
+                  <p className="label mb-3">{a.kicker} · {a.date}</p>
+                  <h3 className="display text-[20px] leading-[1.5] transition-colors group-hover:text-copper">{a.title}</h3>
+                  <p className="small mt-2">{a.excerpt}</p>
+                </Link>
+              </Reveal>
             ))}
+            <p className="border-t border-ink/20 pt-7 text-[12px] text-ink/40">محتوى تعريفي عام، وليس استشارة قانونية.</p>
           </div>
         </div>
       </section>
 
-      <section className="wrap py-20">
-        <div className="flex flex-col items-start justify-between gap-8 border border-ink/15 bg-ivory p-10 md:flex-row md:items-center md:p-14">
-          <div>
-            <h2 className="h2 mb-3">ابدأ بسؤال، لا بملف كامل.</h2>
-            <p className="max-w-xl text-[14px] leading-[1.9] text-slate2">
-              أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Link href="/contact" className="btn-primary">نموذج التواصل</Link>
-            <a href={`tel:${site.phone}`} className="btn-ghost" dir="ltr">{site.phone}</a>
+      <section className="shell mt-24">
+        <div className="grid gap-10 border-t border-ink/15 pt-10 lg:grid-cols-3">
+          {site.offices.map((o) => (
+            <div key={o.city}>
+              <p className="label mb-2">{o.en}</p>
+              <p className="display text-[22px]">{o.city}</p>
+              <p className="small mt-2">{o.line}</p>
+              <p className="mt-2 text-[12.5px] text-ink/45" dir="ltr">{o.tel}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="shell mt-20 mb-4">
+        <div className="border border-ink/20 p-10 lg:p-14">
+          <div className="grid items-end gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-8">
+              <p className="label mb-4">Start</p>
+              <h2 className="h2">ابدأ بسؤال، لا بملف كامل.</h2>
+              <p className="body mt-3 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.</p>
+            </div>
+            <div className="flex flex-wrap gap-4 lg:col-span-4 lg:justify-end">
+              <Link href="/contact" className="btn-solid">نموذج التواصل</Link>
+              <WhatsApp variant="inline" />
+            </div>
           </div>
         </div>
       </section>

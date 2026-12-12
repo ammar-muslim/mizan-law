@@ -6,16 +6,17 @@ export default function Reveal({ children, as: Tag = 'div', className = '', dela
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const show = () => el.classList.add('is-in');
+    // safety net: never leave content hidden if the observer never fires
+    const timer = setTimeout(show, 1400 + delay);
+    if (typeof IntersectionObserver === 'undefined') { show(); return () => clearTimeout(timer); }
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
-        if (e.isIntersecting) {
-          setTimeout(() => el.classList.add('is-in'), delay);
-          io.unobserve(el);
-        }
+        if (e.isIntersecting) { setTimeout(show, delay); io.unobserve(el); }
       });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.04 });
     io.observe(el);
-    return () => io.disconnect();
+    return () => { clearTimeout(timer); io.disconnect(); };
   }, [delay]);
   return <Tag ref={ref} className={`reveal ${className}`}>{children}</Tag>;
 }

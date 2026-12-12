@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { site } from '../lib/site';
+import { site, WA } from '../lib/site';
 import Logo from './Logo';
 
 const nav = [
@@ -45,6 +45,18 @@ export default function Header() {
         <div className="hidden lg:block">
           <Link href="/contact" className="btn-line py-2.5 text-[12px]">اطلب استشارة</Link>
         </div>
+        <a
+          href={WA}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="تواصل عبر واتساب"
+          className="ms-auto me-3 flex h-10 w-10 items-center justify-center border border-ink/25 text-copper transition-colors hover:border-copper sm:hidden"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+            <path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L4 20.4l1.4-4A8.4 8.4 0 1 1 20.5 11.6Z" />
+            <path d="M8.7 9.2c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.6 1.4c.1.2 0 .4-.1.5l-.4.4c-.1.1-.2.3-.1.5.2.4.9 1.4 1.9 1.8.2.1.4.1.5-.1l.4-.5c.1-.1.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .5-.2 1.1-.6 1.4-.4.3-1 .4-1.6.2-1.2-.4-2.5-1.2-3.4-2.3-.8-1-1.3-2-1.4-2.7 0-.6.1-1.1.2-1.4Z" />
+          </svg>
+        </a>
         <button onClick={() => setOpen(!open)} aria-label="القائمة" className="flex h-10 w-10 items-center justify-center border border-ink/20 lg:hidden">
           <span className="space-y-[5px]">
             <span className="block h-px w-5 bg-ink" /><span className="block h-px w-5 bg-ink" /><span className="block h-px w-5 bg-ink" />

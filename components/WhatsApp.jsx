@@ -18,7 +18,7 @@ export default function WhatsApp({ variant = 'fixed' }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="تواصل عبر واتساب"
-      className="group fixed bottom-6 end-6 z-40 flex items-center gap-3 border border-ink/25 bg-paper/95 px-4 py-3 shadow-[0_10px_30px_-12px_rgba(14,27,42,.35)] backdrop-blur transition-colors hover:border-copper hover:bg-ink"
+      className="group fixed bottom-6 end-6 z-40 hidden items-center gap-3 sm:flex border border-ink/25 bg-paper/95 px-4 py-3 shadow-[0_10px_30px_-12px_rgba(14,27,42,.35)] backdrop-blur transition-colors hover:border-copper hover:bg-ink"
     >
       <span className="text-copper transition-colors group-hover:text-paper">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

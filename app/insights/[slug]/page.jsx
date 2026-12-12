@@ -1,4 +1,5 @@
 import Link from 'next/link';
+const arNum = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
 import { articles } from '../../../lib/data';
 import { site, img } from '../../../lib/site';
 import WhatsApp from '../../../components/WhatsApp';
@@ -35,7 +36,7 @@ export default async function Article({ params }) {
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-2 border-y border-ink/15 py-4 text-[12px] text-ink/65">
             <span>{a.author}</span>
             <span className="font-mono text-[10px] uppercase tracking-[0.14em]">{a.date}</span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em]">{a.minutes} MIN READ</span>
+            <span className="text-[11.5px] text-ink/60">{arNum(a.minutes)} دقائق قراءة</span>
           </div>
         </header>
 

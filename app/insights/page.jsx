@@ -7,7 +7,7 @@ export const metadata = { title: 'مقالات' };
 export default function Insights() {
   return (
     <>
-      <section className="shell pt-12 lg:pt-16">
+      <section className="shell pt-10 lg:pt-12">
         <p className="label">Notes from the File</p>
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7"><h1 className="h1">مقالات</h1></div>
@@ -21,15 +21,15 @@ export default function Insights() {
           {articles.map((a, i) => (
             <Reveal key={a.slug} delay={i * 60}>
               <Link href={`/insights/${a.slug}`} className="group grid gap-x-10 gap-y-4 border-b border-ink/15 py-10 lg:grid-cols-12">
-                <div className="lg:col-span-3">
-                  <p className="label">{a.kicker}</p>
-                  <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/50">{a.date}</p>
-                  <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/50">{a.minutes} MIN</p>
-                </div>
                 <div className="lg:col-span-9">
+                  <p className="label mb-3">{a.kicker}</p>
                   <h2 className="h3 max-w-3xl transition-colors group-hover:text-copper">{a.title}</h2>
                   <p className="body mt-3 max-w-2xl">{a.excerpt}</p>
-                  <p className="mt-4 text-[12px] text-ink/55">{a.author}</p>
+                  <p className="mt-4 text-[12px] text-ink/68">{a.author}</p>
+                </div>
+                <div className="lg:col-span-3 lg:pt-8">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink/65">{a.date}</p>
+                  <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/65">{a.minutes} MIN READ</p>
                 </div>
               </Link>
             </Reveal>

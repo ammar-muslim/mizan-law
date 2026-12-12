@@ -6,7 +6,8 @@
   html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
   body { @apply bg-paper text-ink font-sans; font-size: 17px; line-height: 1.95; }
   ::selection { background: #A8814E; color: #F3EFE7; }
-  h1, h2, h3, h4 { @apply font-display; font-weight: 700; }
+  h1 { @apply font-display; font-weight: 700; }
+  h2, h3, h4 { @apply font-display2; font-weight: 700; }
   .grid > *, .flex > * { min-width: 0; }
   img { max-width: 100%; }
 }
@@ -17,11 +18,11 @@
   .label { @apply font-mono text-[10.5px] uppercase; letter-spacing: 0.16em; color: #0E1B2AB8; }
   .label-ar { @apply text-[12px] text-ink/70; }
 
-  .display { @apply font-display; line-height: 1.28; letter-spacing: 0; }
-  .h1 { @apply display text-[clamp(2.6rem,6.2vw,5.4rem)]; }
-  .h2 { @apply display text-[clamp(1.9rem,3.4vw,3rem)]; }
-  .h3 { @apply display text-[clamp(1.35rem,1.9vw,1.75rem)]; line-height: 1.45; }
-  .h4 { @apply display text-[1.15rem]; line-height: 1.6; }
+  .display { @apply font-display2; line-height: 1.45; letter-spacing: 0; }
+  .h1 { @apply font-display text-[clamp(2.6rem,6.2vw,5.4rem)]; line-height: 1.22; letter-spacing: 0; }
+  .h2 { @apply font-display2 text-[clamp(1.9rem,3.4vw,3rem)]; line-height: 1.35; letter-spacing: 0; }
+  .h3 { @apply font-display2 text-[clamp(1.3rem,1.9vw,1.7rem)]; line-height: 1.5; letter-spacing: 0; }
+  .h4 { @apply font-display2 text-[1.15rem]; line-height: 1.65; letter-spacing: 0; }
 
   .lede { @apply text-[clamp(1.05rem,1.35vw,1.3rem)] text-ink/75; line-height: 1.95; }
   .body { @apply text-[16.5px] text-ink/80; line-height: 2.05; }

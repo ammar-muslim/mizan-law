@@ -10,6 +10,7 @@ module.exports = {
       },
       fontFamily: {
         display: ['"Aref Ruqaa"', '"Noto Naskh Arabic"', 'serif'],
+        display2: ['Amiri', '"Noto Naskh Arabic"', 'serif'],
         sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
         mono: ['"IBM Plex Mono"', 'monospace'],
       },

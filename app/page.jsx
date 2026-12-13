@@ -43,12 +43,12 @@ export default function Home() {
         <figure>
           <div className="parallax-media h-[44vh] w-full overflow-hidden bg-ink/5 sm:h-[60vh]">
             <Parallax className="h-full w-full" strength={0.1}>
-              <img src={img('hero')} alt="قاعة مكتبة بأقواس حجرية وإضاءة نحاسية" className="h-full w-full object-cover" />
+              <img src={img('hero')} alt="بهو حجري بأعمدة بيضاء وإضاءة نهارية باردة" className="h-full w-full object-cover" />
             </Parallax>
           </div>
           <figcaption className="shell caption">
             <span className="text-copper">—</span>
-            <span>صورة تعبيرية · العمارة الكلاسيكية للمكاتب القانونية</span>
+            <span>صورة تعبيرية · عمارة معاصرة بحجر فاتح</span>
           </figcaption>
         </figure>
       </Reveal>

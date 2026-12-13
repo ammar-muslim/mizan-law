@@ -43,6 +43,12 @@ export default function Header() {
   const nav = en ? navEn : navAr;
   const [open, setOpen] = useState(false);
   const [tight, setTight] = useState(false);
+  useEffect(() => { setOpen(false); }, [pathname]);
+  useEffect(() => {
+    const onKeyDown = (event) => { if (event.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
   useEffect(() => {
     const onScroll = () => setTight(window.scrollY > 40);
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -68,7 +74,7 @@ export default function Header() {
       </div>
       <div className={`shell flex items-center justify-between transition-all duration-500 ${tight ? 'h-16' : 'h-24'}`}>
         <Logo markSize={tight ? 26 : 30} />
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav aria-label={en ? "Main navigation" : "القائمة الرئيسية"} className="hidden items-center gap-6 lg:flex">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} className="group relative text-[13.5px] text-ink/80 transition-colors hover:text-ink">
               {n.label}
@@ -91,14 +97,14 @@ export default function Header() {
             <path d="M8.7 9.2c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.6 1.4c.1.2 0 .4-.1.5l-.4.4c-.1.1-.2.3-.1.5.2.4.9 1.4 1.9 1.8.2.1.4.1.5-.1l.4-.5c.1-.1.3-.2.5-.1l1.4.7c.2.1.3.2.3.4 0 .5-.2 1.1-.6 1.4-.4.3-1 .4-1.6.2-1.2-.4-2.5-1.2-3.4-2.3-.8-1-1.3-2-1.4-2.7 0-.6.1-1.1.2-1.4Z" />
           </svg>
         </a>
-        <button onClick={() => setOpen(!open)} aria-label="القائمة" className="flex h-10 w-10 items-center justify-center border border-ink/20 lg:hidden">
+        <button type="button" onClick={() => setOpen((value) => !value)} aria-label={open ? "إغلاق القائمة" : "فتح القائمة"} aria-expanded={open} aria-controls="mizan-mobile-nav" className="flex h-10 w-10 items-center justify-center border border-ink/20 lg:hidden">
           <span className="space-y-[5px]">
             <span className="block h-px w-5 bg-ink" /><span className="block h-px w-5 bg-ink" /><span className="block h-px w-5 bg-ink" />
           </span>
         </button>
       </div>
       {open && (
-        <div className="border-t border-ink/10 lg:hidden">
+        <div id="mizan-mobile-nav" className="border-t border-ink/10 lg:hidden">
           <div className="shell flex flex-col py-4">
             {nav.map((n) => (
               <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-ink/10 py-4 text-[15px]">{n.label}</Link>

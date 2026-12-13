@@ -1,10 +1,11 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { site, WA } from '../lib/site';
 import Logo from './Logo';
 
-const nav = [
+const navAr = [
   { href: '/practices', label: 'المجالات' },
   { href: '/team', label: 'الفريق' },
   { href: '/lawyers', label: 'ابحث عن محامٍ' },
@@ -15,7 +16,30 @@ const nav = [
   { href: '/contact', label: 'تواصل' },
 ];
 
+const navEn = [
+  { href: '/en', label: 'Home' },
+  { href: '/en/practices', label: 'Practices' },
+  { href: '/en/team', label: 'Team' },
+  { href: '/en/contact', label: 'Contact' },
+];
+
+const toEn = (path) => {
+  const p = (path || '/').replace(/\/$/, '');
+  if (p === '' || p === '/mizan-law') return '/en';
+  if (p.endsWith('/practices')) return '/en/practices';
+  if (p.endsWith('/team')) return '/en/team';
+  if (p.endsWith('/contact')) return '/en/contact';
+  return '/en';
+};
+const toAr = (path) => {
+  const p = (path || '/en').replace('/en', '').replace(/\/$/, '');
+  return p === '' ? '/' : p;
+};
+
 export default function Header() {
+  const pathname = usePathname() || '';
+  const en = pathname.startsWith('/en');
+  const nav = en ? navEn : navAr;
   const [open, setOpen] = useState(false);
   const [tight, setTight] = useState(false);
   useEffect(() => {
@@ -27,11 +51,15 @@ export default function Header() {
     <header className={`sticky top-0 z-50 bg-paper/95 backdrop-blur transition-all duration-500 ${tight ? 'shadow-[0_1px_0_rgba(14,27,42,.14)]' : ''}`}>
       <div className="hidden border-b border-ink/10 md:block">
         <div className="shell flex h-9 items-center justify-between">
-          <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">Riyadh · Jeddah · Dubai · Since 1998</p>
+          <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">{en ? 'Legal Counsel · Riyadh · Jeddah · Dubai' : 'Riyadh · Jeddah · Dubai · Since 1998'}</p>
           <div className="flex items-center gap-6 text-[11px] text-ink/65">
-            <span>{site.hours}</span>
+            <span>{en ? 'Sun – Thu, 9:00 am – 6:00 pm' : site.hours}</span>
             <span className="h-3 w-px bg-ink/15" />
             <a href={`mailto:${site.email}`} dir="ltr" className="hover:text-copper">{site.email}</a>
+            <span className="h-3 w-px bg-ink/15" />
+            <Link href={en ? toAr(pathname) : toEn(pathname)} className="font-mono text-[10px] uppercase tracking-[0.16em] text-copper hover:text-ink" aria-label={en ? 'النسخة العربية' : 'English version'}>
+              {en ? 'العربية' : 'EN'}
+            </Link>
           </div>
         </div>
       </div>
@@ -46,7 +74,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="hidden lg:block">
-          <Link href="/contact" className="btn-line py-2.5 text-[12px]">اطلب استشارة</Link>
+          <Link href={en ? '/en/contact' : '/contact'} className="btn-line py-2.5 text-[12px]">{en ? 'Request a consultation' : 'اطلب استشارة'}</Link>
         </div>
         <a
           href={WA}
@@ -72,7 +100,7 @@ export default function Header() {
             {nav.map((n) => (
               <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="border-b border-ink/10 py-4 text-[15px]">{n.label}</Link>
             ))}
-            <Link href="/contact" onClick={() => setOpen(false)} className="btn-solid mt-5">اطلب استشارة</Link>
+            <Link href={en ? '/en/contact' : '/contact'} onClick={() => setOpen(false)} className="btn-solid mt-5">{en ? 'Request a consultation' : 'اطلب استشارة'}</Link>
           </div>
         </div>
       )}

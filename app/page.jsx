@@ -13,45 +13,43 @@ import WhatsApp from '../components/WhatsApp';
 export default function Home() {
   return (
     <>
-      <section className="shell pt-10 lg:pt-12">
-        <div className="flex items-baseline justify-between">
-          <p className="label">Legal Counsel — Riyadh · Jeddah · Dubai</p>
-          <p className="label-ar hidden sm:block">منذ ١٩٩٨</p>
-        </div>
-        <div className="mt-8 grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-8">
-            <h1 className="h1">
-              <span className="block">مشورة قانونية</span>
-              <span className="block">تُبنى على فهم السوق،</span>
-              <span className="block text-copper2">لا على حفظ النصوص.</span>
-            </h1>
+      <section className="mizan-hero">
+        <div className="mizan-hero__inner shell">
+          <div className="mizan-hero__top">
+            <p className="label">LEGAL COUNSEL — RIYADH · JEDDAH · DUBAI</p>
+            <p className="label-ar">منذ ١٩٩٨</p>
           </div>
-          <div className="lg:col-span-4 lg:pt-4">
-            <p className="lede">
-              نعمل مع مجالس الإدارة والمساهمين والمستثمرين على المعاملات والمنازعات والامتثال.
-              نبدأ بالسؤال الذي يهم: ما القرار الذي ستتخذه، وما الذي يترتب عليه؟
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link href="/contact" className="btn-solid">اطلب استشارة</Link>
-              <WhatsApp variant="inline" />
+          <div className="mizan-hero__grid">
+            <div className="mizan-hero__copy">
+              <span className="mizan-kicker"><i /> ميزان وشركاه للمحاماة والاستشارات القانونية</span>
+              <h1 className="mizan-title">
+                <span>قراراتك</span>
+                <span>تحتاج إلى <em>رؤية.</em></span>
+                <span className="mizan-title__last">ونحن نرى ما وراء النص.</span>
+              </h1>
+              <p className="mizan-lede">نعمل مع مجالس الإدارة والمساهمين والمستثمرين على المعاملات والمنازعات والامتثال. نربط الرأي القانوني بالقرار التجاري، ونوضح لك الخيارات قبل أن تتحول إلى التزامات.</p>
+              <div className="mizan-hero__actions">
+                <Link href="/contact" className="mizan-btn">اطلب استشارة <span>↖</span></Link>
+                <WhatsApp variant="inline" />
+              </div>
+              <div className="mizan-hero__meta">
+                <span>الرياض · جدة · دبي</span><span>استشارات بالعربية والإنجليزية</span>
+              </div>
             </div>
+            <div className="mizan-hero__visual">
+              <div className="mizan-hero__image">
+                <img src={img('hero')} alt="مساحة معمارية حديثة تعكس الطابع المؤسسي للمكتب" />
+                <span className="mizan-hero__image-label">MIZAN & PARTNERS / 1998</span>
+              </div>
+              <div className="mizan-hero__seal"><span>ميزان</span><b>ثقة · وضوح · أثر</b></div>
+              <div className="mizan-hero__note"><span>01 / 03</span><span>منهج قانوني برؤية تجارية</span></div>
+            </div>
+          </div>
+          <div className="mizan-hero__bottom">
+            <span>قانون يفهم الأعمال</span><span>معاملات — منازعات — امتثال</span><span>اسحب لاكتشاف خدماتنا ↓</span>
           </div>
         </div>
       </section>
-
-      <Reveal className="mt-14">
-        <figure>
-          <div className="parallax-media h-[44vh] w-full overflow-hidden bg-ink/5 sm:h-[60vh]">
-            <Parallax className="h-full w-full" strength={0.1}>
-              <img src={img('hero')} alt="بهو حجري بأعمدة بيضاء وإضاءة نهارية باردة" className="h-full w-full object-cover" />
-            </Parallax>
-          </div>
-          <figcaption className="shell caption">
-            <span className="text-copper">—</span>
-            <span>عمارة معاصرة بحجر فاتح</span>
-          </figcaption>
-        </figure>
-      </Reveal>
 
       <section className="shell mt-20">
         <div className="grid gap-10 lg:grid-cols-12">

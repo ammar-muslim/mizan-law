@@ -56,7 +56,7 @@ export default async function Article({ params }) {
                       </div>
                       <figcaption className="caption">
                         <span className="text-copper">—</span>
-                        <span>صورة تعبيرية · {a.kicker}</span>
+                        <span>{a.kicker}</span>
                       </figcaption>
                     </figure>
                   )}

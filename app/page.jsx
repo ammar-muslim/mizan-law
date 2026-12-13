@@ -48,7 +48,7 @@ export default function Home() {
           </div>
           <figcaption className="shell caption">
             <span className="text-copper">—</span>
-            <span>صورة تعبيرية · عمارة معاصرة بحجر فاتح</span>
+            <span>عمارة معاصرة بحجر فاتح</span>
           </figcaption>
         </figure>
       </Reveal>

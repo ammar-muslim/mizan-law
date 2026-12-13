@@ -67,7 +67,7 @@ export default async function Practice({ params }) {
               </div>
               <figcaption className="caption mt-3">
                 <span className="text-copper">—</span>
-                <span>صورة تعبيرية · {p.en}</span>
+                <span>{p.en}</span>
               </figcaption>
             </figure>
 

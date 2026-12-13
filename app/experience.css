@@ -53,3 +53,13 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Alexandria','IBM Plex Sans Arabic'
 @media(max-width:900px){.mizan-hero{min-height:auto}.mizan-hero__grid{grid-template-columns:1fr;gap:1.6rem}.mizan-hero__visual{max-width:680px}.mizan-hero__image{height:clamp(270px,60vw,440px)}}
 @media(max-width:560px){.mizan-title{font-size:clamp(2.65rem,11vw,4rem)}.mizan-hero__seal{width:88px;height:88px;border-width:5px}.idx-row{grid-template-columns:2.4rem minmax(0,1fr);gap:.75rem}.idx-row>span:last-child{display:none}.idx-sub{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none!important}.mizan-hero__copy>*,.mizan-hero__visual,.mizan-hero__seal{animation:none!important}.reveal{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+
+/* Practice detail hierarchy and accessible section snapping */
+main .shell{position:relative}
+main .prose{max-width:68ch}
+main .prose p{font-size:clamp(.98rem,1.1vw,1.06rem);line-height:2.15}
+main .prose h2{margin-block:2.5rem 1rem}
+main .contents{border-color:rgba(18,60,53,.2)}
+.idx-row .idx-sub{display:block;max-height:none;opacity:.82;overflow:visible}
+.idx-row:hover .idx-sub{opacity:1}
+@media(min-width:1000px){html:has(.mizan-hero){scroll-behavior:smooth}}

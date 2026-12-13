@@ -30,7 +30,7 @@ export default function Insights() {
                 </div>
                 <div className="lg:col-span-3 lg:pt-8">
                   <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink/65">{a.date}</p>
-                  <p className="mt-1 text-[11.5px] text-ink/60">{arNum(a.minutes)} دقائق قراءة</p>
+                  <p className="mt-1 whitespace-nowrap text-[11.5px] text-ink/60">{arNum(a.minutes)} دقائق قراءة</p>
                 </div>
               </Link>
             </Reveal>

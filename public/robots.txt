@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ammar-muslim.github.io/mizan-law/sitemap.xml

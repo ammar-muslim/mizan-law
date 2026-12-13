@@ -48,7 +48,7 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
   return (
-    <header className={`sticky top-0 z-50 bg-paper/95 backdrop-blur transition-all duration-500 ${tight ? 'shadow-[0_1px_0_rgba(19,41,29,.14)]' : ''}`}>
+    <header className={`sticky top-0 z-50 bg-paper/95 backdrop-blur transition-all duration-500 ${tight ? 'shadow-[0_1px_0_rgba(24,24,24,.14)]' : ''}`}>
       <div className="hidden border-b border-ink/10 md:block">
         <div className="shell flex h-9 items-center justify-between">
           <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">{en ? 'Legal Counsel · Riyadh · Jeddah · Dubai' : 'Riyadh · Jeddah · Dubai · Since 1998'}</p>

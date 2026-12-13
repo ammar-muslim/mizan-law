@@ -4,7 +4,7 @@ import Footer from '../components/Footer';
 import WhatsApp from '../components/WhatsApp';
 import { site } from '../lib/site';
 
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#13291D' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#4A1220' };
 
 export const metadata = {
   robots: { index: false, follow: false },

@@ -4,10 +4,10 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#13291D',
-        paper: '#F4F1E8',
-        copper: '#5B7A55',
-        copper2: '#4E6B4A',
+        ink: '#4A1220',
+        paper: '#FFFFFF',
+        copper: '#7A1F32',
+        copper2: '#5E1626',
       },
       fontFamily: {
         display: ['"Aref Ruqaa"', '"Noto Naskh Arabic"', 'serif'],

@@ -107,3 +107,7 @@ section{scroll-margin-top:104px}
  .reveal{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
  .practice-card,.case-card,.article-card,.lift{transition:none}
 }
+/* Page-level blur reveal: only non-hero sections, with a JS-safe fallback */
+html.mizan-motion-ready main>section.mizan-section-pending:not(.mizan-section-in){opacity:0;filter:blur(9px);transform:translateY(26px);transition:opacity .9s var(--ease),filter .9s var(--ease),transform .9s var(--ease)}
+html.mizan-motion-ready main>section.mizan-section-in{opacity:1;filter:blur(0);transform:none;transition:opacity .9s var(--ease),filter .9s var(--ease),transform .9s var(--ease)}
+@media(prefers-reduced-motion:reduce){html.mizan-motion-ready main>section.mizan-section-pending{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}}

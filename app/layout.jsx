@@ -3,6 +3,7 @@ import './experience.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import WhatsApp from '../components/WhatsApp';
+import Motion from '../components/Motion';
 import { site } from '../lib/site';
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#123c35' };
@@ -27,6 +28,7 @@ export default function RootLayout({ children }) {
         <main id="main">{children}</main>
         <WhatsApp />
         <Footer />
+        <Motion />
       </body>
     </html>
   );

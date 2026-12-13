@@ -40,6 +40,7 @@ export default function Footer() {
             <li>{site.email}</li>
             <li><Link href="/cases" className="hover:text-copper">دراسات حالة</Link></li>
             <li><Link href="/lawyers" className="hover:text-copper">ابحث عن محامٍ</Link></li>
+            <li><Link href="/why-us" className="hover:text-copper">لماذا نحن</Link></li>
             <li><Link href="/awards" className="hover:text-copper">الاعتمادات</Link></li>
             <li><Link href="/careers" className="hover:text-copper">الوظائف</Link></li>
             <li><Link href="/faq" className="hover:text-copper">أسئلة شائعة</Link></li>

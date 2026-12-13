@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { team } from '../lib/data';
 import { practices } from '../lib/practices';
 import { site } from '../lib/site';
+import { ar } from '../lib/num';
 
 const AREAS = ['الكل', ...practices.map((p) => p.title)];
 const OFFICES = ['الكل', 'الرياض', 'جدة', 'دبي'];
@@ -46,7 +47,7 @@ export default function LawyerFinder() {
       </div>
 
       <p className="mt-6 text-[12px] text-ink/60">
-        {results.length === 0 ? 'لا يوجد شريك يطابق هذا الاختيار. فريق المجال يعمل عليه، ويمكن تحويلك إليه.' : `${results.length} من الشركاء يطابقون اختيارك.`}
+        {results.length === 0 ? 'لا يوجد شريك يطابق هذا الاختيار. فريق المجال يعمل عليه، ويمكن تحويلك إليه.' : `${ar(results.length, 1)} من الشركاء يطابقون اختيارك.`}
       </p>
 
       <div className="mt-4 border-t border-ink/20">

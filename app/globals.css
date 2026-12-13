@@ -148,3 +148,64 @@ section{scroll-margin-top:100px}
  .btn,.btn-solid{min-height:48px;padding:.85rem 1.2rem}
 }
 @media(prefers-reduced-motion:reduce){img{transition:none}}
+
+
+/* === MIZAN / contemporary institutional identity === */
+:root{--mizan-green:#123b34;--mizan-green-2:#1c5146;--mizan-copper:#bd8657;--mizan-paper:#f2f0e8;--mizan-ink:#172a27}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:#f2f0e8;color:#172a27}
+h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
+::selection{background:#c5a47a;color:#123b34}
+.site-header{background:rgba(242,240,232,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(18,59,52,.14)}
+.mizan-hero{position:relative;min-height:calc(100svh - 82px);display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 12% 10%,rgba(189,134,87,.14),transparent 38%),linear-gradient(125deg,#f2f0e8 0%,#e8e9df 100%);border-bottom:1px solid rgba(18,59,52,.18)}
+.mizan-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(18,59,52,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(18,59,52,.045) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000,transparent 75%);pointer-events:none}
+.mizan-hero__inner{position:relative;z-index:1;width:100%;padding-top:clamp(1.5rem,3vh,2.5rem);padding-bottom:1.4rem}
+.mizan-hero__top,.mizan-hero__bottom{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid rgba(18,59,52,.18);padding-bottom:1rem}
+.mizan-hero__bottom{border-top:1px solid rgba(18,59,52,.18);border-bottom:0;padding:1rem 0 0;font-size:.72rem;color:rgba(23,42,39,.62)}
+.mizan-hero__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);align-items:center;gap:clamp(2rem,6vw,6rem);padding-block:clamp(2rem,5vh,4rem)}
+.mizan-hero__copy{max-width:700px}
+.mizan-kicker{display:flex;align-items:center;gap:.7rem;color:#1c5146;font-size:.78rem;font-weight:600;margin-bottom:1.2rem}
+.mizan-kicker i{width:25px;height:2px;background:#bd8657}
+.mizan-title{display:flex;flex-direction:column;gap:.04em;margin:0;color:#123b34;font-size:clamp(2.9rem,5.8vw,6rem);font-weight:700;line-height:1.36;letter-spacing:-.045em}
+.mizan-title em{font-style:normal;color:#bd8657}
+.mizan-title__last{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:clamp(1.15rem,2vw,1.65rem);font-weight:400;letter-spacing:0;color:rgba(23,42,39,.72);margin-top:.65rem}
+.mizan-lede{max-width:37rem;margin-top:1.5rem;font-size:clamp(1rem,1.2vw,1.15rem);line-height:2.05;color:rgba(23,42,39,.76)}
+.mizan-hero__actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem;margin-top:1.7rem}
+.mizan-btn{display:inline-flex;align-items:center;gap:2rem;padding:1rem 1.4rem;background:#123b34;color:#fff;border:1px solid #123b34;font-size:.9rem;transition:transform .3s,background .3s}
+.mizan-btn:hover{background:#1c5146;transform:translateY(-3px)}
+.mizan-hero__meta{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(18,59,52,.16);font-size:.72rem;color:rgba(23,42,39,.6)}
+.mizan-hero__visual{position:relative;min-width:0;padding:1.2rem 0 1.8rem 1.5rem}
+.mizan-hero__image{height:clamp(330px,53vh,560px);position:relative;overflow:hidden;background:#d7d9d0;box-shadow:20px 20px 0 rgba(18,59,52,.09)}
+.mizan-hero__image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,24,21,.48))}
+.mizan-hero__image img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);filter:saturate(.72) contrast(1.04)}
+.mizan-hero__image:hover img{transform:scale(1.04)}
+.mizan-hero__image-label{position:absolute;z-index:1;bottom:1rem;inset-inline-start:1.2rem;color:white;font:10px 'IBM Plex Mono',monospace;letter-spacing:.14em}
+.mizan-hero__seal{position:absolute;top:0;inset-inline-end:-.4rem;width:112px;height:112px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#bd8657;color:#fff;box-shadow:0 14px 35px rgba(18,59,52,.18);transform:rotate(8deg)}
+.mizan-hero__seal span{font-family:'Noto Serif Arabic',serif;font-size:1.5rem;font-weight:700}
+.mizan-hero__seal b{font-size:.55rem;font-weight:400}
+.mizan-hero__note{position:absolute;bottom:0;inset-inline-start:0;display:flex;gap:1.3rem;background:#123b34;color:#fff;padding:.85rem 1.1rem;font-size:.68rem}
+.mizan-hero__note span:first-child{color:#d7b28a;font-family:'IBM Plex Mono',monospace}
+@keyframes mizanRise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.mizan-hero__copy>*{animation:mizanRise .85s cubic-bezier(.2,.8,.2,1) both}
+.mizan-hero__copy>*:nth-child(2){animation-delay:.1s}.mizan-hero__copy>*:nth-child(3){animation-delay:.2s}.mizan-hero__copy>*:nth-child(4){animation-delay:.3s}.mizan-hero__visual{animation:mizanRise 1s .18s cubic-bezier(.2,.8,.2,1) both}
+.reveal{will-change:opacity,transform}
+.reveal.is-in{transition-duration:1s}
+.lift,.idx-row,.practice-card,.case-card,.article-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s}
+.lift:hover,.practice-card:hover,.case-card:hover,.article-card:hover{transform:translateY(-5px);box-shadow:0 22px 50px -35px rgba(18,59,52,.45)}
+@media(max-width:900px){
+ .mizan-hero{min-height:auto}
+ .mizan-hero__grid{grid-template-columns:1fr;gap:2rem;padding-block:2rem}
+ .mizan-hero__visual{padding:0 0 1.5rem 1rem;max-width:680px;width:100%;margin-inline:auto}
+ .mizan-hero__image{height:clamp(250px,52vw,420px)}
+ .mizan-title{font-size:clamp(2.8rem,9vw,4.8rem)}
+}
+@media(max-width:560px){
+ .mizan-hero__top{align-items:flex-start;flex-direction:column;gap:.4rem}
+ .mizan-hero__inner{padding-top:1.2rem}
+ .mizan-hero__grid{padding-block:1.5rem}
+ .mizan-title{font-size:clamp(2.45rem,11vw,3.8rem);line-height:1.4}
+ .mizan-title__last{font-size:1.1rem}
+ .mizan-hero__seal{width:82px;height:82px}
+ .mizan-hero__seal span{font-size:1.15rem}
+ .mizan-hero__bottom{font-size:.62rem;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){.mizan-hero__copy>*,.mizan-hero__visual{animation:none!important}}

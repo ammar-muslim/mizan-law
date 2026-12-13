@@ -135,6 +135,36 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="shell mt-16">
+        <div className="border-t border-ink/20 pt-10">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="label">Closed Files</p>
+              <p className="h3 mt-3 max-w-xl">ثلاثة ملفات كما أُغلقت: النوع، والحجم، والمدة، والنتيجة.</p>
+            </div>
+            <Link href="/cases" className="btn-line">دراسات الحالة</Link>
+          </div>
+          <div className="mt-8 grid gap-px bg-ink/15 sm:grid-cols-3">
+            <div className="bg-paper p-6">
+              <p className="num text-[26px] leading-none">٧٨٪</p>
+              <p className="mt-3 text-[12.5px] text-ink/70">من مطالب التحكيم في ملف إنشاءات حُكم بها لصالح العميل</p>
+            </div>
+            <div className="bg-paper p-6">
+              <p className="num text-[26px] leading-none">٩٪</p>
+              <p className="mt-3 text-[12.5px] text-ink/70">خفض في ثمن صفقة استحواذ بعد فحص نافٍ للجهالة</p>
+            </div>
+            <div className="bg-paper p-6">
+              <p className="num text-[26px] leading-none">٧ أشهر</p>
+              <p className="mt-3 text-[12.5px] text-ink/70">لتسوية نزاع مساهمين بدل مسار تقاضٍ أطول</p>
+            </div>
+          </div>
+          <figure className="mt-10 max-w-3xl border-s-2 border-copper ps-6">
+            <blockquote className="text-[17px] leading-[1.95] text-ink/85">«كنت متوقع مذكرة من ستين صفحة. وصلتني ورقة واحدة تقول لي أعمل إيه الاثنين الصبح، وتحتها الدليل.»</blockquote>
+            <figcaption className="mt-3 text-[11.5px] text-ink/65">المدير القانوني · شركة تقنية، الرياض</figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section className="shell mt-24">
         <div className="mb-10 flex items-end justify-between gap-6">
           <div>
@@ -206,7 +236,7 @@ export default function Home() {
               <p className="body mt-3 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.</p>
             </div>
             <div className="flex flex-wrap gap-4 lg:col-span-4 lg:justify-end">
-              <Link href="/contact" className="btn-solid">نموذج التواصل</Link>
+              <Link href="/contact" className="btn-solid">تواصل معنا</Link>
               <WhatsApp variant="inline" />
             </div>
           </div>

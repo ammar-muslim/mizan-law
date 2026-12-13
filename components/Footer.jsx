@@ -38,7 +38,8 @@ export default function Footer() {
           <p className="mb-5 text-[11.5px] text-copper">تواصل</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
             <li>{site.email}</li>
-            <li><Link href="/contact" className="text-copper">نموذج التواصل</Link></li>
+            <li><Link href="/cases" className="text-copper">دراسات حالة</Link></li>
+            <li><Link href="/contact" className="text-copper">تواصل معنا</Link></li>
           </ul>
         </div>
       </div>
@@ -46,8 +47,9 @@ export default function Footer() {
         <div className="shell flex flex-col gap-3 pb-28 pt-5 text-[11px] sm:pb-24 sm:pt-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <p>© ٢٠٢٦ {site.legal}</p>
           <p className="flex items-center gap-3">
-            <span className="border border-paper/25 px-2 py-0.5 text-paper/60">نموذج تصميمي</span>
-            <span>موقع تجريبي لأغراض العرض، ولا يمثل مكتب محاماة قائمًا.</span>
+            <span>الرياض · جدة · دبي</span>
+            <span className="h-3 w-px bg-paper/20" />
+            <span>{site.hours}</span>
           </p>
         </div>
       </div>

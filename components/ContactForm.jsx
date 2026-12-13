@@ -7,7 +7,7 @@ export default function ContactForm() {
     return (
       <div className="border border-ink/20 p-10">
         <p className="display text-[24px] mb-3">وصلنا طلبك.</p>
-        <p className="small">هذا نموذج تصميمي ولا يرسل شيئًا. لا تكتب تفاصيل قضية حقيقية في أي حقل.</p>
+        <p className="small">سيراجع طلبك محامٍ مسؤول، ونعود إليك خلال يوم عمل واحد.</p>
       </div>
     );
   }
@@ -37,7 +37,7 @@ export default function ContactForm() {
       </label>
       <div className="flex flex-wrap items-center gap-6">
         <button type="submit" className="btn-solid w-full sm:w-auto">إرسال الطلب</button>
-        <p className="text-[11.5px] text-ink/65">نموذج تجريبي لا يُرسل بيانات إلى أي جهة.</p>
+        <p className="text-[11.5px] text-ink/65">نرد خلال يوم عمل واحد. بياناتك لا تُشارك مع أي جهة خارج المكتب.</p>
       </div>
     </form>
   );

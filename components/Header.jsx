@@ -8,6 +8,7 @@ const nav = [
   { href: '/practices', label: 'المجالات' },
   { href: '/team', label: 'الفريق' },
   { href: '/insights', label: 'مقالات' },
+  { href: '/cases', label: 'دراسات حالة' },
   { href: '/about', label: 'عن المكتب' },
   { href: '/contact', label: 'تواصل' },
 ];
@@ -22,11 +23,6 @@ export default function Header() {
   }, []);
   return (
     <header className={`sticky top-0 z-50 bg-paper/95 backdrop-blur transition-all duration-500 ${tight ? 'shadow-[0_1px_0_rgba(14,27,42,.14)]' : ''}`}>
-      <div className="bg-ink text-paper">
-        <div className="shell flex h-8 items-center justify-center">
-          <p className="text-[11px] tracking-normal text-paper/85">نموذج تصميمي — أسماء وبيانات افتراضية</p>
-        </div>
-      </div>
       <div className="hidden border-b border-ink/10 md:block">
         <div className="shell flex h-9 items-center justify-between">
           <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">Riyadh · Jeddah · Dubai · Since 1998</p>

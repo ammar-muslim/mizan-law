@@ -57,7 +57,7 @@ export default function Team() {
             <p className="h3">تريد التحدث إلى محامٍ محدد؟</p>
           </div>
           <div className="flex flex-wrap items-center gap-6">
-            <Link href="/contact" className="btn-solid">نموذج التواصل</Link>
+            <Link href="/contact" className="btn-solid">تواصل معنا</Link>
             <WhatsApp variant="inline" />
           </div>
         </div>

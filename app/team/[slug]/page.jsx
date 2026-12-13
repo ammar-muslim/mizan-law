@@ -39,6 +39,10 @@ export default async function Member({ params }) {
               ))}
             </dl>
             <div className="mt-6">
+              <p className="label-ar mb-3">قبل الانضمام</p>
+              <p className="text-[13px] leading-[1.95] text-ink/75">{m.prior}</p>
+            </div>
+            <div className="mt-6">
               <p className="label-ar mb-3">التأهيل</p>
               <ul className="space-y-2 text-[13px] text-ink/72">
                 {m.edu.map((e) => <li key={e} className="border-b border-ink/10 pb-2">{e}</li>)}

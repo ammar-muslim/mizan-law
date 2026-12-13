@@ -15,7 +15,7 @@ export default function Team() {
         <div className="mt-6 grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7"><h1 className="h1">الفريق</h1></div>
           <div className="lg:col-span-5 lg:pt-4">
-            <p className="lede">ثمانية محامين ومستشارين. كل واحد مسؤول عن مجال محدد، وكل تكليف يُسند إلى واحد منهم يبقى معه حتى النهاية.</p>
+            <p className="lede">شريكان يقودان المكتب، ويعمل معهما أكثر من ثلاثين محاميًا ومستشارًا. كل تكليف يُسند إلى محامٍ مسؤول واحد يبقى معه حتى النهاية.</p>
           </div>
         </div>
         <div className="mt-10">
@@ -48,6 +48,9 @@ export default function Team() {
             </Reveal>
           ))}
         </div>
+        <p className="mt-8 max-w-[70ch] text-[13.5px] leading-[2] text-ink/70">
+          إلى جانب الشريكين، يعمل في المكتب أكثر من ثلاثين محاميًا ومستشارًا موزعين على المجالات الثمانية، وفريق دعم من الباحثين القانونيين والمترجمين. تُبنى فرق التكليف من الشريك المسؤول عن المجال، ومحامٍ أول، ومحامٍ، وباحث، بحسب حجم الملف.
+        </p>
       </section>
 
       <section id="contact" className="shell mt-16 scroll-mt-24">

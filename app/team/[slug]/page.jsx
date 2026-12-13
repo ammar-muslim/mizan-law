@@ -39,6 +39,10 @@ export default async function Member({ params }) {
               ))}
             </dl>
             <div className="mt-6">
+              <p className="label-ar mb-3">الترخيص</p>
+              <p className="text-[13px] leading-[1.95] text-ink/75">{m.bars}</p>
+            </div>
+            <div className="mt-6">
               <p className="label-ar mb-3">قبل الانضمام</p>
               <p className="text-[13px] leading-[1.95] text-ink/75">{m.prior}</p>
             </div>
@@ -49,6 +53,19 @@ export default async function Member({ params }) {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="shell mt-16">
+        <p className="label mb-4">Selected Matters</p>
+        <h2 className="h3 mb-6">تكليفات مختارة</h2>
+        <div className="border-t border-ink/20">
+          {m.matters.map((x, i) => (
+            <div key={x} className="grid gap-x-8 gap-y-2 border-b border-ink/15 py-5 sm:grid-cols-12">
+              <span className="num text-[13px] sm:col-span-1">{i + 1 < 10 ? '٠' + (i + 1) : i + 1}</span>
+              <p className="body sm:col-span-11">{x}</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -70,7 +87,6 @@ export default async function Member({ params }) {
             <div className="border border-ink/20 p-7">
               <p className="label-ar mb-3">Direct</p>
               <p className="text-[13px] text-ink/80" dir="ltr">{site.email}</p>
-              <p className="mt-1 text-[13px] text-ink/80">{site.email}</p>
               <Link href="/contact" className="btn-solid mt-5 w-full">تواصل بشأن ملف</Link>
               <div className="mt-3 flex justify-center"><WhatsApp variant="inline" /></div>
             </div>

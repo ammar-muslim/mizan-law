@@ -12,9 +12,8 @@ const rankings = [
 ];
 
 const people = [
-  ['غيث الشمري', 'Chambers Global — Band 1، تحكيم', 'منذ ٢٠٢١'],
-  ['لينا الحربي', 'Legal 500 — Leading Individual، شركات', 'منذ ٢٠٢٢'],
-  ['معاذ الجهني', 'Who\'s Who Legal — Arbitration', 'منذ ٢٠٢٤'],
+  ['نواف بن خالد البواردي', 'Chambers Global — Band 1، شركات وصفقات', 'منذ ٢٠٢١'],
+  ['مروان بن صالح الشبانات', 'Legal 500 — Leading Individual، تحكيم', 'منذ ٢٠٢٢'],
 ];
 
 export default function Awards() {

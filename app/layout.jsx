@@ -7,6 +7,7 @@ import { site } from '../lib/site';
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0E1B2A' };
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: { default: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, template: `%s — ${site.name}` },
   description: 'شركة محاماة سعودية تعمل مع الشركات والمستثمرين والجهات الحكومية في المعاملات والمنازعات والامتثال. الرياض · جدة · دبي.',
   openGraph: {
@@ -25,7 +26,7 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
       </head>
       <body>
         <a href="#main" className="skip-link">تجاوز إلى المحتوى</a>

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { faqs } from '../../lib/faq';
 import Reveal from '../../components/Reveal';
+import Accordion from '../../components/Accordion';
 
 export const metadata = { title: 'أسئلة شائعة' };
 
@@ -17,23 +18,7 @@ export default function Faq() {
         </div>
       </section>
       <section className="shell mt-14">
-        <div className="border-t border-ink/20">
-          {faqs.map((f, i) => (
-            <Reveal key={f.q} delay={i * 40}>
-              <details className="group border-b border-ink/15">
-                <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6">
-                  <span className="h4 max-w-3xl">{f.q}</span>
-                  <span className="mt-1 shrink-0 text-copper2 transition-transform duration-300 group-open:rotate-45" aria-hidden>+</span>
-                </summary>
-                <p className="body max-w-3xl pb-7">{f.a}</p>
-              </details>
-            </Reveal>
-          ))}
-        </div>
-        <div className="mt-12 flex flex-wrap items-center gap-6">
-          <p className="h3">سؤالك غير موجود؟</p>
-          <Link href="/contact" className="btn-solid">اكتبه لنا</Link>
-        </div>
+        <Accordion items={faqs} />
       </section>
     </>
   );

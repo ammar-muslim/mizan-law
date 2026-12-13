@@ -94,3 +94,28 @@
 .skip-link { position: fixed; inset-inline-start: 1rem; top: -4rem; z-index: 100; background: #0E1B2A; color: #F3EFE7; padding: .6rem 1rem; font-size: 13px; transition: top .25s; }
 .skip-link:focus { top: 1rem; }
 :focus-visible { outline: 2px solid #A8814E; outline-offset: 3px; }
+
+/* marquee */
+.marquee { overflow: hidden; position: relative; }
+.marquee-track { display: flex; width: max-content; animation: marqueeMove var(--marquee-speed, 46s) linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-row { display: flex; align-items: center; }
+.marquee-item { display: inline-flex; align-items: center; gap: .8rem; padding-inline: 1.9rem; white-space: nowrap; }
+.marquee-dot { display: inline-block; width: 4px; height: 4px; background: #8A6437; }
+@keyframes marqueeMove { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+.marquee-static .marquee-track { animation: none; }
+
+/* hover lift for cards and rows */
+.lift { transition: transform .5s cubic-bezier(.16,.84,.44,1), background-color .5s ease, border-color .5s ease; }
+.lift:hover { transform: translateY(-3px); }
+.row-hover { transition: background-color .4s ease, padding-inline .4s ease; }
+.row-hover:hover { background-color: rgba(255,255,255,.45); }
+
+/* hero parallax shell */
+.parallax-media { overflow: hidden; }
+.parallax-media img { will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  .lift:hover { transform: none; }
+}

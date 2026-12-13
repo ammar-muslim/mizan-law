@@ -1,4 +1,5 @@
 import { ar } from '../../../lib/num';
+import Accordion from '../../../components/Accordion';
 import Link from 'next/link';
 import { practices } from '../../../lib/practices';
 import { team } from '../../../lib/data';
@@ -101,17 +102,7 @@ export default async function Practice({ params }) {
             <div id="faq" className="mt-16 scroll-mt-28">
               <p className="label-ar mb-4">Questions</p>
               <h2 className="h2 mb-8">أسئلة يطرحها العملاء</h2>
-              <div className="border-t border-ink/15">
-                {p.faqs.map((f) => (
-                  <details key={f.q} className="group border-b border-ink/15 py-6">
-                    <summary className="flex cursor-pointer items-start justify-between gap-6 marker:content-none">
-                      <span className="display text-[19px] leading-[1.6]">{f.q}</span>
-                      <span className="mt-1 text-copper transition group-open:rotate-45" aria-hidden>+</span>
-                    </summary>
-                    <p className="mt-3 max-w-[62ch] text-[15px] leading-[2] text-ink/80">{f.a}</p>
-                  </details>
-                ))}
-              </div>
+              <Accordion items={p.faqs} />
             </div>
           </div>
 

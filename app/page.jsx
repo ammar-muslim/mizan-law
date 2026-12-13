@@ -2,6 +2,9 @@ import Link from 'next/link';
 import { img, site } from '../lib/site';
 import { practices } from '../lib/practices';
 import { articles, stats } from '../lib/data';
+import Counter from '../components/Counter';
+import Marquee from '../components/Marquee';
+import Parallax from '../components/Parallax';
 import PracticeIndex from '../components/PracticeIndex';
 import CasePath from '../components/CasePath';
 import Reveal from '../components/Reveal';
@@ -38,8 +41,10 @@ export default function Home() {
 
       <Reveal className="mt-14">
         <figure>
-          <div className="h-[44vh] w-full overflow-hidden bg-ink/5 sm:h-[60vh]">
-            <img src={img('hero')} alt="قاعة مكتبة بأقواس حجرية وإضاءة نحاسية" className="h-full w-full object-cover" />
+          <div className="parallax-media h-[44vh] w-full overflow-hidden bg-ink/5 sm:h-[60vh]">
+            <Parallax className="h-full w-full" strength={0.1}>
+              <img src={img('hero')} alt="قاعة مكتبة بأقواس حجرية وإضاءة نحاسية" className="h-full w-full object-cover" />
+            </Parallax>
           </div>
           <figcaption className="shell caption">
             <span className="text-copper">—</span>
@@ -128,11 +133,25 @@ export default function Home() {
         <div className="grid grid-cols-2 gap-y-10 border-b border-ink/15 pb-12 lg:grid-cols-4">
           {stats.map((s) => (
             <div key={s.l} className="px-1">
-              <p className="num text-[44px] leading-none">{s.k}</p>
+              <p className="num text-[44px] leading-none"><Counter value={s.k.replace(/[+٪]/g, '')} suffix={s.k.includes('+') ? '+' : s.k.includes('٪') ? '٪' : ''} /></p>
               <p className="mt-3 text-[12px] text-ink/65">{s.l}</p>
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="mt-16 border-y border-ink/15 py-4">
+        <Marquee
+          items={[
+            'Chambers Global ٢٠٢٦ — نطاق ١ في الشركات والصفقات',
+            ...articles.map((a) => `${a.kicker} · ${a.title}`),
+            'Legal 500 EMEA ٢٠٢٦ — نطاق ٢ في التحكيم',
+            'مكتب ثالث في دبي منذ ٢٠١٩',
+            'IFLR1000 ٢٠٢٥ — مكتب مُصنّف في أسواق المال',
+          ]}
+          speed={54}
+          className="text-[12.5px] text-ink/70"
+        />
       </section>
 
       <section className="shell mt-16">

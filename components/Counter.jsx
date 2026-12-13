@@ -36,5 +36,5 @@ export default function Counter({ value, suffix = '', className = '', duration =
     return () => { clearTimeout(fallback); cancelAnimationFrame(raf); io.disconnect(); };
   }, [target, duration]);
 
-  return <span ref={ref} className={className}>{ar(n)}{suffix}</span>;
+  return <span ref={ref} className={className}>{ar(n, 1)}{suffix}</span>;
 }

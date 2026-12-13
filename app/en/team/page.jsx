@@ -10,6 +10,13 @@ const bios = {
   'marwan-alshabanat': 'Handles construction disputes and commercial arbitration, and has appeared in more than 120 hearings before the commercial courts. He reads the site records and correspondence before the contract, because the facts decide. He puts a written assessment before the first hearing and updates it as the record changes.',
 };
 
+const nameEn = { 'nawaf-albwardi': 'Nawaf bin Khalid Al-Bwardi', 'marwan-alshabanat': 'Marwan bin Saleh Al-Shabanat' };
+const officesEn = { 'nawaf-albwardi': 'Riyadh', 'marwan-alshabanat': 'Riyadh · Dubai' };
+const barsEn = {
+  'nawaf-albwardi': 'Member, Saudi Bar Association · Licensed to appear before the Courts of Appeal',
+  'marwan-alshabanat': 'Member, Saudi Bar Association · Accredited arbitrator, Commercial Arbitration Centre',
+};
+
 const roles = { 'nawaf-albwardi': 'Founding partner · Corporate & M&A', 'marwan-alshabanat': 'Partner · Arbitration, Construction & Litigation' };
 const prior = {
   'nawaf-albwardi': 'Eight years in-house at a listed industrial group, then three years at a commercial firm in Riyadh.',
@@ -35,14 +42,14 @@ export default function TeamEn() {
             <Reveal key={m.slug} delay={i * 60}>
               <div className="grid gap-x-10 gap-y-4 border-b border-ink/15 py-10 lg:grid-cols-12">
                 <div className="lg:col-span-4">
-                  <h2 className="display text-[clamp(1.5rem,2.4vw,2.1rem)]">{m.name}</h2>
+                  <h2 className="display text-[clamp(1.5rem,2.4vw,2.1rem)]">{nameEn[m.slug]}</h2>
                   <p className="mt-2 text-[12.5px] text-copper2">{roles[m.slug]}</p>
-                  <p className="mt-4 text-[12px] text-ink/60">{m.offices.join(' · ')} · {m.langs}</p>
+                  <p className="mt-4 text-[12px] text-ink/60">{officesEn[m.slug]} · Arabic &amp; English</p>
                 </div>
                 <div className="lg:col-span-8">
                   <p className="body">{bios[m.slug]}</p>
                   <p className="small mt-4">{prior[m.slug]}</p>
-                  <p className="mt-4 text-[12px] text-ink/60">{m.bars}</p>
+                  <p className="mt-4 text-[12px] text-ink/60">{barsEn[m.slug]}</p>
                   <div className="mt-5 flex flex-wrap gap-6">
                     <a href={`mailto:${site.email}`} className="text-[12.5px] text-copper hover:underline" dir="ltr">{site.email}</a>
                     <Link href="/en/contact" className="text-[12.5px] text-copper hover:underline">Contact the firm</Link>

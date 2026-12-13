@@ -134,3 +134,15 @@ html.mizan-motion-ready main>section.mizan-section-in{opacity:1;filter:blur(0);t
 [dir="ltr"][lang="en"] .mizan-section-in{opacity:1;filter:blur(0);transform:none}
 @media(max-width:900px){[dir="ltr"][lang="en"] main>section:first-child{padding-block:2.2rem}[dir="ltr"][lang="en"] .h1{font-size:clamp(2.45rem,8vw,4.2rem)}}
 @media(prefers-reduced-motion:reduce){[dir="ltr"][lang="en"] main>section:first-child,[dir="ltr"][lang="en"] .mizan-section-pending{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}}
+
+/* One coherent Mizan palette: remove legacy wine/burgundy tokens from the earlier theme. */
+:root{--mizan-wine:#123b34;--mizan-wine-deep:#0c2924;--mizan-cream:#f2f0e8;--mizan-gold:#bd8657}
+::selection{background:#123b34;color:#fff}
+.label,.eyebrow{color:#1c5146}
+.num,.idx-n,.marquee-dot{color:#bd8657}
+.idx-row:hover .idx-title,.path-step.is-on .path-title,.path-step:hover .path-title{color:#bd8657}
+.path-fill,.marquee-dot{background-color:#bd8657}
+.path-step.is-past:before,.path-step.is-on:before{background:#123b34;border-color:#123b34}
+.skip-link{background:#123b34;color:#fff}
+:focus-visible{outline-color:#bd8657}
+[dir="ltr"][lang="en"] ::selection{background:#123b34;color:#fff}

@@ -38,7 +38,11 @@ export default function Footer() {
           <p className="mb-5 text-[11.5px] text-copper">تواصل</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
             <li>{site.email}</li>
-            <li><Link href="/cases" className="text-copper">دراسات حالة</Link></li>
+            <li><Link href="/cases" className="hover:text-copper">دراسات حالة</Link></li>
+            <li><Link href="/awards" className="hover:text-copper">الاعتمادات</Link></li>
+            <li><Link href="/careers" className="hover:text-copper">الوظائف</Link></li>
+            <li><Link href="/faq" className="hover:text-copper">أسئلة شائعة</Link></li>
+            <li><Link href="/privacy" className="hover:text-copper">سياسة الخصوصية</Link></li>
             <li><Link href="/contact" className="text-copper">تواصل معنا</Link></li>
           </ul>
         </div>

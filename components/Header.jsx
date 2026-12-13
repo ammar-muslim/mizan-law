@@ -10,6 +10,7 @@ const nav = [
   { href: '/insights', label: 'مقالات' },
   { href: '/cases', label: 'دراسات حالة' },
   { href: '/about', label: 'عن المكتب' },
+  { href: '/awards', label: 'الاعتمادات' },
   { href: '/contact', label: 'تواصل' },
 ];
 
@@ -35,7 +36,7 @@ export default function Header() {
       </div>
       <div className={`shell flex items-center justify-between transition-all duration-500 ${tight ? 'h-16' : 'h-24'}`}>
         <Logo markSize={tight ? 26 : 30} />
-        <nav className="hidden items-center gap-9 lg:flex">
+        <nav className="hidden items-center gap-7 lg:flex">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} className="group relative text-[13.5px] text-ink/80 transition-colors hover:text-ink">
               {n.label}

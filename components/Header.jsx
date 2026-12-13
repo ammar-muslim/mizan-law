@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { site, WA } from '../lib/site';
 import Logo from './Logo';
+import LiveDate from './LiveDate';
 
 const navAr = [
   { href: '/practices', label: 'المجالات' },
@@ -53,6 +54,8 @@ export default function Header() {
         <div className="shell flex h-9 items-center justify-between">
           <p className="font-mono text-[9.5px] uppercase tracking-[0.2em] text-ink/60">{en ? 'Legal Counsel · Riyadh · Jeddah · Dubai' : 'Riyadh · Jeddah · Dubai · Since 1998'}</p>
           <div className="flex items-center gap-6 text-[11px] text-ink/65">
+            <LiveDate en={en} />
+            <span className="h-3 w-px bg-ink/15" />
             <span>{en ? 'Sun – Thu, 9:00 am – 6:00 pm' : site.hours}</span>
             <span className="h-3 w-px bg-ink/15" />
             <a href={`mailto:${site.email}`} dir="ltr" className="hover:text-copper">{site.email}</a>

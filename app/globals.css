@@ -119,3 +119,6 @@
   .marquee-track { animation: none; }
   .lift:hover { transform: none; }
 }
+
+/* no horizontal overflow anywhere */
+html, body { overflow-x: clip; }

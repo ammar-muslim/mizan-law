@@ -9,7 +9,7 @@ export default function Footer() {
   const path = usePathname() || '';
   const en = path.startsWith('/en');
   return (
-    <footer className="mt-28 border-t border-ink/15 bg-ink text-paper">
+    <footer className="mt-16 border-t border-ink/15 bg-ink text-paper">
       <div className="shell grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3 text-copper"><Mark size={34} /><p className="display text-[32px] leading-none text-paper">{site.name}</p></div>

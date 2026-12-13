@@ -246,17 +246,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="shell mt-20 mb-4">
-        <div className="border border-ink/20 p-10 lg:p-14">
-          <div className="grid items-end gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-8">
+      <section className="shell mt-20">
+        <div className="border border-ink/20 p-8 lg:p-12">
+          <div className="grid gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
               <p className="label mb-4">Start</p>
               <h2 className="h2">ابدأ بسؤال، لا بملف كامل.</h2>
-              <p className="body mt-3 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.</p>
+              <p className="body mt-4 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.</p>
+              <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[12.5px] text-ink/70">
+                <span>{site.hours}</span>
+                <a href={`mailto:${site.email}`} dir="ltr" className="text-copper hover:underline">{site.email}</a>
+                <span>الرياض · جدة · دبي</span>
+              </div>
             </div>
-            <div className="flex flex-wrap gap-4 lg:col-span-4 lg:justify-end">
-              <Link href="/contact" className="btn-solid">تواصل معنا</Link>
-              <WhatsApp variant="inline" />
+            <div className="flex flex-col justify-end gap-4 lg:col-span-5">
+              <div className="flex flex-wrap gap-4">
+                <Link href="/contact" className="btn-solid">تواصل معنا</Link>
+                <WhatsApp variant="inline" />
+              </div>
+              <p className="text-[11.5px] leading-[1.9] text-ink/60">متوسط الرد: يوم عمل واحد. لا نشارك بياناتك خارج المكتب.</p>
             </div>
           </div>
         </div>

@@ -122,3 +122,29 @@
 
 /* no horizontal overflow anywhere */
 html, body { overflow-x: clip; }
+
+
+/* === 2026 visual refinement: institutional counsel === */
+:root{--mizan-wine:#641d31;--mizan-wine-deep:#3e1422;--mizan-cream:#f7f3ed;--mizan-gold:#b68b5a}
+body{background:#f7f4ef;background-image:radial-gradient(rgba(100,29,49,.045) .7px,transparent .7px);background-size:7px 7px;color:#211c1b}
+.shell{max-width:1480px}
+.h1{font-size:clamp(2.7rem,6vw,5.6rem);line-height:1.28;letter-spacing:-.035em}
+.h2{font-size:clamp(2rem,3.7vw,3.35rem);line-height:1.35;letter-spacing:-.025em}
+.lede{line-height:2.05;color:rgba(33,28,27,.72)}
+.btn,.btn-solid{min-height:50px;padding:1rem 1.65rem;border-radius:3px;letter-spacing:.01em;transition:transform .3s ease,background .3s ease,color .3s ease}
+.btn-solid{background:#641d31;color:#fff;border:1px solid #641d31}
+.btn-solid:hover{background:#3e1422;border-color:#3e1422;transform:translateY(-2px)}
+a{transition:color .25s ease}
+.card,.practice-card,.case-card,.article-card{border-radius:4px}
+img{transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+figure{overflow:hidden}
+figure:hover img{transform:scale(1.025)}
+.label{color:#641d31;letter-spacing:.19em}
+section{scroll-margin-top:100px}
+@media(min-width:1024px){.shell{padding-inline:clamp(48px,6vw,96px)}}
+@media(max-width:767px){
+ .h1{font-size:clamp(2.35rem,10vw,3.7rem);line-height:1.4}
+ .shell{padding-inline:19px}
+ .btn,.btn-solid{min-height:48px;padding:.85rem 1.2rem}
+}
+@media(prefers-reduced-motion:reduce){img{transition:none}}

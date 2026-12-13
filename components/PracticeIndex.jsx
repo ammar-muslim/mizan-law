@@ -1,14 +1,12 @@
-'use client';
-import Link from 'next/link';
 import { practices } from '../lib/practices';
 
 export default function PracticeIndex({ items = practices }) {
   return (
     <div className="w-full">
       {items.map((p) => (
-        <Link key={p.slug} href={`/practices/${p.slug}`} className="idx-row group">
+        <a key={p.slug} href={`/mizan-law/practices/${p.slug}/`} className="idx-row group">
           <span className="num idx-n text-[13px]">{p.no}</span>
-          <span className="block">
+          <span className="block min-w-0">
             <span className="idx-top">
               <span className="idx-title display block text-[clamp(1.3rem,2.3vw,1.95rem)]">{p.title}</span>
               <span className="idx-dots hidden sm:block" aria-hidden />
@@ -18,7 +16,7 @@ export default function PracticeIndex({ items = practices }) {
             </span>
           </span>
           <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.16em] text-ink/50 sm:block">{p.en}</span>
-        </Link>
+        </a>
       ))}
     </div>
   );

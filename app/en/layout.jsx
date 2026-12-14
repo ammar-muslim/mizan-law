@@ -1,7 +1,7 @@
 import LangSync from '../../components/LangSync';
 
 export const metadata = {
-  title: { default: 'Mizan & Partners — Legal counsel built on market judgement', template: '%s — Mizan & Partners' },
+  title: { absolute: 'Mizan & Partners — Legal Counsel' },
   description: 'Corporate, commercial, dispute and compliance counsel with a clear mandate and defined delivery.',
 };
 

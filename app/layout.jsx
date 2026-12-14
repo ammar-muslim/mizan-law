@@ -10,7 +10,7 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 export const metadata = {
   robots: { index: false, follow: false },
   title: { default: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, template: `%s — ${site.name}` },
-  description: 'شركة محاماة سعودية تعمل مع الشركات والمستثمرين والجهات الحكومية في المعاملات والمنازعات والامتثال. الرياض · جدة · دبي.',
+  description: 'نموذج تصميم تجريبي لموقع مكتب محاماة، ببيانات وأسماء وعناوين توضيحية غير معتمدة.',
   openGraph: { type: 'website', locale: 'ar_SA', siteName: site.name, title: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, description: 'معاملات ومنازعات وامتثال، مع محامٍ مسؤول واحد يعرف ملفك من الداخل.', images: ['https://ammar-muslim.github.io/mizan-law/images/hero.jpg'] },
 };
 

@@ -17,7 +17,7 @@ export default function Practices() {
             <h1 className="h1">المجالات</h1>
           </div>
           <div className="lg:col-span-5 lg:pt-4">
-            <p className="lede">ثمانية مجالات مقترحة، يُحدد نطاق كل منها بحسب المسألة. إذا لم تجد مسألتك، اكتب وصفًا أوليًا لنراجع مدى ملاءمتها.</p>
+            <p className="lede">ثمانية مجالات قانونية، يُحدد نطاق كل منها بحسب المسألة. إذا لم تجد مسألتك، اكتب وصفًا أوليًا لنراجع مدى ملاءمتها.</p>
           </div>
         </div>
         <div className="mt-10">

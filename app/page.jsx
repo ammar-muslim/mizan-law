@@ -187,15 +187,9 @@ export default function Home() {
       </section>
 
       <section className="shell mt-24">
-        <div className="grid gap-10 border-t border-ink/15 pt-10 lg:grid-cols-3">
-          {site.offices.map((o) => (
-            <div key={o.city}>
-              <p className="label mb-2">{o.en}</p>
-              <p className="display text-[22px]">{o.city}</p>
-              <p className="small mt-2">{o.line}</p>
-              
-            </div>
-          ))}
+        <div className="grid gap-6 border-y border-ink/15 py-9 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-4"><p className="label">SCOPE &amp; JURISDICTION</p><h2 className="h3 mt-3">نطاق العمل يبدأ من اختصاص المسألة.</h2></div>
+          <p className="body lg:col-span-7 lg:col-start-6">تُحدد الجهة المختصة ونطاق التغطية بحسب طبيعة المسألة ومكانها والأنظمة ذات الصلة، قبل الاتفاق على أي تكليف.</p>
         </div>
       </section>
 
@@ -209,7 +203,7 @@ export default function Home() {
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[12.5px] text-ink/70">
                 <span>{site.hours}</span>
                 <a href={`mailto:${site.email}`} dir="ltr" className="text-copper hover:underline">{site.email}</a>
-                <span>نطاق تغطية مقترح: الرياض · جدة · دبي</span>
+                <span>نطاق العمل: بحسب الاختصاص وطبيعة التكليف</span>
               </div>
             </div>
             <div className="flex flex-col justify-end gap-4 lg:col-span-5">
@@ -217,7 +211,7 @@ export default function Home() {
                 <Link href="/contact" className="btn-solid">تواصل معنا</Link>
                 <WhatsApp variant="inline" />
               </div>
-              <p className="text-[11.5px] leading-[1.9] text-ink/60">تُعتمد آلية الرد وسياسة الخصوصية قبل إطلاق الموقع.</p>
+              <p className="text-[11.5px] leading-[1.9] text-ink/60">تُراجع المعلومات الأولية، ثم يُحدد نطاق العمل والأتعاب كتابةً قبل البدء.</p>
             </div>
           </div>
         </div>

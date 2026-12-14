@@ -44,7 +44,7 @@ export default function Footer() {
               </>
             ) : (
               <>
-                <li><Link href="/cases" className="hover:text-copper">منهج قراءة الملفات</Link></li>
+                <li><Link href="/cases" className="hover:text-copper">المسائل القانونية</Link></li>
                 <li><Link href="/lawyers" className="hover:text-copper">الأدوار المهنية</Link></li>
                 <li><Link href="/why-us" className="hover:text-copper">طريقة العمل</Link></li>
                 <li><Link href="/awards" className="hover:text-copper">معايير العمل</Link></li>

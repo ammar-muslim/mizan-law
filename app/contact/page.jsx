@@ -35,15 +35,8 @@ export default function Contact() {
               <div className="mt-6"><WhatsApp variant="inline" /></div>
             </div>
             <div className="mt-10 border-t border-ink/20 pt-5">
-              <p className="label mb-4">نطاق التغطية المقترح</p>
-              {site.offices.map((o) => (
-                <div key={o.city} className="mb-4">
-                  <p className="text-[13.5px]">{o.city} <span className="text-[11px] text-ink/65">— {o.note}</span></p>
-                  <p className="text-[12px] text-ink/65">{o.line}</p>
-                  <p className="mt-1 text-[11.5px] text-ink/60">{o.coords}</p>
-                  <a href={o.map} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-[11.5px] text-copper2 hover:underline">عرض المدينة على الخريطة ←</a>
-                </div>
-              ))}
+              <p className="label mb-4">نطاق العمل</p>
+              <p className="text-[13.5px] leading-[2] text-ink/75">يُحدد الاختصاص المكاني والجهة ذات الصلة بحسب طبيعة المسألة والوقائع والمستندات.</p>
             </div>
           </div>
         </div>

@@ -284,3 +284,10 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
  .mizan-section-in .article-card{animation:none!important}
  .mizan-nav__link,.mizan-principle,.practice-card,.case-card,.article-card,.idx-row{transition:none}
 }
+
+/* Keep post-reveal hover transforms available after the entrance animation */
+.mizan-section-in .mizan-principle,
+.mizan-section-in .idx-row,
+.mizan-section-in .practice-card,
+.mizan-section-in .case-card,
+.mizan-section-in .article-card{animation-fill-mode:backwards}

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import Logo from './Logo';
 import LiveDate from './LiveDate';
-const navAr=[{href:'/practices',label:'المجالات'},{href:'/team',label:'المسارات'},{href:'/lawyers',label:'الأدوار المهنية'},{href:'/insights',label:'مقالات'},{href:'/cases',label:'منهج قراءة الملفات'},{href:'/about',label:'عن المكتب'},{href:'/awards',label:'معايير العمل'},{href:'/contact',label:'تواصل'}];
+const navAr=[{href:'/practices',label:'المجالات'},{href:'/team',label:'المسارات'},{href:'/lawyers',label:'الأدوار المهنية'},{href:'/insights',label:'مقالات'},{href:'/cases',label:'المسائل القانونية'},{href:'/about',label:'عن المكتب'},{href:'/awards',label:'معايير العمل'},{href:'/contact',label:'تواصل'}];
 const navEn=[{href:'/en',label:'Home'},{href:'/en/practices',label:'Practices'},{href:'/en/team',label:'Practice roles'},{href:'/en/contact',label:'Contact'}];
 const toEn=path=>{const p=(path||'/').replace(/\/$/,'');if(p===''||p==='/mizan-law')return'/en';if(p.endsWith('/practices'))return'/en/practices';if(p.endsWith('/team'))return'/en/team';if(p.endsWith('/contact'))return'/en/contact';return'/en'};
 const toAr=path=>{const p=(path||'/en').replace('/en','').replace(/\/$/,'');return p===''?'/':p};

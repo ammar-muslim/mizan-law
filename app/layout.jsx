@@ -10,7 +10,7 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 export const metadata = {
   robots: { index: false, follow: false },
   title: { default: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, template: `%s — ${site.name}` },
-  description: 'نموذج تصميم تجريبي لموقع مكتب محاماة، ببيانات وأسماء وعناوين توضيحية غير معتمدة.',
+  description: 'خدمات قانونية في الشركات والاستثمار والعقود والمنازعات والامتثال، بمنهج يربط التحليل القانوني بأثر القرار التجاري.',
   openGraph: { type: 'website', locale: 'ar_SA', siteName: site.name, title: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, description: 'معاملات ومنازعات وامتثال، مع محامٍ مسؤول واحد يعرف ملفك من الداخل.', images: ['https://ammar-muslim.github.io/mizan-law/images/hero.jpg'] },
 };
 
@@ -25,7 +25,6 @@ export default function RootLayout({ children }) {
       <body>
         <a href="#main" className="skip-link">تجاوز إلى المحتوى</a>
         <Header />
-        <div className="mizan-demo-ribbon" role="note"><span>نسخة عرض تجريبية</span> · الأسماء والعناوين وبيانات التواصل والملفات تحتاج اعتمادًا قبل الاستخدام التجاري.</div>
         <main id="main">{children}</main>
         <WhatsApp />
         <Footer />

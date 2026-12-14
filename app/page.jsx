@@ -177,7 +177,7 @@ export default function Home() {
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[12.5px] text-ink/70">
                 <span>{site.hours}</span>
                 <a href={`mailto:${site.email}`} dir="ltr" className="text-copper hover:underline">{site.email}</a>
-                <span>الرياض · جدة · دبي</span>
+                <span>نطاق تغطية مقترح: الرياض · جدة · دبي</span>
               </div>
             </div>
             <div className="flex flex-col justify-end gap-4 lg:col-span-5">
@@ -185,7 +185,7 @@ export default function Home() {
                 <Link href="/contact" className="btn-solid">تواصل معنا</Link>
                 <WhatsApp variant="inline" />
               </div>
-              <p className="text-[11.5px] leading-[1.9] text-ink/60">متوسط الرد: يوم عمل واحد. لا نشارك بياناتك خارج المكتب.</p>
+              <p className="text-[11.5px] leading-[1.9] text-ink/60">تُعتمد آلية الرد وسياسة الخصوصية قبل إطلاق الموقع.</p>
             </div>
           </div>
         </div>

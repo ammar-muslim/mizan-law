@@ -28,14 +28,14 @@ export default function Contact() {
             <div className="border-t border-ink/20 pt-5">
               <p className="label mb-4">Direct</p>
               <ul className="space-y-4 text-[13.5px] text-ink/80">
-                <li><span className="block text-[11px] text-ink/65">البريد</span>{site.email}</li>
+                <li><span className="block text-[11px] text-ink/65">البريد</span><a href={`mailto:${site.email}`} className="text-copper2 hover:underline" dir="ltr">{site.email}</a></li>
                 <li><span className="block text-[11px] text-ink/65">الساعات</span>{site.hours}</li>
                 <li><span className="block text-[11px] text-ink/65">متوسط الرد</span>بحسب آلية التواصل المعتمدة</li>
               </ul>
               <div className="mt-6"><WhatsApp variant="inline" /></div>
             </div>
             <div className="mt-10 border-t border-ink/20 pt-5">
-              <p className="label mb-4">Offices</p>
+              <p className="label mb-4">نطاق التغطية المقترح</p>
               {site.offices.map((o) => (
                 <div key={o.city} className="mb-4">
                   <p className="text-[13.5px]">{o.city} <span className="text-[11px] text-ink/65">— {o.note}</span></p>

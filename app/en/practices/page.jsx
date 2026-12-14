@@ -23,7 +23,7 @@ export default function PracticesEn() {
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7"><h1 className="h1">Eight practice<br />areas.</h1></div>
           <div className="lg:col-span-5 lg:pt-4">
-            <p className="lede">Each area is led by a partner who knows the file from the inside. If your matter does not fit one of them, write it in three sentences and we will say so.</p>
+            <p className="lede">These practice areas are a proposed structure for the demo. Team assignments and partner details will be added only after the firm approves and verifies them.</p>
           </div>
         </div>
       </section>

@@ -14,7 +14,7 @@ export default function ContactEn() {
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7"><h1 className="h1">Write to us.</h1></div>
           <div className="lg:col-span-5 lg:pt-4">
-            <p className="lede">Three sentences are enough to start. A responsible lawyer reads every message and replies within one business day.</p>
+            <p className="lede">Three sentences are enough to start. The team reviews the initial enquiry and confirms the next step and response timing after scope is understood.</p>
           </div>
         </div>
       </section>

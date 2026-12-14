@@ -471,3 +471,27 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 @media(max-width:900px){.mizan-hero--cinematic{min-height:auto!important}.mizan-hero--cinematic .mizan-hero__inner{padding-block:1.2rem!important}.mizan-hero--cinematic .mizan-hero__grid{grid-template-columns:1fr!important;gap:1.5rem!important;padding-block:1.4rem!important}.mizan-hero__focus{min-height:0!important}.mizan-hero__vertical{display:none}}
 @media(max-width:600px){.mizan-hero--cinematic .mizan-title{font-size:clamp(2.55rem,11vw,3.8rem)!important;line-height:1.4!important}.mizan-hero__focus{padding:1.2rem!important}.mizan-focus-list>div{font-size:13px}.mizan-wa-widget{inset-inline-end:14px!important;bottom:max(14px,env(safe-area-inset-bottom))!important}.mizan-wa-trigger{width:58px!important;height:58px!important}}
 @media(prefers-reduced-motion:reduce){.mizan-hero__video{display:none!important}.mizan-hero--cinematic{background:#173d36!important}}
+
+/* Mizan process section — replace sticky scroll imitation with an alternating editorial grid */
+.mizan-story{display:grid!important;grid-template-columns:1fr!important;gap:1.8rem!important;direction:rtl}
+.mizan-story__visual{position:relative!important;top:auto!important;min-height:170px!important;max-height:210px!important;display:grid!important;grid-template-columns:minmax(0,1fr) 150px!important;grid-template-rows:auto 1fr auto!important;align-items:center!important;gap:.5rem 1.2rem!important;padding:1.1rem 1.5rem!important;border-radius:4px 28px 4px 4px!important;background:linear-gradient(125deg,#173d36,#102c27 72%)!important}
+.mizan-story__visual-top{grid-column:1/-1!important}
+.mizan-story__orbit{grid-column:2;grid-row:2;width:125px!important;margin:0!important;aspect-ratio:1!important}
+.mizan-story__visual-bottom{grid-column:1;grid-row:2;align-self:end!important}
+.mizan-story__steps{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:1rem 1.2rem!important;padding:0!important}
+.mizan-story__steps:before{display:none!important}
+.mizan-story__step{display:grid!important;grid-template-columns:42px minmax(0,1fr)!important;gap:1rem!important;min-height:0!important;padding:1.5rem!important;border:1px solid rgba(23,61,54,.16)!important;border-radius:4px 22px 4px 4px!important;background:#fffdf8!important;box-shadow:0 12px 30px rgba(23,61,54,.045);opacity:.78!important;transform:translateX(-28px)!important;transition:opacity .55s,transform .65s cubic-bezier(.2,.8,.2,1),box-shadow .45s!important}
+.mizan-story__step:nth-child(even){transform:translateX(28px)!important}
+.mizan-story__step.is-active{opacity:1!important;transform:translateX(0)!important;box-shadow:0 20px 42px rgba(23,61,54,.1)!important;border-color:rgba(185,130,93,.55)!important}
+.mizan-story__step-index span{width:2.8rem!important;height:2.8rem!important;background:#f1eee5!important;color:#173d36!important;border-color:#c7a27f!important;font-size:14px!important}
+.mizan-story__step.is-active .mizan-story__step-index span{background:#173d36!important;color:#fff!important;border-color:#173d36!important}
+.mizan-story__step-index i{display:none!important}
+.mizan-story__eyebrow{font-size:11px!important;color:#9a694a!important}
+.mizan-story__step h3{font-size:clamp(1.35rem,2vw,1.8rem)!important;line-height:1.55!important}
+.mizan-story__body{font-size:15px!important;line-height:2!important;color:#465d55!important}
+.mizan-story__deliver{font-size:13px!important}
+.mizan-story__deliver span{font-size:11px!important;color:#946c4e!important}
+.mizan-story__deliver b{color:#173d36!important}
+@media(max-width:900px){.mizan-story__visual{position:relative!important;top:auto!important}.mizan-story__steps{grid-template-columns:1fr!important}.mizan-story__step{transform:translateX(-18px)!important}.mizan-story__step:nth-child(even){transform:translateX(18px)!important}.mizan-story__step.is-active{transform:none!important}}
+@media(max-width:600px){.mizan-story__visual{grid-template-columns:1fr 92px!important;min-height:145px!important;padding:1rem!important}.mizan-story__orbit{width:88px!important}.mizan-story__step{grid-template-columns:36px minmax(0,1fr)!important;gap:.7rem!important;padding:1.1rem!important}.mizan-story__step h3{font-size:1.3rem!important}.mizan-story__body{font-size:14px!important}}
+@media(prefers-reduced-motion:reduce){.mizan-story__step{transform:none!important;opacity:1!important}}

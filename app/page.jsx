@@ -7,6 +7,7 @@ import Marquee from '../components/Marquee';
 import Parallax from '../components/Parallax';
 import PracticeIndex from '../components/PracticeIndex';
 import CasePath from '../components/CasePath';
+import ScrollStory from '../components/ScrollStory';
 import Reveal from '../components/Reveal';
 import WhatsApp from '../components/WhatsApp';
 
@@ -109,6 +110,13 @@ export default function Home() {
               </div>
             </Reveal>
           </div>
+        </div>
+      </section>
+
+      <section className="mizan-story-section">
+        <div className="shell">
+          <div className="mizan-story-heading"><div><p className="label mb-4">HOW WE THINK & WORK</p><h2 className="h2">من السؤال إلى النتيجة.</h2></div><p>منهج واضح يتحرك مع ملفك، خطوة بخطوة. مرّر لتتعرف على ما يحدث في كل مرحلة وما الذي تحصل عليه.</p></div>
+          <ScrollStory />
         </div>
       </section>
 

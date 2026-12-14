@@ -41,7 +41,7 @@ export default function Contact() {
                   <p className="text-[13.5px]">{o.city} <span className="text-[11px] text-ink/65">— {o.note}</span></p>
                   <p className="text-[12px] text-ink/65">{o.line}</p>
                   <p className="mt-1 text-[11.5px] text-ink/60">{o.coords}</p>
-                  <a href={o.map} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-[11.5px] text-copper2 hover:underline">الاتجاهات على الخريطة ←</a>
+                  <a href={o.map} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-[11.5px] text-copper2 hover:underline">عرض المدينة على الخريطة ←</a>
                 </div>
               ))}
             </div>

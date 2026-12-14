@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { img, site } from '../lib/site';
 import { practices } from '../lib/practices';
-import { articles, stats } from '../lib/data';
+import { articles } from '../lib/data';
 import Counter from '../components/Counter';
 import Marquee from '../components/Marquee';
 import Parallax from '../components/Parallax';

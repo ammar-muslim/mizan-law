@@ -439,7 +439,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 /* Mizan cinematic hero — video spans the complete section, not a framed image */
 .mizan-hero--cinematic{position:relative!important;min-height:calc(100svh - 68px)!important;background:#102c27!important;isolation:isolate!important;overflow:hidden!important}
 .mizan-hero--cinematic .mizan-hero__video{display:block!important;position:absolute!important;inset:0!important;z-index:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 44%!important;filter:saturate(.72) contrast(1.08)!important;opacity:.92}
-.mizan-hero--cinematic .mizan-hero__shade{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;background:linear-gradient(90deg,rgba(7,25,22,.88),rgba(7,25,22,.76) 48%,rgba(7,25,22,.58)),linear-gradient(0deg,rgba(7,25,22,.66),rgba(7,25,22,.08) 60%)!important}
+.mizan-hero--cinematic .mizan-hero__shade{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;background:linear-gradient(270deg,rgba(7,25,22,.9),rgba(7,25,22,.8) 48%,rgba(7,25,22,.66)),linear-gradient(0deg,rgba(7,25,22,.66),rgba(7,25,22,.08) 60%)!important}
 .mizan-hero--cinematic .mizan-hero__inner{position:relative!important;z-index:2!important;display:flex;flex-direction:column;justify-content:center;min-height:inherit;padding-block:clamp(1rem,2.4vh,1.8rem)!important}
 .mizan-hero--cinematic .mizan-hero__grid{grid-template-columns:minmax(0,1.08fr) minmax(300px,.82fr)!important;gap:clamp(2rem,5vw,5rem)!important;padding-block:clamp(1.4rem,3vh,2.4rem)!important}
 .mizan-hero--cinematic .mizan-hero__copy{max-width:700px}

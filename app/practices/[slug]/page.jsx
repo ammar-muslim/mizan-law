@@ -38,7 +38,6 @@ export default async function Practice({ params }) {
             <div className="border-t border-ink/20 pt-4">
               <p className="label mb-2">مسؤول المتابعة</p>
               <p className="display text-[19px]">مسؤول واضح لكل تكليف</p>
-              <p className="small mt-1">{lead ? lead.role + ' · ' + lead.degree : ''}</p>
             </div>
           </div>
         </div>
@@ -116,7 +115,7 @@ export default async function Practice({ params }) {
               </div>
               <div className="mt-10 border border-ink/20 p-6">
                 <p className="label mb-3">Contact</p>
-                <p className="display text-[19px]">{p.lead}</p>
+                <p className="display text-[19px]">مسؤول واضح لكل تكليف</p>
                 <p className="small mt-1">{site.hours}</p>
                 <p className="mt-3 text-[13px] text-ink/80" dir="ltr">{site.email}</p>
                 <Link href="/contact" className="btn-solid mt-5 w-full">اطلب استشارة</Link>

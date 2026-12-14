@@ -28,23 +28,23 @@ export default function ContactForm({ en = false }) {
       <div className="grid gap-7 sm:grid-cols-2">
         <label className="block border-b border-ink/25 pb-2 transition-colors focus-within:border-copper">
           <span className="label-ar mb-2 block">{en ? 'Name' : 'الاسم'}</span>
-          <input required value={form.name} onChange={set('name')} className={field} placeholder={en ? 'Full name' : 'الاسم الكامل'} />
+          <input required minLength={2} value={form.name} onChange={set('name')} className={field} placeholder={en ? 'Full name' : 'الاسم الكامل'} />
         </label>
         <label className="block border-b border-ink/25 pb-2 transition-colors focus-within:border-copper">
           <span className="label-ar mb-2 block">{en ? 'Phone or email' : 'الجوال أو البريد'}</span>
-          <input required value={form.reach} onChange={set('reach')} className={field} placeholder={en ? 'How we reach you' : 'للتواصل'} />
+          <input required minLength={5} value={form.reach} onChange={set('reach')} className={field} placeholder={en ? 'How we reach you' : 'للتواصل'} />
         </label>
       </div>
       <label className="block border-b border-ink/25 pb-2 transition-colors focus-within:border-copper">
         <span className="label-ar mb-2 flex items-center justify-between">{en ? 'Matter' : 'المسألة'}<span className="text-copper" aria-hidden="true">⌄</span></span>
-        <select value={form.area} onChange={set('area')} className={`${field} appearance-none`}>
+        <select required value={form.area} onChange={set('area')} className={`${field} appearance-none`}>
           <option value="">{en ? 'Choose an area' : 'اختر المجال'}</option>
           {areas.map((a) => <option key={a}>{a}</option>)}
         </select>
       </label>
       <label className="block border-b border-ink/25 pb-2 transition-colors focus-within:border-copper">
         <span className="label-ar mb-2 block">{en ? 'The matter in three sentences' : 'المسألة في ثلاث جمل'}</span>
-        <textarea required rows={4} value={form.matter} onChange={set('matter')} className={`${field} resize-none leading-[2]`} placeholder={en ? 'What decision do you need?' : 'ما القرار الذي تحتاجه؟'} />
+        <textarea required minLength={20} maxLength={2000} rows={4} value={form.matter} onChange={set('matter')} className={`${field} resize-none leading-[2]`} placeholder={en ? 'What decision do you need?' : 'ما القرار الذي تحتاجه؟'} />
       </label>
 
       {!ready ? (

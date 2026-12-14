@@ -498,7 +498,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 
 /* FINAL MIZAN PASS — collaborative legal footage, compact hero and live process controls */
 .mizan-hero--cinematic{
-  min-height:clamp(610px,calc(100svh - 78px),780px)!important;
+  min-height:clamp(520px,calc(100svh - 96px),760px)!important;
   height:auto!important;display:flex!important;align-items:stretch!important
 }
 .mizan-hero--cinematic .mizan-hero__video{

@@ -15,11 +15,43 @@ export default function Home() {
   return (
     <>
       <section className="mizan-hero mizan-hero--cinematic">
-        
-        <div className="mizan-hero__inner shell"><div className="mizan-hero__top"><p className="label">MIZAN & PARTNERS · LEGAL COUNSEL</p><p className="label-ar">الرياض · المملكة العربية السعودية</p></div>
-        <div className="mizan-hero__grid"><div className="mizan-hero__copy"><span className="mizan-kicker"><i/> ميزان وشركاه للمحاماة والاستشارات القانونية</span><h1 className="mizan-title"><span>الرؤية</span><span>القانونية التي</span><span><em>تسبق القرار.</em></span></h1><p className="mizan-lede">حين تتداخل الأعمال مع القانون، تحتاج إلى قراءة دقيقة للمشهد، وخيارات واضحة، وخطوة محسوبة قبل الالتزام.</p><div className="mizan-hero__actions"><Link href="/contact" className="mizan-btn">ناقش مسألتك <span>↖</span></Link><WhatsApp variant="inline"/></div><div className="mizan-hero__meta"><span>الشركات والاستثمار</span><span>المنازعات والتحكيم</span><span>الحوكمة والامتثال</span></div></div>
-        <div className="mizan-hero__visual"><div className="mizan-hero__image mizan-hero__portrait"><img src="https://images.pexels.com/photos/7984733/pexels-photo-7984733.jpeg?cs=srgb&dl=pexels-thirdman-7984733.jpg&fm=jpg" alt="رجل يرتدي الثوب التقليدي ويعمل على حاسوب محمول، صورة تعبيرية"/><span className="mizan-hero__image-label">A REGIONAL PERSPECTIVE / 01</span></div><div className="mizan-hero__seal"><span>ميزان</span><b>ثقة · وضوح · أثر</b></div><div className="mizan-hero__note"><span>01 / 04</span><span>منهج قانوني برؤية تجارية</span></div></div></div>
-        <div className="mizan-hero__bottom"><span>قانون يفهم الأعمال</span><span>رأي واضح · تنفيذ منظم</span><a href="#mizan-intro">اكتشف منهجنا ↓</a></div></div><span className="mizan-hero__vertical">MIZAN — LAW / BUSINESS / PERSPECTIVE</span></section>      <section id="mizan-intro" className="shell mt-20">
+        <video className="mizan-hero__video" autoPlay muted loop playsInline preload="metadata" poster="https://images.pexels.com/videos/8061607/pexels-photo-8061607.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" aria-hidden="true">
+          <source src="https://videos.pexels.com/video-files/8061607/8061607-uhd_3840_2160_25fps.mp4" type="video/mp4" />
+        </video>
+        <div className="mizan-hero__shade" aria-hidden="true" />
+        <div className="mizan-hero__inner shell">
+          <div className="mizan-hero__top">
+            <p className="label">MIZAN &amp; PARTNERS · LEGAL COUNSEL</p>
+            <p className="label-ar">الرياض · المملكة العربية السعودية</p>
+          </div>
+          <div className="mizan-hero__grid">
+            <div className="mizan-hero__copy">
+              <span className="mizan-kicker"><i/> ميزان وشركاه للمحاماة والاستشارات القانونية</span>
+              <h1 className="mizan-title"><span>الرؤية</span><span>القانونية التي</span><span><em>تسبق القرار.</em></span></h1>
+              <p className="mizan-lede">حين تتداخل الأعمال مع القانون، تحتاج إلى قراءة دقيقة للمشهد، وخيارات واضحة، وخطوة محسوبة قبل الالتزام.</p>
+              <div className="mizan-hero__actions">
+                <Link href="/contact" className="mizan-btn">ناقش مسألتك <span>↖</span></Link>
+                <WhatsApp variant="inline"/>
+              </div>
+              <div className="mizan-hero__meta"><span>الشركات والاستثمار</span><span>المنازعات والتحكيم</span><span>الحوكمة والامتثال</span></div>
+            </div>
+            <aside className="mizan-hero__visual mizan-hero__focus">
+              <span className="mizan-focus-index">MIZAN / LEGAL PERSPECTIVE</span>
+              <h2>من فهم المسألة إلى وضوح القرار.</h2>
+              <p>قراءة قانونية تراعي أثر القرار على الشركة والعقد والعلاقة التجارية.</p>
+              <div className="mizan-focus-list">
+                <div><b>01</b><span>هيكلة الشركات والحوكمة</span><i>↗</i></div>
+                <div><b>02</b><span>العقود والمعاملات التجارية</span><i>↗</i></div>
+                <div><b>03</b><span>المنازعات والتسوية والتحكيم</span><i>↗</i></div>
+              </div>
+              <div className="mizan-focus-foot"><span>LEGAL ANALYSIS</span><span>BUSINESS CONTEXT</span></div>
+            </aside>
+          </div>
+          <div className="mizan-hero__bottom"><span>قانون يفهم الأعمال</span><span>رأي واضح · تنفيذ منظم</span><a href="#mizan-intro">اكتشف منهجنا ↓</a></div>
+        </div>
+        <span className="mizan-hero__vertical">MIZAN — LAW / BUSINESS / PERSPECTIVE</span>
+      </section>
+      <section id="mizan-intro" className="shell mt-20">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-3"><p className="label">Contents</p></div>
           <div className="lg:col-span-9">

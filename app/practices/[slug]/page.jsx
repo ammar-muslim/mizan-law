@@ -60,7 +60,7 @@ export default async function Practice({ params }) {
 
             <figure className="mt-14 -mx-6 sm:-mx-10 lg:mx-0">
               <div className="aspect-[16/9] w-full overflow-hidden bg-ink/5">
-                <img src={img(p.image)} alt={p.title} loading="lazy" className="h-full w-full object-cover" />
+                <img src={p.image.startsWith('http') ? p.image : img(p.image)} alt={p.imageAlt || `مشهد مهني مرتبط بمجال ${p.title}`} loading="lazy" className="h-full w-full object-cover" />
               </div>
               <figcaption className="caption mt-3">
                 <span className="text-copper">—</span>

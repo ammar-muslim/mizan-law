@@ -5,6 +5,8 @@ import { site } from '../lib/site';
 import { practices } from '../lib/practices';
 import { Mark } from './Logo';
 
+const practiceNamesEn = { corporate:'Corporate & Investment', ma:'Mergers & Acquisitions', arbitration:'Arbitration', litigation:'Litigation', employment:'Employment', realestate:'Real Estate', regulatory:'Regulatory', ip:'Intellectual Property' };
+
 export default function Footer() {
   const path = usePathname() || '';
   const en = path.startsWith('/en');
@@ -22,7 +24,7 @@ export default function Footer() {
           <p className="mb-5 text-[11.5px] text-copper">{en ? 'Practice Areas' : 'المجالات'}</p>
           <ul className="space-y-2.5 text-[13.5px] text-paper/60">
             {practices.slice(0, 6).map((p) => (
-              <li key={p.slug}><Link href={`/practices/${p.slug}`} className="transition-colors hover:text-copper">{p.title}</Link></li>
+              <li key={p.slug}><Link href={en ? '/en/practices' : `/practices/${p.slug}`} className="transition-colors hover:text-copper">{en ? practiceNamesEn[p.slug] : p.title}</Link></li>
             ))}
             <li><Link href={en ? '/en/practices' : '/practices'} className="text-copper">{en ? 'All practice areas' : 'الفهرس الكامل'}</Link></li>
           </ul>
@@ -35,14 +37,23 @@ export default function Footer() {
           <p className="mb-5 text-[11.5px] text-copper">{en ? 'Contact' : 'تواصل'}</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
             <li>{site.email}</li>
-            <li><Link href="/cases" className="hover:text-copper">{en ? 'Matter review' : 'منهج قراءة الملفات'}</Link></li>
-            <li><Link href="/lawyers" className="hover:text-copper">{en ? 'Professional roles' : 'الأدوار المهنية'}</Link></li>
-            <li><Link href="/why-us" className="hover:text-copper">{en ? 'How we work' : 'طريقة العمل'}</Link></li>
-            <li><Link href="/awards" className="hover:text-copper">{en ? 'Working standards' : 'معايير العمل'}</Link></li>
-            <li><Link href="/careers" className="hover:text-copper">{en ? 'Careers' : 'الوظائف'}</Link></li>
-            <li><Link href="/faq" className="hover:text-copper">{en ? 'FAQs' : 'أسئلة شائعة'}</Link></li>
-            <li><Link href="/privacy" className="hover:text-copper">{en ? 'Privacy' : 'سياسة الخصوصية'}</Link></li>
-            <li><Link href={en ? '/en/contact' : '/contact'} className="text-copper">{en ? 'Contact us' : 'تواصل معنا'}</Link></li>
+            {en ? (
+              <>
+                <li><Link href="/en/team" className="hover:text-copper">Practice responsibilities</Link></li>
+                <li><Link href="/en/contact" className="text-copper">Contact us</Link></li>
+              </>
+            ) : (
+              <>
+                <li><Link href="/cases" className="hover:text-copper">منهج قراءة الملفات</Link></li>
+                <li><Link href="/lawyers" className="hover:text-copper">الأدوار المهنية</Link></li>
+                <li><Link href="/why-us" className="hover:text-copper">طريقة العمل</Link></li>
+                <li><Link href="/awards" className="hover:text-copper">معايير العمل</Link></li>
+                <li><Link href="/careers" className="hover:text-copper">الوظائف</Link></li>
+                <li><Link href="/faq" className="hover:text-copper">أسئلة شائعة</Link></li>
+                <li><Link href="/privacy" className="hover:text-copper">سياسة الخصوصية</Link></li>
+                <li><Link href="/contact" className="text-copper">تواصل معنا</Link></li>
+              </>
+            )}
           </ul>
         </div>
       </div>

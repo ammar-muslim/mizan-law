@@ -6,7 +6,11 @@ import WhatsApp from '../../../components/WhatsApp';
 import ReadingProgress from '../../../components/ReadingProgress';
 import ClauseCompare from '../../../components/ClauseCompare';
 
-const ART_IMG = { 'penalty-clause': 'desk', 'shareholders-agreement': 'city', 'due-diligence': 'detail-library' };
+const ART_IMG = {
+  'penalty-clause': 'https://images.pexels.com/photos/8939100/pexels-photo-8939100.jpeg?auto=compress&w=1260&h=750&dpr=1',
+  'shareholders-agreement': 'https://images.pexels.com/photos/8939055/pexels-photo-8939055.jpeg?auto=compress&w=1260&h=750&dpr=1',
+  'due-diligence': 'https://images.pexels.com/photos/8939048/pexels-photo-8939048.jpeg?auto=compress&w=1260&h=750&dpr=1',
+};
 
 export const dynamicParams = false;
 export function generateStaticParams() { return articles.map((a) => ({ slug: a.slug })); }
@@ -52,7 +56,7 @@ export default async function Article({ params }) {
                   {idx === 1 && (
                     <figure className="my-12 -mx-6 sm:-mx-10 lg:mx-0">
                       <div className="aspect-[3/2] w-full overflow-hidden bg-ink/5">
-                        <img src={img(ART_IMG[a.slug] || 'library')} alt={a.title} loading="lazy" className="h-full w-full object-cover" />
+                        <img src={ART_IMG[a.slug]?.startsWith('http') ? ART_IMG[a.slug] : img(ART_IMG[a.slug] || 'library')} alt={a.title} loading="lazy" className="h-full w-full object-cover" />
                       </div>
                       <figcaption className="caption">
                         <span className="text-copper">—</span>

@@ -4,14 +4,14 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#4A1220',
-        paper: '#FFFFFF',
-        copper: '#7A1F32',
-        copper2: '#5E1626',
+        ink: '#173D36',
+        paper: '#F3F1E9',
+        copper: '#B9825D',
+        copper2: '#285B50',
       },
       fontFamily: {
-        display: ['"Aref Ruqaa"', '"Noto Naskh Arabic"', 'serif'],
-        display2: ['Amiri', '"Noto Naskh Arabic"', 'serif'],
+        display: ['"Alexandria"', '"IBM Plex Sans Arabic"', 'sans-serif'],
+        display2: ['"Alexandria"', '"IBM Plex Sans Arabic"', 'sans-serif'],
         sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
         mono: ['"IBM Plex Mono"', 'monospace'],
       },

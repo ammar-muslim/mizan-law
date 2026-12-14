@@ -1,82 +1,9 @@
 'use client';
-import { useState } from 'react';
-
-const stages = [
-  {
-    n: '٠١', t: 'قراءة الملف',
-    d: 'نقرأ الوقائع والوثائق قبل أي رأي: العقد، المراسلات، السجل، والقرارات السابقة. نحدد السؤال الحقيقي، لا السؤال المطروح فقط.',
-    out: 'ملاحظة قراءة من صفحتين: ما نعرفه، وما ينقص، وما قد يغيّر المسار.',
-    dur: '٢–٤ أيام',
-  },
-  {
-    n: '٠٢', t: 'رسم الخيارات',
-    d: 'نضع ثلاثة مسارات على الأكثر، ولكل مسار النتيجة المتوقعة والزمن والكلفة وأسوأ احتمال. لا نوصي قبل أن ترى الثلاثة.',
-    out: 'مذكرة قرار: خيارات، تكلفة، وأثر كل خيار على العمل.',
-    dur: '٣–٧ أيام',
-  },
-  {
-    n: '٠٣', t: 'التنفيذ',
-    d: 'صياغة أو مذكرة أو تفاوض، بمحامٍ مسؤول واحد يعرف الملف من الداخل ويجيب على أسئلتك دون تحويل.',
-    out: 'المستند النهائي أو محضر التفاوض، مع نسخة قابلة للتعليق.',
-    dur: '١–٣ أسابيع',
-  },
-  {
-    n: '٠٤', t: 'الاختبار',
-    d: 'مراجعة داخلية مستقلة: هل الوقائع صحيحة، وهل الصياغة تحتمل قراءة معاكسة، وهل الثغرة التي نتوقعها مغلقة؟',
-    out: 'تقرير مراجعة قصير بأربع نقاط، قبل التسليم لا بعده.',
-    dur: '٢–٥ أيام',
-  },
-  {
-    n: '٠٥', t: 'الإقفال',
-    d: 'توقيع أو تسليم أو إيداع، ثم أرشفة الملف وما يترتب عليه من التزامات ومواعيد نراقبها معك.',
-    out: 'ملف مغلق بسجل، وقائمة التزاماتك القادمة بتواريخها.',
-    dur: 'يوم التسليم',
-  },
-];
-
-export default function CasePath() {
-  const [i, setI] = useState(0);
-  const s = stages[i];
-  return (
-    <div>
-      <div className="path-rail" role="tablist" aria-label="مراحل الملف">
-        <div className="path-track" aria-hidden="true">
-          <span className="path-fill" style={{ width: `${(i / (stages.length - 1)) * 100}%` }} />
-        </div>
-        <div className="path-steps">
-          {stages.map((st, idx) => (
-            <button
-              key={st.n}
-              role="tab"
-              aria-selected={idx === i}
-              onClick={() => setI(idx)}
-              className={`path-step ${idx === i ? 'is-on' : ''} ${idx < i ? 'is-past' : ''}`}
-            >
-              <span className="path-num">{st.n}</span>
-              <span className="path-title">{st.t}</span>
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div className="path-panel" key={i}>
-        <div className="grid gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-6">
-            <p className="label-ar mb-3">المرحلة {s.n} من ٠٥</p>
-            <p className="display text-[clamp(1.4rem,2.6vw,2.1rem)]">{s.t}</p>
-            <p className="body mt-4 max-w-[46ch]">{s.d}</p>
-          </div>
-          <div className="lg:col-span-3">
-            <p className="label-ar mb-3">ما تستلمه</p>
-            <p className="text-[14px] leading-[2] text-ink/75">{s.out}</p>
-          </div>
-          <div className="lg:col-span-3">
-            <p className="label-ar mb-3">المدة المعتادة</p>
-            <p className="display text-[19px] text-copper">{s.dur}</p>
-            <p className="small mt-2">المدة تختلف بحسب جاهزية الوثائق وطرف النزاع.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
+import {useState} from 'react';
+const stages=[
+{n:'٠١',t:'قراءة الملف',d:'نراجع الوقائع والمستندات المتاحة، ونحدد السؤال القانوني وما ينقص من معلومات قبل تكوين الرأي.',out:'قائمة بالمستندات والنقاط التي تحتاج إلى تحقق.',dur:'بحسب حجم الملف'},
+{n:'٠٢',t:'تقييم الخيارات',d:'نقارن المسارات الممكنة من حيث الأساس النظامي والمخاطر والأثر التجاري والوقت المتوقع.',out:'مقارنة واضحة للخيارات والآثار المحتملة.',dur:'بعد اكتمال المعلومات'},
+{n:'٠٣',t:'تحديد المسار',d:'نناقش البدائل ونحدد نطاق العمل والمسؤوليات والمخرجات والأتعاب كتابةً قبل بدء التنفيذ.',out:'نطاق تكليف مكتوب وخطة عمل.',dur:'باتفاق الطرفين'},
+{n:'٠٤',t:'التنفيذ والمراجعة',d:'تُنجز الأعمال المتفق عليها وتُراجع المستندات والمراسلات ذات الصلة قبل التسليم.',out:'مخرجات قابلة للمراجعة والتعليق.',dur:'وفق نطاق التكليف'},
+{n:'٠٥',t:'التسليم والمتابعة',d:'نسلم المخرجات ونوضح الالتزامات والمواعيد اللاحقة التي تستلزم متابعة.',out:'ملخص تسليم وخطوات تالية.',dur:'بحسب طبيعة الإجراء'}];
+export default function CasePath(){const[i,setI]=useState(0);const s=stages[i];return <div className="mizan-path"><div className="path-rail" role="tablist" aria-label="مراحل التعامل مع الملف"><div className="path-steps">{stages.map((st,idx)=><button key={st.n} type="button" role="tab" aria-selected={idx===i} aria-controls="mizan-path-panel" onClick={()=>setI(idx)} className={'path-step '+(idx===i?'is-on':'')+(idx<i?' is-past':'')}><span className="path-num">{st.n}</span><span className="path-title">{st.t}</span><span className="path-step-hint">{idx===i?'المرحلة الحالية':'عرض التفاصيل'}</span></button>)}</div></div><div id="mizan-path-panel" role="tabpanel" className="path-panel" key={i}><div className="mizan-path-panel__top"><span>المرحلة {s.n} من ٠٥</span><span>{Math.round((i+1)/stages.length*100)}٪ من المسار</span></div><div className="grid gap-8 lg:grid-cols-12"><div className="lg:col-span-6"><p className="display text-[clamp(1.5rem,2.8vw,2.25rem)]">{s.t}</p><p className="body mt-4 max-w-[46ch]">{s.d}</p></div><div className="lg:col-span-3"><p className="label-ar mb-3">المخرج المتوقع</p><p className="text-[14px] leading-[2] text-ink/75">{s.out}</p></div><div className="lg:col-span-3"><p className="label-ar mb-3">الإطار الزمني</p><p className="display text-[17px] text-copper">{s.dur}</p><p className="small mt-2">لا تمثل هذه المراحل أو الأطر الزمنية التزامًا تعاقديًا.</p></div></div><div className="mizan-path-panel__controls"><button type="button" disabled={i===0} onClick={()=>setI(i-1)}>← السابقة</button><div>{stages.map((st,idx)=><button key={st.n} type="button" aria-label={'الانتقال إلى المرحلة '+st.n} aria-current={idx===i?'step':undefined} onClick={()=>setI(idx)} className={idx===i?'active':''}/>)}</div><button type="button" disabled={i===stages.length-1} onClick={()=>setI(i+1)}>التالية →</button></div></div></div>}

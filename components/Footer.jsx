@@ -59,7 +59,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-paper/10">
         <div className="shell flex flex-col gap-3 pb-28 pt-5 text-[11px] sm:pb-24 sm:pt-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
-          <p>© ٢٠٢٦ {site.legal}</p>
+          <p>{en ? '© 2026 Mizan & Partners' : `© ٢٠٢٦ ${site.legal}`}</p>
           <p className="flex items-center gap-3">
             <span>{en ? 'Saudi Arabia · Scope by matter' : 'نطاق العمل بحسب الاختصاص'}</span>
             <span className="h-3 w-px bg-paper/20" />

@@ -556,7 +556,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 }
 @media(prefers-reduced-motion:reduce){
  .mizan-story__step,.path-step{transition:none!important;transform:none!important}
- .mizan-hero--cinematic{background:linear-gradient(90deg,rgba(7,25,22,.86),rgba(7,25,22,.6)),url('https://images.pexels.com/videos/8731230/pexels-photo-8731230.jpeg?auto=compress&w=1260&h=750&dpr=1') center/cover no-repeat!important}
+ .mizan-hero--cinematic{background:linear-gradient(270deg,rgba(7,25,22,.9),rgba(7,25,22,.68)),url('https://images.pexels.com/videos/8731230/pexels-photo-8731230.jpeg?auto=compress&w=1260&h=750&dpr=1') center/cover no-repeat!important}
 }
 
 /* Readability floor across Mizan */

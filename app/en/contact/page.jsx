@@ -32,16 +32,8 @@ export default function ContactEn() {
               <div className="mt-4"><WhatsApp variant="inline" en={true} /></div>
             </div>
             <div className="mt-10 border-t border-ink/20 pt-5">
-              <p className="label mb-3">Offices</p>
-              {site.offices.map((o) => (
-                <Reveal key={o.city}>
-                  <div className="mb-5">
-                    <p className="display text-[18px]">{o.city}</p>
-                    <p className="small mt-1">{o.line}</p>
-                    <a href={o.map} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-[12px] text-copper hover:underline">Open in map</a>
-                  </div>
-                </Reveal>
-              ))}
+              <p className="label mb-3">Scope &amp; jurisdiction</p>
+              <p className="small leading-[1.9]">The relevant jurisdiction and service scope are determined by the matter, its location and the applicable rules before an engagement is agreed.</p>
             </div>
           </div>
         </div>

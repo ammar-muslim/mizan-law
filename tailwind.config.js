@@ -10,8 +10,8 @@ module.exports = {
         copper2: '#285B50',
       },
       fontFamily: {
-        display: ['"Alexandria"', '"IBM Plex Sans Arabic"', 'sans-serif'],
-        display2: ['"Alexandria"', '"IBM Plex Sans Arabic"', 'sans-serif'],
+        display: ['"Noto Sans Arabic"', '"IBM Plex Sans Arabic"', 'sans-serif'],
+        display2: ['"Noto Sans Arabic"', '"IBM Plex Sans Arabic"', 'sans-serif'],
         sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
         mono: ['"IBM Plex Mono"', 'monospace'],
       },

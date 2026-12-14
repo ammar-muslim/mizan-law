@@ -59,8 +59,7 @@ export default function Home() {
                 ليست مذكرة جيدة، حتى لو كانت صحيحة.
               </p>
               <p className="body">
-                نعمل بالعربية والإنجليزية، ونرافق التكليف من الصياغة الأولى حتى التنفيذ، مع محامٍ
-                مسؤول واحد يعرف ملفك من الداخل ويجيب على أسئلتك.
+                تُحدد لغة العمل ونطاق المسؤولية وآلية التواصل بحسب التكليف، ويُوضح ذلك قبل بدء العمل.
               </p>
               <div className="mt-10 grid gap-x-8 gap-y-6 border-t border-ink/15 pt-8 sm:grid-cols-2">
                 {[
@@ -174,7 +173,7 @@ export default function Home() {
             <div className="lg:col-span-7">
               <p className="label mb-4">Start</p>
               <h2 className="h2">ابدأ بسؤال، لا بملف كامل.</h2>
-              <p className="body mt-4 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. سنخبرك إن كانت تحتاج محاميًا، أو تحتاج قرارًا إداريًا فقط.</p>
+              <p className="body mt-4 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. نوضح لك ما إذا كانت المسألة ضمن نطاق الخدمات المقترحة أو تحتاج مسارًا آخر.</p>
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[12.5px] text-ink/70">
                 <span>{site.hours}</span>
                 <a href={`mailto:${site.email}`} dir="ltr" className="text-copper hover:underline">{site.email}</a>

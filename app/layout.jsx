@@ -25,6 +25,7 @@ export default function RootLayout({ children }) {
       <body>
         <a href="#main" className="skip-link">تجاوز إلى المحتوى</a>
         <Header />
+        <div className="mizan-demo-ribbon" role="note"><span>نسخة عرض تجريبية</span> · الأسماء والعناوين وبيانات التواصل والملفات تحتاج اعتمادًا قبل الاستخدام التجاري.</div>
         <main id="main">{children}</main>
         <WhatsApp />
         <Footer />

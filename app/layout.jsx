@@ -11,7 +11,7 @@ export const metadata = {
   robots: { index: false, follow: false },
   title: { default: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, template: `%s — ${site.name}` },
   description: 'خدمات قانونية في الشركات والاستثمار والعقود والمنازعات والامتثال، بمنهج يربط التحليل القانوني بأثر القرار التجاري.',
-  openGraph: { type: 'website', locale: 'ar_SA', siteName: site.name, title: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, description: 'معاملات ومنازعات وامتثال، مع محامٍ مسؤول واحد يعرف ملفك من الداخل.', images: ['https://ammar-muslim.github.io/mizan-law/images/hero.jpg'] },
+  openGraph: { type: 'website', locale: 'ar_SA', siteName: site.name, title: `${site.legal} — مشورة قانونية تُبنى على فهم السوق`, description: 'معاملات ومنازعات وامتثال، مع مسؤولية واضحة عن نطاق التكليف ومتابعة الملف.', images: ['https://ammar-muslim.github.io/mizan-law/images/hero.jpg'] },
 };
 
 export default function RootLayout({ children }) {

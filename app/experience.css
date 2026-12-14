@@ -494,3 +494,66 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 @media(max-width:900px){.mizan-story__visual{position:relative!important;top:auto!important}.mizan-story__steps{grid-template-columns:1fr!important}.mizan-story__step{transform:translateX(-18px)!important}.mizan-story__step:nth-child(even){transform:translateX(18px)!important}.mizan-story__step.is-active{transform:none!important}}
 @media(max-width:600px){.mizan-story__visual{grid-template-columns:1fr 92px!important;min-height:145px!important;padding:1rem!important}.mizan-story__orbit{width:88px!important}.mizan-story__step{grid-template-columns:36px minmax(0,1fr)!important;gap:.7rem!important;padding:1.1rem!important}.mizan-story__step h3{font-size:1.3rem!important}.mizan-story__body{font-size:14px!important}}
 @media(prefers-reduced-motion:reduce){.mizan-story__step{transform:none!important;opacity:1!important}}
+
+
+/* FINAL MIZAN PASS — collaborative legal footage, compact hero and live process controls */
+.mizan-hero--cinematic{
+  min-height:clamp(610px,calc(100svh - 78px),780px)!important;
+  height:auto!important;display:flex!important;align-items:stretch!important
+}
+.mizan-hero--cinematic .mizan-hero__video{
+  display:block!important;object-fit:cover!important;object-position:center 42%!important;
+  filter:saturate(.68) contrast(1.08)!important;opacity:.84!important
+}
+.mizan-hero--cinematic .mizan-hero__shade{
+  background:linear-gradient(90deg,rgba(7,25,22,.9),rgba(7,25,22,.78) 50%,rgba(7,25,22,.64)),linear-gradient(0deg,rgba(7,25,22,.64),rgba(7,25,22,.08) 64%)!important
+}
+.mizan-hero--cinematic .mizan-hero__inner{
+  min-height:0!important;justify-content:space-between!important;
+  padding-block:clamp(.7rem,1.5vh,1.15rem)!important
+}
+.mizan-hero--cinematic .mizan-hero__top{padding-bottom:.6rem!important}
+.mizan-hero--cinematic .mizan-hero__grid{
+  grid-template-columns:minmax(0,1.08fr) minmax(280px,.82fr)!important;
+  gap:clamp(1.2rem,3vw,3rem)!important;
+  padding-block:clamp(.65rem,1.7vh,1.35rem)!important
+}
+.mizan-hero--cinematic .mizan-title{font-size:clamp(2.7rem,4.8vw,5.25rem)!important;line-height:1.23!important;letter-spacing:-.04em!important}
+.mizan-hero--cinematic .mizan-lede{font-size:clamp(1rem,1.12vw,1.14rem)!important;line-height:1.85!important;max-width:52ch!important}
+.mizan-hero--cinematic .mizan-hero__actions{margin-top:1rem!important;gap:.7rem!important}
+.mizan-hero--cinematic .mizan-hero__meta{margin-top:1rem!important;font-size:.78rem!important;gap:.8rem 1rem!important}
+.mizan-hero--cinematic .mizan-hero__visual{padding:0 0 1rem 1rem!important}
+.mizan-hero--cinematic .mizan-hero__image{height:clamp(260px,39vh,430px)!important}
+.mizan-hero--cinematic .mizan-hero__vertical{opacity:.55}
+.path-step{transition:background .35s var(--mizan-ease),border-color .35s,color .35s,transform .35s,box-shadow .35s!important}
+.path-step:hover,.path-step:focus-visible{background:#e8ece5!important;border-color:#b9825d!important;transform:translateY(-3px)!important;box-shadow:0 12px 26px rgba(23,61,54,.08)!important}
+.path-step:hover .path-title,.path-step:focus-visible .path-title{color:#173d36!important}
+.path-step:hover .path-num,.path-step:focus-visible .path-num{color:#a66e4d!important}
+.mizan-path-panel__top{font-size:13px!important;color:#8b684f!important}
+.mizan-path-panel__controls>button{font-size:12px!important;min-height:42px!important;padding:.65rem 1rem!important}
+.mizan-story__steps{position:relative}
+.mizan-story__step{transition:opacity .55s var(--mizan-ease),transform .65s var(--mizan-ease),border-color .4s!important}
+.mizan-story__step:nth-child(odd){transform:translateX(34px)}
+.mizan-story__step:nth-child(even){transform:translateX(-34px)}
+.mizan-story__step.is-active{transform:translateX(0)!important;opacity:1!important;border-color:rgba(185,130,93,.48)!important}
+.mizan-story__step:not(.is-active){opacity:.52}
+.mizan-story__step.is-active .mizan-story__step-index i{transform:scaleY(1)!important}
+.mizan-story__step-index i{transform-origin:top;transition:transform .55s var(--mizan-ease)}
+@media(max-width:900px){
+ .mizan-hero--cinematic{min-height:0!important}
+ .mizan-hero--cinematic .mizan-hero__inner{padding-block:1rem!important}
+ .mizan-hero--cinematic .mizan-hero__grid{grid-template-columns:1fr!important;gap:1rem!important;padding-block:1rem!important}
+ .mizan-hero--cinematic .mizan-hero__visual{width:min(100%,620px);margin-inline:auto;padding:0 0 .7rem!important}
+ .mizan-hero--cinematic .mizan-hero__image{height:clamp(230px,48vw,360px)!important}
+ .mizan-story__step:nth-child(odd),.mizan-story__step:nth-child(even){transform:translateY(22px)}
+ .mizan-story__step.is-active{transform:none!important}
+}
+@media(max-width:600px){
+ .mizan-hero--cinematic .mizan-title{font-size:clamp(2.45rem,10.5vw,3.55rem)!important;line-height:1.3!important}
+ .mizan-hero--cinematic .mizan-hero__meta{display:grid!important;grid-template-columns:1fr 1fr!important}
+ .mizan-hero--cinematic .mizan-hero__image{height:260px!important}
+ .mizan-path-panel__top{font-size:11px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .mizan-story__step,.path-step{transition:none!important;transform:none!important}
+}

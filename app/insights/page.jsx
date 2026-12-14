@@ -13,7 +13,7 @@ export default function Insights() {
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7"><h1 className="h1">مقالات</h1></div>
           <div className="lg:col-span-5 lg:pt-4">
-            <p className="lede">ما نراه في الملفات، مكتوبًا بعمق. محتوى تعريفي عام، وليس استشارة قانونية.</p>
+            <p className="lede">مقالات توعوية تشرح مسائل قانونية عامة، ولا تمثل استشارة قانونية أو وصفًا لملفات عملاء.</p>
           </div>
         </div>
       </section>

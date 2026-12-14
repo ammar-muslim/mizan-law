@@ -355,3 +355,19 @@ footer a{transition:color .3s,transform .3s!important}footer a:hover{color:#e5bd
 .mizan-hero--cinematic .mizan-hero__image:after{background:linear-gradient(0deg,rgba(8,27,24,.55),transparent 45%)}
 @media(max-width:900px){.mizan-hero__video{object-position:54% center}.mizan-story__visual{position:relative;top:auto}}
 @media(prefers-reduced-motion:reduce){.mizan-wa-pulse,.mizan-wa-typing i{animation:none!important}}
+
+/* Mizan WhatsApp: editorial stacked topic selector, distinct from the other demo sites */
+.mizan-wa-widget{z-index:95!important}
+.mizan-wa-trigger{background:#173d36!important;color:#fff!important;border:1px solid rgba(255,255,255,.6)!important;box-shadow:0 16px 38px rgba(15,48,40,.28)!important}
+.mizan-wa-trigger svg{display:block!important;color:#fff!important;stroke:#fff!important}
+.mizan-wa-trigger:hover{background:#b9825d!important;color:#fff!important}
+.mizan-wa-card__body{background-color:#f2eee5!important}
+.mizan-wa-choices{display:grid!important;gap:6px!important;margin:0 0 12px!important}
+.mizan-wa-choices button{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;min-height:40px!important;padding:8px 10px!important;border:1px solid rgba(23,61,54,.14)!important;background:#fffdf8!important;color:#20342f!important;text-align:start!important;font:600 11px 'IBM Plex Sans Arabic',sans-serif!important;cursor:pointer!important;transition:background .25s,border-color .25s,transform .25s!important}
+.mizan-wa-choices button span{font:10px 'IBM Plex Mono',monospace!important;color:#b9825d!important}
+.mizan-wa-choices button i{margin-inline-start:auto!important;font-style:normal!important;color:#b9825d!important}
+.mizan-wa-choices button:hover,.mizan-wa-choices button.is-selected{background:#e4ebe6!important;border-color:#b9825d!important;transform:translateX(-3px)!important;color:#173d36!important}
+.mizan-wa-message{max-width:100%!important;margin:0!important;border-radius:2px 12px 12px 12px!important}
+.mizan-wa-open{background:#b9825d!important;color:#fff!important;border-radius:2px!important}
+.mizan-wa-open:hover{background:#173d36!important;color:#fff!important}
+@media(max-width:600px){.mizan-wa-popover{width:min(350px,calc(100vw - 26px))!important}.mizan-wa-choices button{min-height:44px!important}}

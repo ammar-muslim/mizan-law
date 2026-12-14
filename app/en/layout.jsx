@@ -2,7 +2,7 @@ import LangSync from '../../components/LangSync';
 
 export const metadata = {
   title: { default: 'Mizan & Partners — Legal counsel built on market judgement', template: '%s — Mizan & Partners' },
-  description: 'A Saudi law firm working with companies, investors and public bodies on transactions, disputes and compliance. Riyadh · Jeddah · Dubai.',
+  description: 'A demonstration concept for a law firm website. Firm details, people, offices and credentials are illustrative and unverified.',
 };
 
 export default function EnLayout({ children }) {

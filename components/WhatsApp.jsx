@@ -3,7 +3,7 @@ import { useId, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { WA } from '../lib/site';
 
-const PREVIEW_MESSAGE = "مرحبًا، وصلت لموقع ميزان وشركاه وأرغب في الاستفسار عن مسألة قانونية. ما المعلومات المطلوبة لتحديد الخطوة المناسبة؟";
+const PREVIEW_MESSAGE = "مرحبًا، وصلت لموقع ميزان وشركاه وعايز أستفسر عن خدمة من خدمات المكتب.";
 
 function Preview({ id, onClose }) {
   return (

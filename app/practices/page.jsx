@@ -35,7 +35,7 @@ export default function Practices() {
             <div className="lg:col-span-4">
               <p className="label mb-4">Sectors</p>
               <h2 className="h2">القطاعات</h2>
-              <p className="body mt-4 max-w-sm">الخبرة القطاعية تغيّر صياغة السؤال، ولذلك نعمل بفريق يعرف المصطلح التجاري لا القانوني فقط.</p>
+              <p className="body mt-4 max-w-sm">الخبرة القطاعية تغيّر صياغة السؤال؛ لذلك يراعي هذا التصور المصطلحات التجارية إلى جانب الجوانب القانونية.</p>
             </div>
             <div className="lg:col-span-8">
               <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">

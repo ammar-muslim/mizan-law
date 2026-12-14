@@ -58,7 +58,7 @@ export default function Home() {
             <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 { n: '٠١', t: 'المجالات', d: 'تخصصات قانونية مترابطة تبدأ من فهم احتياجك.', h: '/practices' },
-                { n: '٠٢', t: 'الفريق', d: 'مسارات عمل واضحة ومسؤولية محددة لكل تكليف.', h: '/team' },
+                { n: '٠٢', t: 'المسؤوليات', d: 'أدوار واضحة ومسؤولية محددة لكل تكليف.', h: '/team' },
                 { n: '٠٣', t: 'مقالات', d: 'محتوى معرفي يشرح المسائل القانونية.', h: '/insights' },
                 { n: '٠٤', t: 'عن المكتب', d: 'الفلسفة المهنية وآلية التعامل مع الملفات.', h: '/about' },
               ].map((x) => (
@@ -199,7 +199,7 @@ export default function Home() {
             <div className="lg:col-span-7">
               <p className="label mb-4">Start</p>
               <h2 className="h2">ابدأ بسؤال، لا بملف كامل.</h2>
-              <p className="body mt-4 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. نوضح لك ما إذا كانت المسألة ضمن نطاق الخدمات المقترحة أو تحتاج مسارًا آخر.</p>
+              <p className="body mt-4 max-w-xl">أخبرنا بالمسألة في ثلاث جمل. نوضح لك ما إذا كانت المسألة ضمن نطاق الخدمات أو تحتاج مسارًا آخر.</p>
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[12.5px] text-ink/70">
                 <span>{site.hours}</span>
                 <a href={`mailto:${site.email}`} dir="ltr" className="text-copper hover:underline">{site.email}</a>

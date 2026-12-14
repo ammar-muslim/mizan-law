@@ -14,54 +14,21 @@ import WhatsApp from '../components/WhatsApp';
 export default function Home() {
   return (
     <>
-      <section className="mizan-hero">
-        <div className="mizan-hero__inner shell">
-          <div className="mizan-hero__top">
-            <p className="label">LEGAL COUNSEL — RIYADH · JEDDAH · DUBAI</p>
-            <p className="label-ar">منذ ١٩٩٨</p>
-          </div>
-          <div className="mizan-hero__grid">
-            <div className="mizan-hero__copy">
-              <span className="mizan-kicker"><i /> ميزان وشركاه للمحاماة والاستشارات القانونية</span>
-              <h1 className="mizan-title">
-                <span>قراراتك</span>
-                <span>تحتاج إلى <em>رؤية.</em></span>
-                <span className="mizan-title__last">ونحن نرى ما وراء النص.</span>
-              </h1>
-              <p className="mizan-lede">نعمل مع مجالس الإدارة والمساهمين والمستثمرين على المعاملات والمنازعات والامتثال. نربط الرأي القانوني بالقرار التجاري، ونوضح لك الخيارات قبل أن تتحول إلى التزامات.</p>
-              <div className="mizan-hero__actions">
-                <Link href="/contact" className="mizan-btn">اطلب استشارة <span>↖</span></Link>
-                <WhatsApp variant="inline" />
-              </div>
-              <div className="mizan-hero__meta">
-                <span>الرياض · جدة · دبي</span><span>استشارات بالعربية والإنجليزية</span>
-              </div>
-            </div>
-            <div className="mizan-hero__visual">
-              <div className="mizan-hero__image">
-                <img src={img('hero')} alt="مساحة معمارية حديثة تعكس الطابع المؤسسي للمكتب" />
-                <span className="mizan-hero__image-label">MIZAN & PARTNERS / 1998</span>
-              </div>
-              <div className="mizan-hero__seal"><span>ميزان</span><b>ثقة · وضوح · أثر</b></div>
-              <div className="mizan-hero__note"><span>01 / 03</span><span>منهج قانوني برؤية تجارية</span></div>
-            </div>
-          </div>
-          <div className="mizan-hero__bottom">
-            <span>قانون يفهم الأعمال</span><span>معاملات — منازعات — امتثال</span><span>اسحب لاكتشاف خدماتنا ↓</span>
-          </div>
-        </div>
-      </section>
-
-      <section className="shell mt-20">
+      <section className="mizan-hero mizan-hero--cinematic">
+        <video className="mizan-hero__video" autoPlay muted loop playsInline preload="metadata" poster="https://images.pexels.com/videos/18511354/afforestation-apartment-building-arab-architectural-18511354.jpeg?auto=compress&w=1600" aria-hidden="true"><source src="https://videos.pexels.com/video-files/18511354/18511354-uhd_1440_2560_60fps.mp4" type="video/mp4"/></video><div className="mizan-hero__shade"/>
+        <div className="mizan-hero__inner shell"><div className="mizan-hero__top"><p className="label">MIZAN & PARTNERS · LEGAL COUNSEL</p><p className="label-ar">الرياض · المملكة العربية السعودية</p></div>
+        <div className="mizan-hero__grid"><div className="mizan-hero__copy"><span className="mizan-kicker"><i/> ميزان وشركاه للمحاماة والاستشارات القانونية</span><h1 className="mizan-title"><span>الرؤية</span><span>القانونية التي</span><span><em>تسبق القرار.</em></span></h1><p className="mizan-lede">حين تتداخل الأعمال مع القانون، تحتاج إلى قراءة دقيقة للمشهد، وخيارات واضحة، وخطوة محسوبة قبل الالتزام.</p><div className="mizan-hero__actions"><Link href="/contact" className="mizan-btn">ناقش مسألتك <span>↖</span></Link><WhatsApp variant="inline"/></div><div className="mizan-hero__meta"><span>الشركات والاستثمار</span><span>المنازعات والتحكيم</span><span>الحوكمة والامتثال</span></div></div>
+        <div className="mizan-hero__visual"><div className="mizan-hero__image mizan-hero__portrait"><img src="https://images.pexels.com/photos/7984733/pexels-photo-7984733.jpeg?cs=srgb&dl=pexels-thirdman-7984733.jpg&fm=jpg" alt="رجل يرتدي الثوب التقليدي ويعمل على حاسوب محمول، صورة تعبيرية"/><span className="mizan-hero__image-label">A REGIONAL PERSPECTIVE / 01</span></div><div className="mizan-hero__seal"><span>ميزان</span><b>ثقة · وضوح · أثر</b></div><div className="mizan-hero__note"><span>01 / 04</span><span>منهج قانوني برؤية تجارية</span></div></div></div>
+        <div className="mizan-hero__bottom"><span>قانون يفهم الأعمال</span><span>رأي واضح · تنفيذ منظم</span><a href="#mizan-intro">اكتشف منهجنا ↓</a></div></div><span className="mizan-hero__vertical">MIZAN — LAW / BUSINESS / PERSPECTIVE</span></section>      <section id="mizan-intro" className="shell mt-20">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-3"><p className="label">Contents</p></div>
           <div className="lg:col-span-9">
             <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                { n: '٠١', t: 'المجالات', d: 'ثمانية مجالات، كل مجال بفريق يعرفه من الداخل.', h: '/practices' },
-                { n: '٠٢', t: 'الفريق', d: 'شريكان، وأكثر من ثلاثين محاميًا ومستشارًا.', h: '/team' },
-                { n: '٠٣', t: 'مقالات', d: 'ما نراه في الملفات، مكتوبًا بعمق.', h: '/insights' },
-                { n: '٠٤', t: 'عن المكتب', d: 'منهج العمل، المكاتب، والتاريخ.', h: '/about' },
+                { n: '٠١', t: 'المجالات', d: 'تخصصات قانونية مترابطة تبدأ من فهم احتياجك.', h: '/practices' },
+                { n: '٠٢', t: 'الفريق', d: 'مسارات عمل واضحة ومسؤولية محددة لكل تكليف.', h: '/team' },
+                { n: '٠٣', t: 'مقالات', d: 'محتوى معرفي يشرح المسائل القانونية.', h: '/insights' },
+                { n: '٠٤', t: 'عن المكتب', d: 'الفلسفة المهنية وآلية التعامل مع الملفات.', h: '/about' },
               ].map((x) => (
                 <Link key={x.n} href={x.h} className="group border-t border-ink/20 pt-4">
                   <span className="num block text-[15px]">{x.n}</span>
@@ -135,61 +102,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="shell mt-16">
-        <div className="grid grid-cols-2 gap-y-10 border-b border-ink/15 pb-12 lg:grid-cols-4">
-          {stats.map((s) => (
-            <div key={s.l} className="px-1">
-              <p className="num text-[44px] leading-none"><Counter value={s.k.replace(/[+٪]/g, '')} suffix={s.k.includes('+') ? '+' : s.k.includes('٪') ? '٪' : ''} /></p>
-              <p className="mt-3 text-[12px] text-ink/65">{s.l}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <section className="mizan-principles shell"><div className="mizan-principles__head"><p className="label">THE MIZAN STANDARD</p><h2 className="h2">قيمة العمل القانوني<br/><span>في وضوح ما يليه.</span></h2></div><div className="mizan-principles__grid">{[['01','قراءة دقيقة','نفهم الوقائع والمستندات قبل بناء الرأي.'],['02','خيارات مفهومة','نشرح البدائل وآثارها دون لغة مبهمة.'],['03','مسؤولية واضحة','نحدد نطاق التكليف والمخرجات منذ البداية.'],['04','متابعة منظمة','نوضح الخطوة التالية وما يلزم لاستكمالها.']].map(([n,t,d])=><article className="mizan-principle" key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p><i>↗</i></article>)}</div></section>
 
-      <section className="mt-16 border-y border-ink/15 py-4">
-        <Marquee
-          items={[
-            'Chambers Global ٢٠٢٦ — نطاق ١ في الشركات والصفقات',
-            ...articles.map((a) => `${a.kicker} · ${a.title}`),
-            'Legal 500 EMEA ٢٠٢٦ — نطاق ٢ في التحكيم',
-            'مكتب ثالث في دبي منذ ٢٠١٩',
-            'IFLR1000 ٢٠٢٥ — مكتب مُصنّف في أسواق المال',
-          ]}
-          speed={54}
-          className="text-[12.5px] text-ink/70"
-        />
-      </section>
-
-      <section className="shell mt-16">
-        <div className="border-t border-ink/20 pt-10">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <p className="label">Closed Files</p>
-              <p className="h3 mt-3 max-w-xl">ثلاثة ملفات كما أُغلقت: النوع، والحجم، والمدة، والنتيجة.</p>
-            </div>
-            <Link href="/cases" className="btn-line">دراسات الحالة</Link>
-          </div>
-          <div className="mt-8 grid gap-px bg-ink/15 sm:grid-cols-3">
-            <div className="bg-paper p-6">
-              <p className="num text-[26px] leading-none">٧٨٪</p>
-              <p className="mt-3 text-[12.5px] text-ink/70">من مطالب التحكيم في ملف إنشاءات حُكم بها لصالح العميل</p>
-            </div>
-            <div className="bg-paper p-6">
-              <p className="num text-[26px] leading-none">٩٪</p>
-              <p className="mt-3 text-[12.5px] text-ink/70">خفض في ثمن صفقة استحواذ بعد فحص نافٍ للجهالة</p>
-            </div>
-            <div className="bg-paper p-6">
-              <p className="num text-[26px] leading-none">٧ أشهر</p>
-              <p className="mt-3 text-[12.5px] text-ink/70">لتسوية نزاع مساهمين بدل مسار تقاضٍ أطول</p>
-            </div>
-          </div>
-          <figure className="mt-10 max-w-3xl border-s-2 border-copper ps-6">
-            <blockquote className="text-[17px] leading-[1.95] text-ink/85">«كنت متوقع مذكرة من ستين صفحة. وصلتني ورقة واحدة تقول لي أعمل إيه الاثنين الصبح، وتحتها الدليل.»</blockquote>
-            <figcaption className="mt-3 text-[11.5px] text-ink/65">المدير القانوني · شركة تقنية، الرياض</figcaption>
-          </figure>
-        </div>
-      </section>
-
+      <section className="mizan-topic-band"><div className="shell"><p className="label">AREAS OF COUNSEL</p><div className="mizan-topic-band__items"><span>حوكمة الشركات</span><i>✳</i><span>العقود التجارية</span><i>✳</i><span>الاستثمار</span><i>✳</i><span>تسوية المنازعات</span><i>✳</i><span>الامتثال</span></div></div></section>
+      <section className="mizan-case-note shell"><div className="mizan-case-note__copy"><p className="label">HOW WE APPROACH A MATTER</p><h2 className="h2">لا نبدأ بوعدٍ بالنتيجة.<br/><span>نبدأ بفهم الملف.</span></h2><p className="body">تختلف النتائج بحسب الوقائع والمستندات والإجراءات والجهة المختصة. لذلك نعرض طريقة التفكير والعمل، ولا نستخدم نتائج أو أرقام قضايا غير موثقة كوعود للعميل.</p><Link href="/cases" className="btn-line">كيف نقرأ الملفات <span>↖</span></Link></div><div className="mizan-case-note__visual"><img src="https://images.pexels.com/photos/34171662/pexels-photo-34171662.jpeg?cs=srgb&dl=pexels-b_s-media-production-568838161-34171662.jpg&fm=jpg" alt="رجل بزي خليجي تقليدي في مشهد أعمال، صورة تمثيلية وليست عضوًا في المكتب" loading="lazy"/><span>صورة تمثيلية · ليست صورة لمحامٍ تابع للمكتب</span></div></section>
       <section className="shell mt-24">
         <div className="mb-10 flex items-end justify-between gap-6">
           <div>

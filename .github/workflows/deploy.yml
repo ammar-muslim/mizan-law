@@ -31,6 +31,16 @@ jobs:
       - name: Build static export
         run: npm run build
 
+      - name: Inspect generated CSS after build failure
+        if: failure()
+        run: |
+          echo "CSS files in the workspace:"
+          find . -type f -name '*.css' -not -path './node_modules/*' -print
+          while IFS= read -r file; do
+            echo "===== $file ====="
+            nl -ba "$file" | sed -n '2515,2530p'
+          done < <(find . -type f -name '*.css' -not -path './node_modules/*')
+
       - name: Publish to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:

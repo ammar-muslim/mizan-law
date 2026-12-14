@@ -2,7 +2,6 @@ import { ar } from '../../../lib/num';
 import Accordion from '../../../components/Accordion';
 import Link from 'next/link';
 import { practices } from '../../../lib/practices';
-import { team } from '../../../lib/data';
 import { site, img } from '../../../lib/site';
 import Contents from '../../../components/Contents';
 import Reveal from '../../../components/Reveal';
@@ -19,7 +18,6 @@ export async function generateMetadata({ params }) {
 export default async function Practice({ params }) {
   const { slug } = await params;
   const p = practices.find((x) => x.slug === slug);
-  const lead = team.find((m) => m.name === p.lead);
   const i = practices.findIndex((x) => x.slug === slug);
   const next = practices[(i + 1) % practices.length];
   return (
@@ -38,8 +36,8 @@ export default async function Practice({ params }) {
           </div>
           <div className="lg:col-span-4 lg:pt-10">
             <div className="border-t border-ink/20 pt-4">
-              <p className="label mb-2">Responsible Partner</p>
-              <p className="display text-[19px]">{p.lead}</p>
+              <p className="label mb-2">مسؤول المتابعة</p>
+              <p className="display text-[19px]">مسؤول واضح لكل تكليف</p>
               <p className="small mt-1">{lead ? lead.role + ' · ' + lead.degree : ''}</p>
             </div>
           </div>

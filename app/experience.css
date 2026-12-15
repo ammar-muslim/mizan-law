@@ -677,3 +677,9 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
  #index>.shell>div:first-child{margin-bottom:1rem!important}
  .mizan-case-note{padding-top:2.5rem!important}
 }
+
+
+/* Desktop-only correction: close the oversized gap between practice index rows. */
+@media(min-width:1024px){
+ .idx-row+.idx-row{margin-top:-8rem!important}
+}

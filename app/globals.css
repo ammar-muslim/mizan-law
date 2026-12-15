@@ -415,3 +415,45 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 .mizan-hero__focus .mizan-focus-foot{
   color:#40534d!important;
 }
+
+
+/* MIZAN — cinematic image-led hero; no floating content card */
+.mizan-hero.mizan-hero--cinematic{min-height:0;display:block;isolation:isolate;position:relative;overflow:hidden;background:#172b27;border-bottom:1px solid rgba(255,255,255,.16)}
+.mizan-hero__backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-2;filter:saturate(.58) contrast(1.05)}
+.mizan-hero__shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,25,22,.88) 0%,rgba(9,25,22,.72) 48%,rgba(9,25,22,.38) 100%),linear-gradient(0deg,rgba(9,25,22,.52),transparent 58%)}
+.mizan-hero:before{display:none}
+.mizan-hero__inner{padding-top:clamp(.9rem,1.7vh,1.35rem);padding-bottom:1rem}
+.mizan-hero__top{border-color:rgba(255,255,255,.24);padding-bottom:.65rem}
+.mizan-hero__top .label,.mizan-hero__top .label-ar{color:rgba(255,255,255,.66)}
+.mizan-hero__grid{grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr);gap:clamp(1.5rem,6vw,6rem);padding-block:clamp(1.1rem,2.6vh,2rem);align-items:center}
+.mizan-hero__copy{max-width:760px}
+.mizan-kicker{color:#e6c49f;margin-bottom:.55rem}
+.mizan-title{color:#fff;font-size:clamp(2.8rem,6vw,6rem);line-height:1.22}
+.mizan-title em{color:#d7ad82}
+.mizan-lede{color:rgba(255,255,255,.78);max-width:38rem;margin-top:.85rem;line-height:1.85}
+.mizan-hero__actions{margin-top:1rem}
+.mizan-btn{background:#c18e61;border-color:#c18e61;color:#172b27;padding:.8rem 1.2rem}
+.mizan-btn:hover{background:#e0b88f;color:#172b27}
+.mizan-hero__actions a:not(.mizan-btn){color:#fff}
+.mizan-hero__index{align-self:end;display:grid;gap:.65rem;padding-inline-start:1.2rem;border-inline-start:1px solid rgba(255,255,255,.34);margin-bottom:.2rem}
+.mizan-hero__index>div{display:flex;align-items:baseline;gap:.8rem;color:rgba(255,255,255,.82);font-size:.82rem}
+.mizan-hero__index b{font-family:'IBM Plex Mono',monospace;font-size:clamp(2rem,3.5vw,3.4rem);font-weight:400;line-height:1;color:rgba(255,255,255,.32)}
+.mizan-hero__bottom{border-color:rgba(255,255,255,.24);color:rgba(255,255,255,.66);padding-top:.65rem}
+.mizan-hero__bottom a{color:#e6c49f}
+@media(max-width:900px){
+ .mizan-hero__grid{grid-template-columns:1fr;gap:1.1rem;padding-block:1.25rem}
+ .mizan-hero__index{grid-template-columns:repeat(3,minmax(0,1fr));border-inline-start:0;border-top:1px solid rgba(255,255,255,.25);padding:.8rem 0 0;gap:.4rem}
+ .mizan-hero__index>div{display:grid;gap:.25rem;font-size:.68rem}
+ .mizan-hero__index b{font-size:1.8rem}
+}
+@media(max-width:560px){
+ .mizan-hero__inner{padding-top:.8rem}
+ .mizan-hero__top{flex-direction:row;align-items:center}
+ .mizan-hero__top .label{font-size:.58rem}
+ .mizan-hero__top .label-ar{font-size:.7rem}
+ .mizan-title{font-size:clamp(2.45rem,10.5vw,3.5rem);line-height:1.3}
+ .mizan-lede{font-size:.9rem;line-height:1.8;margin-top:.6rem}
+ .mizan-hero__actions{margin-top:.8rem;gap:.7rem}
+ .mizan-hero__index{margin-top:.1rem}
+ .mizan-hero__bottom{font-size:.58rem;gap:.5rem}
+}

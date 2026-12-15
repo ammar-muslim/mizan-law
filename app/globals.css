@@ -419,7 +419,7 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 
 /* MIZAN — cinematic image-led hero; no floating content card */
 .mizan-hero.mizan-hero--cinematic{min-height:0;display:block;isolation:isolate;position:relative;overflow:hidden;background:#172b27;border-bottom:1px solid rgba(255,255,255,.16)}
-.mizan-hero__backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-2;filter:saturate(.58) contrast(1.05)}
+.mizan-hero__backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:0;filter:saturate(.58) contrast(1.05)}
 .mizan-hero__shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,25,22,.88) 0%,rgba(9,25,22,.72) 48%,rgba(9,25,22,.38) 100%),linear-gradient(0deg,rgba(9,25,22,.52),transparent 58%)}
 .mizan-hero:before{display:none}
 .mizan-hero__inner{padding-top:clamp(.9rem,1.7vh,1.35rem);padding-bottom:1rem}

@@ -16,9 +16,31 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  const orgSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'LegalService',
+    name: 'ميزان وشركاه للمحاماة والاستشارات القانونية',
+    alternateName: ['ميزان وشركاه', 'MIZAN & PARTNERS'],
+    url: 'https://ammar-muslim.github.io/mizan-law/',
+    email: 'ammarsbus@gmail.com',
+    address: { '@type': 'PostalAddress', addressCountry: 'SA' },
+    areaServed: 'SA',
+    serviceType: [
+      'الشركات والتجاري',
+      'الاندماج والاستحواذ',
+      'التحكيم',
+      'التقاضي وتسوية المنازعات',
+      'العمل والتوظيف',
+      'العقارات والإنشاءات',
+      'الأنظمة والامتثال',
+      'الملكية الفكرية والتقنية'
+    ]
+  };
+
   return (
     <html lang="ar" dir="rtl">
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
         <script dangerouslySetInnerHTML={{ __html: "try{var p=location.pathname;if(p.indexOf('/en/')>=0||p.slice(-3)==='/en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}" }} />
         <SkipLink />
         <Header />

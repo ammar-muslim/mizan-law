@@ -308,7 +308,7 @@ footer a{transition:color .3s,transform .3s!important}footer a:hover{color:#e5bd
 @keyframes storyRotate{to{transform:rotate(360deg)}}
 @media(max-width:900px){.mizan-story{grid-template-columns:1fr;gap:2rem}.mizan-story__visual{position:relative;top:auto;min-height:360px;max-width:620px;width:100%;margin-inline:auto}.mizan-story__orbit{width:min(68%,290px);margin:1.4rem auto}.mizan-story__step{min-height:260px}}
 @media(max-width:600px){.mizan-story-heading{display:block}
-@media(max-width:600px){.mizan-path-panel__controls>div{gap:4px}}.mizan-story-heading>p{margin-top:1rem}.mizan-story__visual{min-height:310px;padding:1rem}.mizan-story__orbit{width:68%;margin:1rem auto}.mizan-story__step{grid-template-columns:2.5rem minmax(0,1fr);gap:.8rem;min-height:260px;padding-bottom:2.5rem}.mizan-story__step-index span{width:2.1rem;height:2.1rem}.mizan-story__steps{padding-inline-start:.6rem}.mizan-story__steps:before{inset-inline-start:.85rem}.mizan-story__step h3{font-size:1.35rem}.mizan-story__body{font-size:14px}}
+.mizan-story-heading>p{margin-top:1rem}.mizan-story__visual{min-height:310px;padding:1rem}.mizan-story__orbit{width:68%;margin:1rem auto}.mizan-story__step{grid-template-columns:2.5rem minmax(0,1fr);gap:.8rem;min-height:260px;padding-bottom:2.5rem}.mizan-story__step-index span{width:2.1rem;height:2.1rem}.mizan-story__steps{padding-inline-start:.6rem}.mizan-story__steps:before{inset-inline-start:.85rem}.mizan-story__step h3{font-size:1.35rem}.mizan-story__body{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.mizan-story__orbit,.mizan-story__orbit-ring{animation:none!important}.mizan-story__step,.mizan-story__progress i{transition:none!important}}
 
 /* MIZAN 2026 cinematic refresh */
@@ -657,3 +657,5 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 }
 .mizan-wa-hint{opacity:0;transform:translateX(10px);pointer-events:none;transition:opacity .3s,transform .3s!important}
 .mizan-wa-widget:hover .mizan-wa-hint,.mizan-wa-widget:focus-within .mizan-wa-hint{opacity:1;transform:none}
+
+@media(max-width:600px){.mizan-path-panel__controls>div{gap:4px}}

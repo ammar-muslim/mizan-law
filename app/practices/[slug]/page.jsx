@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = practices.find((x) => x.slug === slug);
   const url = `https://ammar-muslim.github.io/mizan-law/practices/${slug}/`;
-  return { title: p ? p.title : 'مجال', description: p ? p.tagline : '', alternates: { canonical: url } };
+  return { title: p ? p.title : 'مجال', description: p ? p.tagline + ' — ' + p.title + ' في ميزان وشركاه، مع بيان نطاق التكليف والمخرجات قبل البدء.' : '', alternates: { canonical: url } };
 }
 
 export default async function Practice({ params }) {

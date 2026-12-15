@@ -529,7 +529,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .path-step:hover,.path-step:focus-visible{background:#e8ece5!important;border-color:#956240!important;transform:translateY(-3px)!important;box-shadow:0 12px 26px rgba(23,61,54,.08)!important}
 .path-step:hover .path-title,.path-step:focus-visible .path-title{color:#173d36!important}
 .path-step:hover .path-num,.path-step:focus-visible .path-num{color:#a66e4d!important}
-.mizan-path-panel__top{font-size:13px!important;color:#8b684f!important}
+.mizan-path-panel__top{font-size:13px!important;color:#89674E!important}
 .mizan-path-panel__controls>button{font-size:12px!important;min-height:42px!important;padding:.65rem 1rem!important}
 .mizan-story__steps{position:relative}
 .mizan-story__step{transition:opacity .55s var(--mizan-ease),transform .65s var(--mizan-ease),border-color .4s!important}

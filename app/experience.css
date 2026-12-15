@@ -666,3 +666,14 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
  #index>.shell{padding-bottom:2.5rem!important}
  .idx-row{padding-block:.65rem!important}
 }
+
+
+
+/* Desktop-only measured-gap pass: tighten the story, index, and lower transition. */
+@media(min-width:1024px){
+ .mizan-story__steps{margin-bottom:-9rem!important}
+ #index{margin-top:2rem!important}
+ #index>.shell{padding-top:2.5rem!important}
+ #index>.shell>div:first-child{margin-bottom:1rem!important}
+ .mizan-case-note{padding-top:2.5rem!important}
+}

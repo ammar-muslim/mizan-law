@@ -157,12 +157,12 @@ body{font-family:'IBM Plex Sans Arabic',sans-serif;background:#f2f0e8;color:#172
 h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 ::selection{background:#c5a47a;color:#123b34}
 .site-header{background:rgba(242,240,232,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(18,59,52,.14)}
-.mizan-hero{position:relative;min-height:calc(100svh - 82px);display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 12% 10%,rgba(189,134,87,.14),transparent 38%),linear-gradient(125deg,#f2f0e8 0%,#e8e9df 100%);border-bottom:1px solid rgba(18,59,52,.18)}
+.mizan-hero{position:relative;min-height:auto;display:flex;align-items:stretch;overflow:hidden;background:#102f2a;border-bottom:1px solid rgba(245,242,232,.2)}
 .mizan-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(18,59,52,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(18,59,52,.045) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000,transparent 75%);pointer-events:none}
-.mizan-hero__inner{position:relative;z-index:1;width:100%;padding-top:clamp(1.5rem,3vh,2.5rem);padding-bottom:1.4rem}
+.mizan-hero__backdrop{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;filter:saturate(.72) contrast(1.08)}\n.mizan-hero__inner{position:relative;z-index:2;width:100%;padding-block:8px 1rem}
 .mizan-hero__top,.mizan-hero__bottom{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid rgba(18,59,52,.18);padding-bottom:1rem}
 .mizan-hero__bottom{border-top:1px solid rgba(18,59,52,.18);border-bottom:0;padding:1rem 0 0;font-size:.72rem;color:rgba(23,42,39,.62)}
-.mizan-hero__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);align-items:center;gap:clamp(2rem,6vw,6rem);padding-block:clamp(2rem,5vh,4rem)}
+.mizan-hero__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);align-items:center;gap:clamp(2rem,6vw,6rem);padding-block:clamp(1rem,2.2vh,1.7rem)}
 .mizan-hero__copy{max-width:700px}
 .mizan-kicker{display:flex;align-items:center;gap:.7rem;color:#1c5146;font-size:.78rem;font-weight:600;margin-bottom:1.2rem}
 .mizan-kicker i{width:25px;height:2px;background:#bd8657}

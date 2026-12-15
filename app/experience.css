@@ -659,3 +659,10 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-wa-widget:hover .mizan-wa-hint,.mizan-wa-widget:focus-within .mizan-wa-hint{opacity:1;transform:none}
 
 @media(max-width:600px){.mizan-path-panel__controls>div{gap:4px}}
+
+/* Desktop-only spacing correction: story and practice index */
+@media(min-width:1024px){
+ .mizan-story__step:last-child{padding-bottom:1rem!important}
+ #index>.shell{padding-bottom:2.5rem!important}
+ .idx-row{padding-block:.65rem!important}
+}

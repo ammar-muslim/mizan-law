@@ -3,7 +3,8 @@ import WhatsApp from '../../components/WhatsApp';
 export const metadata={title:{absolute:'Mizan & Partners — Legal Counsel'},alternates:{canonical:'https://ammar-muslim.github.io/mizan-law/en/',languages:{ar:'https://ammar-muslim.github.io/mizan-law/',en:'https://ammar-muslim.github.io/mizan-law/en/'}}};
 export default function HomeEn(){return <>
 <section className="mizan-hero mizan-hero--cinematic">
-<video className="mizan-hero__video" autoPlay muted loop playsInline preload="metadata" poster="https://images.pexels.com/videos/8061607/pexels-photo-8061607.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200" aria-hidden="true"><source src="https://videos.pexels.com/video-files/8061607/8061607-uhd_3840_2160_25fps.mp4" type="video/mp4"/></video>
+<video className="mizan-hero__video" autoPlay muted loop playsInline preload="metadata" poster="/mizan-law/images/poster-en.jpg" aria-hidden="true"><source src="/mizan-law/videos/hero-en-480.mp4" type="video/mp4" media="(max-width: 640px)"/>
+<source src="/mizan-law/videos/hero-en-720.mp4" type="video/mp4"/></video>
 <div className="mizan-hero__shade"/>
 <div className="mizan-hero__inner shell">
 <div className="mizan-hero__top"><p className="label">MIZAN &amp; PARTNERS · LEGAL COUNSEL</p><p className="label-ar">Saudi Arabia</p></div>

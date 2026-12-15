@@ -5,7 +5,7 @@ import Contents from '../../components/Contents';
 import Reveal from '../../components/Reveal';
 import WhatsApp from '../../components/WhatsApp';
 
-export const metadata = { title: 'مجالات العمل' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/practices/' } };
+export const metadata = { title: 'مجالات العمل' , alternates: { canonical:'https://ammar-muslim.github.io/mizan-law/practices/',languages:{ar:'https://ammar-muslim.github.io/mizan-law/practices/',en:'https://ammar-muslim.github.io/mizan-law/en/practices/'} } };
 
 export default function Practices() {
   return (

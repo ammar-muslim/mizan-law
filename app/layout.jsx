@@ -4,6 +4,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import WhatsApp from '../components/WhatsApp';
 import Motion from '../components/Motion';
+import SkipLink from '../components/SkipLink';
 import { site } from '../lib/site';
 
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#123c35' };
@@ -23,7 +24,7 @@ export default function RootLayout({ children }) {
         <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
       </head>
       <body>
-        <a href="#main" className="skip-link">تجاوز إلى المحتوى</a>
+        <SkipLink />
         <Header />
         <main id="main">{children}</main>
         <WhatsApp />

@@ -457,3 +457,11 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
  .mizan-hero__index{margin-top:.1rem}
  .mizan-hero__bottom{font-size:.58rem;gap:.5rem}
 }
+
+
+/* Mizan hero index numerals: accessible copper contrast on dark imagery */
+.mizan-hero__index b{
+  color:#E6C49F;
+  font-weight:500;
+  text-shadow:0 1px 2px rgba(0,0,0,.24);
+}

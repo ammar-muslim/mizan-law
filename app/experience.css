@@ -681,5 +681,5 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 
 /* Desktop-only correction: close the oversized gap between practice index rows. */
 @media(min-width:1024px){
- .idx-row+.idx-row{margin-top:-8rem!important}
+ .idx-row+.idx-row{margin-top:9.5rem!important}
 }

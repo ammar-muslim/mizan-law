@@ -628,3 +628,18 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
   .mizan-hero__actions>*{max-width:100%;min-width:0}
   .mizan-hero__focus{min-width:0;overflow-wrap:anywhere}
 }
+
+
+/* Cinematic image layering: backdrop, gradient overlay, then readable content. */
+.mizan-hero--cinematic:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(16,47,42,.55),rgba(16,47,42,.88));
+  z-index:1;
+  pointer-events:none;
+}
+.mizan-hero--cinematic .mizan-hero__inner{
+  position:relative;
+  z-index:2;
+}

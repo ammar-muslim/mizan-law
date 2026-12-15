@@ -607,3 +607,24 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-hero__focus .mizan-focus-index{color:#946b48!important}
 .mizan-hero__focus p{color:rgba(23,42,39,.85)!important}
 .mizan-hero__focus li,.mizan-hero__focus .mizan-focus-list div,.mizan-hero__focus small{color:#173d36!important}
+
+
+/* Responsive QA — 390px mobile / 820px tablet */
+@media(max-width:900px){
+  .mizan-hero__inner,.mizan-hero__grid,.mizan-hero__copy,.mizan-hero__visual{min-width:0;max-width:100%}
+  .mizan-wa-widget{
+    right:14px!important;left:auto!important;
+    inset-inline-end:14px!important;inset-inline-start:auto!important;
+    bottom:max(14px,env(safe-area-inset-bottom))!important;
+    gap:0!important;
+  }
+  .mizan-wa-hint{display:none!important}
+  .mizan-wa-trigger{width:54px!important;height:54px!important}
+  .mizan-wa-popover{width:min(350px,calc(100vw - 28px))!important}
+}
+@media(max-width:560px){
+  .mizan-hero__top,.mizan-hero__bottom{min-width:0}
+  .mizan-hero__actions{align-items:stretch}
+  .mizan-hero__actions>*{max-width:100%;min-width:0}
+  .mizan-hero__focus{min-width:0;overflow-wrap:anywhere}
+}

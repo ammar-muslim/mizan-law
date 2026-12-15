@@ -601,3 +601,9 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-story__visual-bottom{
   color:rgba(243,241,233,.85)!important;
 }
+
+.mizan-hero__focus{background:rgba(246,243,235,.96)!important;background-image:none!important}
+.mizan-hero__focus h2{color:#123B34!important}
+.mizan-hero__focus .mizan-focus-index{color:#946b48!important}
+.mizan-hero__focus p{color:rgba(23,42,39,.85)!important}
+.mizan-hero__focus li,.mizan-hero__focus .mizan-focus-list div,.mizan-hero__focus small{color:#173d36!important}

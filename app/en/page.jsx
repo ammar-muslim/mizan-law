@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import WhatsApp from '../../components/WhatsApp';
-export const metadata={title:'Home'};
+export const metadata={title:{absolute:'Mizan & Partners — Legal Counsel'}};
 export default function HomeEn(){return <>
 <section className="mizan-hero mizan-hero--cinematic">
 <video className="mizan-hero__video" autoPlay muted loop playsInline preload="metadata" poster="https://images.pexels.com/videos/8061607/pexels-photo-8061607.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=627&amp;fit=crop&amp;w=1200" aria-hidden="true"><source src="https://videos.pexels.com/video-files/8061607/8061607-uhd_3840_2160_25fps.mp4" type="video/mp4"/></video>

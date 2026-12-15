@@ -37,7 +37,7 @@ export default function ScrollStory(){
    <div className="mizan-story__orbit" key={active}>
     <div className="mizan-story__orbit-ring ring-one"/><div className="mizan-story__orbit-ring ring-two"/>
     <div className="mizan-story__core"><span>{current.n}</span><b>{current.ar}</b></div>
-    <span className="mizan-story__orbit-dot dot-one"/><span className="mizan-story__orbit-dot dot-two"/>
+    <button type="button" className="mizan-story__orbit-dot dot-one" aria-label="الانتقال إلى مرحلة الفهم" onClick={()=>setActive(0)}/><button type="button" className="mizan-story__orbit-dot dot-two" aria-label="الانتقال إلى مرحلة المتابعة" onClick={()=>setActive(3)}/>
    </div>
    <div className="mizan-story__visual-bottom"><span>{current.en}</span><span className="mizan-story__progress"><i style={{width:((active+1)*25)+'%'}}/></span></div>
   </div>

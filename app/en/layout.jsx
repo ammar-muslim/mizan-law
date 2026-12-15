@@ -3,7 +3,6 @@ import LangSync from '../../components/LangSync';
 export const metadata = {
   title: { default: 'Mizan & Partners — Legal Counsel', template: '%s — Mizan & Partners' },
   description: 'Corporate, commercial, dispute and compliance counsel with a clear mandate and defined delivery.',
-  alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/en/' },
   openGraph: {
     title: 'Mizan & Partners — Legal Counsel',
     description: 'Corporate, commercial, dispute and compliance counsel with a clear mandate and defined delivery.',

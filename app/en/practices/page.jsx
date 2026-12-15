@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { practices } from '../../../lib/practices';
 import Reveal from '../../../components/Reveal';
 
-export const metadata = { title: 'Practice' };
+export const metadata = { title: 'Practice', alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/en/practices/' } };
 
 const blurb = {
   CORPORATE: 'Shareholder agreements, governance and the commercial contracts that decide how a company behaves on an ordinary day.',

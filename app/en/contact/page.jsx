@@ -4,7 +4,7 @@ import ContactForm from '../../../components/ContactForm';
 import Reveal from '../../../components/Reveal';
 import WhatsApp from '../../../components/WhatsApp';
 
-export const metadata = { title: 'Contact' };
+export const metadata = { title: 'Contact', alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/en/contact/' } };
 
 export default function ContactEn() {
   return (

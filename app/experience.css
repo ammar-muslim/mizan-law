@@ -569,3 +569,35 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-story__eyebrow{font-size:12px!important}
 .mizan-story__deliver{font-size:13px!important}
 @media(max-width:600px){.mizan-story__body{font-size:15px!important}}
+
+
+/* FINAL CONTRAST FIX — light Mizan story surface, dark copy, preserved dark method panel */
+.mizan-story-section{
+  background:linear-gradient(135deg,#e8eee8,#f2f0e8 58%,#f7f4ec)!important;
+  color:#173d36!important;
+}
+.mizan-story-heading .label,
+.mizan-story-heading .h2,
+.mizan-story-heading>div>h2,
+.mizan-story-heading>p{
+  color:#173d36!important;
+}
+.mizan-story__steps{color:#173d36!important}
+.mizan-story__step-copy h3,
+.mizan-story__step-copy .mizan-story__body,
+.mizan-story__step-copy .mizan-story__deliver b,
+.mizan-story__step-index span{
+  color:#173d36!important;
+}
+.mizan-story__step-copy .mizan-story__eyebrow,
+.mizan-story__step-copy .mizan-story__deliver span{
+  color:#946c4e!important;
+}
+.mizan-story__visual{
+  background:linear-gradient(125deg,#173d36,#102c27 72%)!important;
+  color:#f3f1e9!important;
+}
+.mizan-story__visual-top,
+.mizan-story__visual-bottom{
+  color:rgba(243,241,233,.85)!important;
+}

@@ -352,3 +352,7 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
   .mizan-hero__backdrop{display:none!important}
   .mizan-hero.mizan-hero--cinematic{background-image:linear-gradient(rgba(6,11,19,.90),rgba(6,11,19,.90)),url('/mizan-law/images/hero.jpg')!important}
 }
+
+/* Mizan /practices/: remove the extra shell spacing; retain the intended 40px index gap */
+.shell.pb-0{padding-bottom:0!important}
+#index.shell{padding-top:0!important}

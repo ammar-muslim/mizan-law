@@ -24,9 +24,6 @@ export const metadata = {
 export default function EnLayout({ children }) {
   return (
     <>
-      <script dangerouslySetInnerHTML={{
-        __html: "document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr';",
-      }} />
       <div dir="ltr" lang="en" className="text-start">
       <LangSync />
         {children}

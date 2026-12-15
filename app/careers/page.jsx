@@ -1,3 +1,3 @@
 import Link from 'next/link';
-export const metadata = { title: 'العمل معنا' };
+export const metadata = { title: 'العمل معنا' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/careers/' } };
 export default function Careers(){return <><section className="shell pt-12 lg:pt-16"><p className="label">CAREERS</p><h1 className="h1 mt-8">العمل معنا،<br/>عندما يتوفر الاحتياج.</h1><p className="lede mt-6 max-w-2xl">تُعلن الفرص المهنية هنا عند توفر شواغر محددة، مع توضيح المسؤوليات والمتطلبات وطريقة التقديم.</p></section><section className="shell mt-12 mb-16"><div className="mizan-role-card max-w-3xl"><span>OPEN POSITIONS</span><h2 className="h3 mt-3">لا توجد شواغر منشورة حاليًا.</h2><p className="body mt-3">يمكن متابعة الصفحة للاطلاع على الفرص الجديدة عند الإعلان عنها. لا تُقبل طلبات التوظيف على وظيفة غير منشورة.</p><Link href="/contact" className="btn-line mt-6">تواصل مع المكتب</Link></div></section></>}

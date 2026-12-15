@@ -1,5 +1,5 @@
 import Link from 'next/link';
-export const metadata={title:'معايير العمل'};
+export const metadata={title:'معايير العمل', alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/awards/' } };
 const principles=[
  ['وضوح التكليف','تحديد المسألة والمخرجات والمسؤوليات والأتعاب قبل بدء العمل.'],
  ['قراءة الوقائع','فحص المستندات وما ينقص من معلومات قبل تكوين الرأي.'],

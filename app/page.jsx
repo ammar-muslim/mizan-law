@@ -11,6 +11,7 @@ import ScrollStory from '../components/ScrollStory';
 import Reveal from '../components/Reveal';
 import WhatsApp from '../components/WhatsApp';
 
+export const metadata = { alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/' } };
 export default function Home() {
   return (
     <>

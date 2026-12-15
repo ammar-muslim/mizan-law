@@ -1,6 +1,6 @@
 import { site } from '../../lib/site';
 
-export const metadata = { title: 'سياسة الخصوصية' };
+export const metadata = { title: 'سياسة الخصوصية' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/privacy/' } };
 
 const blocks = [
   { h: 'ما نجمعه', p: 'الاسم وبيانات التواصل ومحتوى الرسالة التي ترسلها إلينا عبر البريد أو واتساب، والمستندات التي تشاركها في نطاق تكليف قائم. لا نجمع بيانات دفع على هذا الموقع ولا نستخدم أدوات تتبّع إعلانية.' },

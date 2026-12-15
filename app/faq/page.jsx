@@ -3,7 +3,7 @@ import { faqs } from '../../lib/faq';
 import Reveal from '../../components/Reveal';
 import Accordion from '../../components/Accordion';
 
-export const metadata = { title: 'أسئلة شائعة' };
+export const metadata = { title: 'أسئلة شائعة' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/faq/' } };
 
 export default function Faq() {
   return (

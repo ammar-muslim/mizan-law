@@ -3,7 +3,7 @@ const arNum = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
 import { articles } from '../../lib/data';
 import Reveal from '../../components/Reveal';
 
-export const metadata = { title: 'مقالات' };
+export const metadata = { title: 'مقالات' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/insights/' } };
 
 export default function Insights() {
   return (

@@ -2,7 +2,7 @@ import { site } from '../../lib/site';
 import ContactForm from '../../components/ContactForm';
 import WhatsApp from '../../components/WhatsApp';
 
-export const metadata = { title: 'تواصل' };
+export const metadata = { title: 'تواصل' , alternates: { canonical: 'https://ammar-muslim.github.io/mizan-law/contact/' } };
 
 export default function Contact() {
   return (

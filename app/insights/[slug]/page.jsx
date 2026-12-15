@@ -17,7 +17,8 @@ export function generateStaticParams() { return articles.map((a) => ({ slug: a.s
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const a = articles.find((x) => x.slug === slug);
-  return { title: a ? a.title : 'مقال', description: a ? a.excerpt : '' };
+  const url = `https://ammar-muslim.github.io/mizan-law/insights/${slug}/`;
+  return { title: a ? a.title : 'مقال', description: a ? a.excerpt : '', alternates: { canonical: url } };
 }
 
 export default async function Article({ params }) {

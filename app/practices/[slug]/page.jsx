@@ -12,7 +12,8 @@ export function generateStaticParams() { return practices.map((p) => ({ slug: p.
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = practices.find((x) => x.slug === slug);
-  return { title: p ? p.title : 'مجال', description: p ? p.tagline : '' };
+  const url = `https://ammar-muslim.github.io/mizan-law/practices/${slug}/`;
+  return { title: p ? p.title : 'مجال', description: p ? p.tagline : '', alternates: { canonical: url } };
 }
 
 export default async function Practice({ params }) {

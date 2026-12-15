@@ -23,10 +23,11 @@ export default function Home() {
           loop
           playsInline
           preload="metadata"
-          poster={img('hero.jpg')}
+          poster={img('poster-ar.jpg')}
           aria-hidden="true"
         >
-          <source src="https://www.pexels.com/download/video/8731230/" type="video/mp4" />
+          <source src="/mizan-law/videos/hero-ar-480.mp4" type="video/mp4" media="(max-width: 640px)" />
+          <source src="/mizan-law/videos/hero-ar-720.mp4" type="video/mp4" />
         </video>
         <div className="mizan-hero__shade" aria-hidden="true" />
         <div className="mizan-hero__inner shell">

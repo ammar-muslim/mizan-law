@@ -150,7 +150,7 @@ export default function Home() {
           <Reveal className="lg:col-span-8">
             <Link href={`/insights/${articles[0].slug}`} className="group block">
               <div className="aspect-[16/10] overflow-hidden bg-ink/5">
-                <img src={img('library')} alt="" className="h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.03]" />
+                <img src={img('library')} alt="مبنى مكتبي حجري بواجهة زجاجية وأشجار نخيل — صورة تعبيرية لمقر عمل" className="h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.03]" />
               </div>
               <div className="mt-6">
                 <p className="label mb-3">{articles[0].kicker} · {articles[0].date}</p>

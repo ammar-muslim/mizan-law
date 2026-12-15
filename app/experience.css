@@ -285,8 +285,12 @@ footer a{transition:color .3s,transform .3s!important}footer a:hover{color:#e5bd
 .mizan-story__orbit-ring.ring-two{inset:21%;border-style:dashed;border-color:rgba(243,241,233,.28);animation-direction:reverse;animation-duration:32s}
 .mizan-story__core{width:42%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#bd8b67,#9c694b);border:8px solid rgba(243,241,233,.1);box-shadow:0 0 0 15px rgba(185,130,93,.09),0 20px 40px rgba(0,0,0,.2);color:#fff}
 .mizan-story__core span{font:500 clamp(2rem,4vw,3rem) 'DM Sans',sans-serif;letter-spacing:-.08em}.mizan-story__core b{font:600 1rem 'Alexandria',sans-serif}
-.mizan-story__orbit-dot{position:absolute;width:13px;height:13px;border-radius:50%;background:#e5bd9c;box-shadow:0 0 0 7px rgba(229,189,156,.1)}
-.mizan-story__orbit-dot.dot-one{top:15%;right:25%}.mizan-story__orbit-dot.dot-two{bottom:18%;left:23%;width:8px;height:8px}
+.mizan-story__orbit-dot{position:absolute;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;background:transparent;appearance:none;cursor:pointer}
+.mizan-story__orbit-dot:before{content:"";display:block;width:13px;height:13px;border-radius:50%;background:#e5bd9c;box-shadow:0 0 0 7px rgba(229,189,156,.1)}
+.mizan-story__orbit-dot.dot-one{top:calc(15% - 15.5px);right:calc(25% - 15.5px)}
+.mizan-story__orbit-dot.dot-two{bottom:calc(18% - 18px);left:calc(23% - 18px)}
+.mizan-story__orbit-dot.dot-two:before{width:8px;height:8px}
+.mizan-story__orbit-dot:focus-visible{outline:2px solid #e5bd9c;outline-offset:2px;border-radius:50%}
 .mizan-story__visual-bottom{gap:1rem}.mizan-story__progress{height:2px;flex:1;background:rgba(243,241,233,.2);overflow:hidden}.mizan-story__progress i{display:block;height:100%;background:#e5bd9c;transition:width .6s var(--mizan-ease)}
 .mizan-story__steps{position:relative;padding-inline-start:1.3rem}.mizan-story__steps:before{content:"";position:absolute;top:1.3rem;bottom:2rem;inset-inline-start:1.15rem;width:1px;background:rgba(23,61,54,.16)}
 .mizan-story__step{position:relative;display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:1.2rem;min-height:340px;padding:1.2rem 0 3.2rem;opacity:.52;transition:opacity .6s,transform .6s var(--mizan-ease)}

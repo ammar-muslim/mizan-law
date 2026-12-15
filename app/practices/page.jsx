@@ -10,7 +10,7 @@ export const metadata = { title: 'مجالات العمل' };
 export default function Practices() {
   return (
     <>
-      <section className="shell pt-12 lg:pt-16 pb-0">
+      <section className="shell pt-12 lg:pt-16 pb-0" style={{ paddingBottom: 0 }}>
         <p className="label">Index of Practice</p>
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -25,7 +25,7 @@ export default function Practices() {
         </div>
       </section>
 
-      <section id="index" className="shell mt-10 scroll-mt-24">
+      <section id="index" className="shell mt-10 scroll-mt-24" style={{ paddingTop: 0 }}>
         <PracticeIndex />
       </section>
 

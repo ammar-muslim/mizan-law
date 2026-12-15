@@ -15,7 +15,18 @@ export default function Home() {
   return (
     <>
       <section className="mizan-hero mizan-hero--cinematic">
-        <img className="mizan-hero__backdrop" src={img('hero.jpg')} alt="" aria-hidden="true" />
+        <video
+          className="mizan-hero__backdrop"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster={img('hero.jpg')}
+          aria-hidden="true"
+        >
+          <source src="https://www.pexels.com/download/video/8731230/" type="video/mp4" />
+        </video>
         <div className="mizan-hero__shade" aria-hidden="true" />
         <div className="mizan-hero__inner shell">
           <div className="mizan-hero__top">

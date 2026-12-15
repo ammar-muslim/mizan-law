@@ -33,7 +33,7 @@
   .btn-line { @apply btn text-ink hover:bg-ink hover:text-paper; }
   .btn-quiet { @apply inline-flex items-center gap-2 text-[13.5px] text-ink/70 transition-colors hover:text-copper; }
 
-  .num { @apply font-display; line-height: 1; color: #A77B5B; }
+  .num { @apply font-display; line-height: 1; color: #8C664B; }
   .hair-t { @apply border-t border-ink/15; }
   .hair-b { @apply border-b border-ink/15; }
   .caption { @apply mt-3 flex items-start gap-2 font-mono text-[10.5px] uppercase; letter-spacing: 0.14em; color: #173D369E; }
@@ -58,9 +58,9 @@
 .idx-row:hover { padding-top: 2.1rem; padding-bottom: 2.1rem; }
 .idx-top { display: flex; align-items: baseline; gap: .9rem; }
 .idx-title { transition: color .3s, transform .5s cubic-bezier(.16,.84,.44,1); }
-.idx-row:hover .idx-title { color: #A77B5B; transform: translateX(-4px); }
+.idx-row:hover .idx-title { color: #8C664B; transform: translateX(-4px); }
 .idx-dots { flex: 1; border-bottom: 1px dotted rgba(24,24,24,.28); transform: translateY(-.35rem); }
-.idx-n { color: #A77B5B; opacity: .55; transition: opacity .3s; }
+.idx-n { color: #8C664B; opacity: .55; transition: opacity .3s; }
 .idx-row:hover .idx-n { opacity: 1; }
 .idx-sub { display: block; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .5s ease, opacity .4s ease; }
 .idx-row:hover .idx-sub { max-height: 5rem; opacity: 1; }
@@ -68,17 +68,17 @@
 /* signature: file path */
 .path-rail { position: relative; }
 .path-track { position: absolute; top: 13px; left: 0; right: 0; height: 1px; background: rgba(24,24,24,.18); }
-.path-fill { position: absolute; inset-inline-start: 0; top: 0; height: 1px; background: #A77B5B; transition: width .55s cubic-bezier(.2,.7,.2,1); }
+.path-fill { position: absolute; inset-inline-start: 0; top: 0; height: 1px; background: #8C664B; transition: width .55s cubic-bezier(.2,.7,.2,1); }
 .path-steps { display: flex; gap: .25rem; overflow-x: auto; scrollbar-width: none; }
 .path-steps::-webkit-scrollbar { display: none; }
 .path-step { flex: 1 0 auto; min-width: 8rem; padding-top: 2.1rem; text-align: start; position: relative; }
 .path-num { display: block; font-family: var(--font-display); font-size: 18px; color: rgba(24,24,24,.45); transition: color .3s; }
 .path-step::before { content: ''; position: absolute; top: 9px; inset-inline-start: 0; width: 9px; height: 9px; border: 1px solid rgba(24,24,24,.35); background: #FFFFFF; border-radius: 50%; transition: all .35s; }
-.path-step.is-past::before, .path-step.is-on::before { background: #A77B5B; border-color: #A77B5B; }
+.path-step.is-past::before, .path-step.is-on::before { background: #8C664B; border-color: #8C664B; }
 .path-step.is-on::before { box-shadow: 0 0 0 4px rgba(122,31,50,.18); }
 .path-title { display: block; margin-top: .4rem; font-size: 14.5px; color: rgba(24,24,24,.62); transition: color .3s; }
 .path-step.is-on .path-title, .path-step:hover .path-title { color: #173D36; }
-.path-step.is-on .path-num { color: #A77B5B; }
+.path-step.is-on .path-num { color: #8C664B; }
 .path-panel { margin-top: 2.5rem; border-top: 1px solid rgba(24,24,24,.18); padding-top: 2rem; animation: pathIn .5s ease both; }
 @keyframes pathIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
@@ -94,7 +94,7 @@
 
 .skip-link { position: fixed; inset-inline-start: 1rem; top: -4rem; z-index: 100; background: #173D36; color: #FFFFFF; padding: .6rem 1rem; font-size: 13px; transition: top .25s; }
 .skip-link:focus { top: 1rem; }
-:focus-visible { outline: 2px solid #A77B5B; outline-offset: 3px; }
+:focus-visible { outline: 2px solid #8C664B; outline-offset: 3px; }
 
 /* marquee */
 .marquee { overflow: hidden; position: relative; }
@@ -102,7 +102,7 @@
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee-row { display: flex; align-items: center; }
 .marquee-item { display: inline-flex; align-items: center; gap: .8rem; padding-inline: 1.9rem; white-space: nowrap; }
-.marquee-dot { display: inline-block; width: 4px; height: 4px; background: #A77B5B; }
+.marquee-dot { display: inline-block; width: 4px; height: 4px; background: #8C664B; }
 @keyframes marqueeMove { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
 .marquee-static .marquee-track { animation: none; }
 

@@ -6,7 +6,7 @@ module.exports = {
       colors: {
         ink: '#173D36',
         paper: '#F3F1E9',
-        copper: '#B9825D',
+        copper: '#956240',
         copper2: '#285B50',
       },
       fontFamily: {

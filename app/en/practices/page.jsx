@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { practices } from '../../../lib/practices';
 import Reveal from '../../../components/Reveal';
 
-export const metadata = { title: 'Practice Areas' };
+export const metadata = { title: 'Practice' };
 
 const blurb = {
   CORPORATE: 'Shareholder agreements, governance and the commercial contracts that decide how a company behaves on an ordinary day.',

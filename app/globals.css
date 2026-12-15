@@ -381,3 +381,37 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 @media(prefers-reduced-motion:reduce){
   .mizan-hero__focus h2,.mizan-hero__focus>p,.mizan-hero__focus .mizan-focus-list>div{transition:none!important}
 }
+
+
+/* Mizan hero focus panel: enforce readable contrast over the hero photograph. */
+.mizan-hero__focus{
+  background:rgba(246,243,235,.96)!important;
+  color:#172a27!important;
+  border:1px solid rgba(18,59,52,.22)!important;
+  box-shadow:0 22px 56px rgba(7,24,21,.2),inset 0 1px 0 rgba(255,255,255,.72)!important;
+  -webkit-backdrop-filter:blur(16px)!important;
+  backdrop-filter:blur(16px)!important;
+}
+.mizan-hero__focus .mizan-focus-index{
+  color:#805333!important;
+}
+.mizan-hero__focus h2{
+  color:#123b34!important;
+}
+.mizan-hero__focus>p{
+  color:#263b36!important;
+}
+.mizan-hero__focus .mizan-focus-list{
+  border-top-color:rgba(18,59,52,.24)!important;
+}
+.mizan-hero__focus .mizan-focus-list>div{
+  color:#172a27!important;
+  border-bottom-color:rgba(18,59,52,.2)!important;
+}
+.mizan-hero__focus .mizan-focus-list b,
+.mizan-hero__focus .mizan-focus-list i{
+  color:#805333!important;
+}
+.mizan-hero__focus .mizan-focus-foot{
+  color:#40534d!important;
+}

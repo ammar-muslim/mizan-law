@@ -678,3 +678,24 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
  .mizan-case-note{padding-top:2.5rem!important}
 }
 
+
+
+/* Mobile WhatsApp preview: minimum 44px hit targets without changing visuals */
+@media(max-width:900px){
+  .mizan-wa-close{
+    position:relative;
+  }
+  .mizan-wa-close::after{
+    content:"";
+    position:absolute;
+    inset:-7px;
+  }
+  .mizan-wa-choices button{
+    position:relative;
+  }
+  .mizan-wa-choices button::after{
+    content:"";
+    position:absolute;
+    inset:-1px 0;
+  }
+}

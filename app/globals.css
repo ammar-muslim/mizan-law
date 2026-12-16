@@ -356,3 +356,5 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 /* Mizan /practices/: remove the extra shell spacing; retain the intended 40px index gap */
 .shell.pb-0{padding-bottom:0!important}
 #index.shell{padding-top:0!important}
+/* WCAG 2.5.8: list links at least 24px tall */
+li > a[class*="text-copper"], li > a[class*="transition-colors"]{display:inline-block;padding-block:5px}

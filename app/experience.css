@@ -724,3 +724,5 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 /* WCAG AA contrast for faint labels */
 .path-step-hint{color:rgba(35,72,62,.78)!important}
 .mizan-hero--cinematic .mizan-hero__index b{color:rgba(255,255,255,.45)!important}
+
+.path-step.is-on .path-step-hint{color:#fff!important}

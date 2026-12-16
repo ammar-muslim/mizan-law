@@ -15,13 +15,13 @@ export default function Footer() {
       <div className="shell grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3 text-copper"><Mark size={34} /><p className="display text-[32px] leading-none text-paper">{site.name}</p></div>
-          <p dir="ltr" className="mt-3 text-start font-mono text-[9px] uppercase tracking-[0.24em] text-paper/40">Mizan &amp; Partners · Legal Counsel</p>
+          <p dir="ltr" className="mt-3 text-start font-mono text-[12px] uppercase tracking-[0.24em] text-paper/40">Mizan &amp; Partners · Legal Counsel</p>
           <p className="mt-6 max-w-xs text-[13.5px] leading-[2] text-paper/55">
             {en ? 'Legal counsel for companies and investors across transactions, disputes and compliance.' : 'مساندة قانونية للشركات والمستثمرين في المعاملات والمنازعات والامتثال.'}
           </p>
         </div>
         <div className="lg:col-span-3">
-          <p className="mb-5 text-[11.5px] text-copper">{en ? 'Practice Areas' : 'المجالات'}</p>
+          <p className="mb-5 text-[12px] text-copper">{en ? 'Practice Areas' : 'المجالات'}</p>
           <ul className="space-y-2.5 text-[13.5px] text-paper/60">
             {practices.slice(0, 6).map((p) => (
               <li key={p.slug}><Link href={en ? '/en/practices' : `/practices/${p.slug}`} className="transition-colors hover:text-copper">{en ? practiceNamesEn[p.slug] : p.title}</Link></li>
@@ -30,11 +30,11 @@ export default function Footer() {
           </ul>
         </div>
         <div className="lg:col-span-3">
-          <p className="mb-5 text-[11.5px] text-copper">{en ? 'Scope & jurisdiction' : 'نطاق العمل'}</p>
+          <p className="mb-5 text-[12px] text-copper">{en ? 'Scope & jurisdiction' : 'نطاق العمل'}</p>
           <p className="max-w-[22rem] text-[13px] leading-[2] text-paper/55">{en ? 'The relevant jurisdiction and service scope are determined by the matter, its location and the applicable rules.' : 'يُحدد الاختصاص ونطاق الخدمة بحسب طبيعة المسألة ومكانها والأنظمة ذات الصلة.'}</p>
         </div>
         <div className="lg:col-span-2">
-          <p className="mb-5 text-[11.5px] text-copper">{en ? 'Contact' : 'تواصل'}</p>
+          <p className="mb-5 text-[12px] text-copper">{en ? 'Contact' : 'تواصل'}</p>
           <ul className="space-y-3 text-[13px] text-paper/55">
             <li>{site.email}</li>
             {en ? (
@@ -58,7 +58,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-paper/10">
-        <div className="shell flex flex-col gap-3 pb-28 pt-5 text-[11px] sm:pb-24 sm:pt-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell flex flex-col gap-3 pb-28 pt-5 text-[12px] sm:pb-24 sm:pt-5 text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <p>{en ? '© 2026 Mizan & Partners' : `© ٢٠٢٦ ${site.legal}`}</p>
           <p className="flex items-center gap-3">
             <span>{en ? 'Saudi Arabia · Scope by matter' : 'نطاق العمل بحسب الاختصاص'}</span>

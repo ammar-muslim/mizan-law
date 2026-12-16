@@ -30,7 +30,7 @@ export default async function Article({ params }) {
       <ReadingProgress />
       <article>
         <header className="shell pt-10">
-          <div className="flex items-center gap-3 text-[11.5px] text-ink/60">
+          <div className="flex items-center gap-3 text-[12px] text-ink/60">
             <Link href="/insights" className="hover:text-copper">مقالات</Link><span className="text-ink/20">/</span><span>{a.kicker}</span>
           </div>
           <div className="mt-8 grid gap-10 lg:grid-cols-12">
@@ -40,8 +40,8 @@ export default async function Article({ params }) {
           </div>
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-2 border-y border-ink/15 py-4 text-[12px] text-ink/65">
             <span>{a.author}</span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em]">{a.date}</span>
-            <span className="whitespace-nowrap text-[11.5px] text-ink/60">{arNum(a.minutes)} دقائق قراءة</span>
+            <span className="font-mono text-[12px] uppercase tracking-[0.14em]">{a.date}</span>
+            <span className="whitespace-nowrap text-[12px] text-ink/60">{arNum(a.minutes)} دقائق قراءة</span>
           </div>
         </header>
 

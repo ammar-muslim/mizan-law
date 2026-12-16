@@ -214,7 +214,7 @@ export default function Home() {
                 <Link href="/contact" className="btn-solid">تواصل معنا</Link>
                 <WhatsApp variant="inline" />
               </div>
-              <p className="text-[11.5px] leading-[1.9] text-ink/60">تُراجع المعلومات الأولية، ثم يُحدد نطاق العمل والأتعاب كتابةً قبل البدء.</p>
+              <p className="text-[12px] leading-[1.9] text-ink/60">تُراجع المعلومات الأولية، ثم يُحدد نطاق العمل والأتعاب كتابةً قبل البدء.</p>
             </div>
           </div>
         </div>

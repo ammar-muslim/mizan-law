@@ -15,7 +15,7 @@
 @layer components {
   .shell { @apply mx-auto w-full max-w-shell px-6 sm:px-10 lg:px-14; }
   .rule { @apply h-px w-full bg-ink/15; }
-  .label { @apply font-mono text-[10.5px] uppercase; letter-spacing: 0.16em; color: #173D36B8; }
+  .label { @apply font-mono text-[12px] uppercase; letter-spacing: 0.16em; color: #173D36B8; }
   .label-ar { @apply text-[12px] text-ink/70; }
 
   .display { @apply font-display2; line-height: 1.45; letter-spacing: 0; }
@@ -36,7 +36,7 @@
   .num { @apply font-display; line-height: 1; color: #8C664B; }
   .hair-t { @apply border-t border-ink/15; }
   .hair-b { @apply border-b border-ink/15; }
-  .caption { @apply mt-3 flex items-start gap-2 font-mono text-[10.5px] uppercase; letter-spacing: 0.14em; color: #173D369E; }
+  .caption { @apply mt-3 flex items-start gap-2 font-mono text-[12px] uppercase; letter-spacing: 0.14em; color: #173D369E; }
   .prose > p { @apply body mb-6; }
   .prose > h2 { @apply h3 mt-14 mb-4; }
   .prose > h3 { @apply h4 mt-10 mb-3; }

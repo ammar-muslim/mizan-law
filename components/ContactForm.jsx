@@ -50,7 +50,7 @@ export default function ContactForm({ en = false }) {
       {!ready ? (
         <div className="flex flex-wrap items-center gap-6">
           <button type="submit" className="btn-solid w-full sm:w-auto">{en ? 'Prepare the message' : 'جهّز الرسالة'}</button>
-          <p className="text-[11.5px] text-ink/65">{en ? 'Nothing is stored on this site. You send the message yourself from your own WhatsApp or email.' : 'لا يُخزَّن شيء على هذا الموقع. أنت من يرسل الرسالة من واتساب أو بريدك.'}</p>
+          <p className="text-[12px] text-ink/65">{en ? 'Nothing is stored on this site. You send the message yourself from your own WhatsApp or email.' : 'لا يُخزَّن شيء على هذا الموقع. أنت من يرسل الرسالة من واتساب أو بريدك.'}</p>
         </div>
       ) : (
         <div className="border border-ink/20 p-6">

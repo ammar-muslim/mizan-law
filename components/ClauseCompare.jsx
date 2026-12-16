@@ -51,7 +51,7 @@ export default function ClauseCompare() {
         <div className="lg:col-span-7">
           <p className={`text-[15.5px] leading-[2.1] ${k === 'weak' ? 'text-ink/60' : 'text-ink'}`}>{v.text}</p>
           {k === 'weak' && (
-            <p className="mt-4 text-[11px] text-copper2">ما ينقص هذه الصياغة</p>
+            <p className="mt-4 text-[12px] text-copper2">ما ينقص هذه الصياغة</p>
           )}
         </div>
         <div className="lg:col-span-5">

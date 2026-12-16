@@ -24,7 +24,7 @@ export default async function Practice({ params }) {
   return (
     <>
       <section className="shell pt-8 lg:pt-10">
-        <div className="flex items-center gap-3 text-[11.5px] text-ink/60">
+        <div className="flex items-center gap-3 text-[12px] text-ink/60">
           <Link href="/practices" className="hover:text-copper">المجالات</Link>
           <span className="text-ink/20">/</span>
           <span>{p.en}</span>

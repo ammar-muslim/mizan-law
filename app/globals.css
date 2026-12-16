@@ -180,7 +180,7 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3{font-family:'Noto Serif Arabic','Amiri',serif}
 .mizan-hero__image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,24,21,.48))}
 .mizan-hero__image img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);filter:saturate(.72) contrast(1.04)}
 .mizan-hero__image:hover img{transform:scale(1.04)}
-.mizan-hero__image-label{position:absolute;z-index:1;bottom:1rem;inset-inline-start:1.2rem;color:white;font:10px 'IBM Plex Mono',monospace;letter-spacing:.14em}
+.mizan-hero__image-label{position:absolute;z-index:1;bottom:1rem;inset-inline-start:1.2rem;color:white;font:12px 'IBM Plex Mono',monospace;letter-spacing:.14em}
 .mizan-hero__seal{position:absolute;top:0;inset-inline-end:-.4rem;width:112px;height:112px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#bd8657;color:#fff;box-shadow:0 14px 35px rgba(18,59,52,.18);transform:rotate(8deg)}
 .mizan-hero__seal span{font-family:'Noto Serif Arabic',serif;font-size:1.5rem;font-weight:700}
 .mizan-hero__seal b{font-size:0.75rem;font-weight:400}

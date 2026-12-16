@@ -44,8 +44,8 @@ h1,h2,h3,h4,.display,.h1,.h2,.h3,.h4,.font-display,.font-display2{font-family:'A
 .mizan-hero__image-label{position:absolute;z-index:1;bottom:.8rem;inset-inline-start:1rem;color:#fff;font:9px 'IBM Plex Mono',monospace;letter-spacing:.14em}
 .mizan-hero__seal{position:absolute;top:-.1rem;inset-inline-end:-.25rem;width:94px;height:94px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--mizan-copper);color:#fff;border:5px solid var(--mizan-paper);box-shadow:0 14px 35px rgba(18,59,52,.18);animation:sealFloat 6s ease-in-out infinite}
 .mizan-hero__seal span{font-family:'Alexandria',sans-serif;font-size:1.25rem;font-weight:700}
-.mizan-hero__seal b{font-size:.48rem;font-weight:400}
-.mizan-hero__note{position:absolute;bottom:0;inset-inline-start:0;display:flex;gap:1rem;background:var(--mizan-green);color:#fff;padding:.7rem .9rem;font-size:.62rem;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.mizan-hero__seal b{font-size:0.75rem;font-weight:400}
+.mizan-hero__note{position:absolute;bottom:0;inset-inline-start:0;display:flex;gap:1rem;background:var(--mizan-green);color:#fff;padding:.7rem .9rem;font-size:0.75rem;box-shadow:0 12px 30px rgba(0,0,0,.12)}
 .mizan-hero__note span:first-child{color:#e1bd9b;font-family:'IBM Plex Mono',monospace}
 .label{letter-spacing:.13em;color:var(--mizan-green-2)}
 .h1{font-size:clamp(2.5rem,5vw,4.8rem);line-height:1.4}
@@ -647,7 +647,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-hero--cinematic .mizan-hero__index b{font:500 clamp(2rem,4vw,3.4rem)/1 'Noto Serif Arabic',serif;color:rgba(255,255,255,.28)}
 .mizan-hero--cinematic .mizan-hero__index span{font-size:.9rem}
 @media(max-width:900px){.mizan-hero--cinematic .mizan-hero__grid{grid-template-columns:1fr;gap:1rem}.mizan-hero--cinematic .mizan-hero__index{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;justify-self:stretch}.mizan-hero--cinematic .mizan-hero__index>div{display:grid;gap:.25rem}.mizan-hero--cinematic .mizan-hero__index b{font-size:1.8rem}}
-@media(max-width:600px){.mizan-hero--cinematic .mizan-hero__inner{padding-block:8px .85rem}.mizan-hero--cinematic .mizan-hero__grid{padding-block:.75rem}.mizan-hero--cinematic .mizan-title{font-size:clamp(2.4rem,10.5vw,3.5rem);line-height:1.3}.mizan-hero--cinematic .mizan-hero__actions{margin-top:.9rem}.mizan-hero--cinematic .mizan-hero__index span{font-size:.72rem;line-height:1.5}.mizan-hero--cinematic .mizan-hero__bottom{padding-top:.65rem}}
+@media(max-width:600px){.mizan-hero--cinematic .mizan-hero__inner{padding-block:8px .85rem}.mizan-hero--cinematic .mizan-hero__grid{padding-block:.75rem}.mizan-hero--cinematic .mizan-title{font-size:clamp(2.4rem,10.5vw,3.5rem);line-height:1.3}.mizan-hero--cinematic .mizan-hero__actions{margin-top:.9rem}.mizan-hero--cinematic .mizan-hero__index span{font-size:0.75rem;line-height:1.5}.mizan-hero--cinematic .mizan-hero__bottom{padding-top:.65rem}}
 
 
 /* Keep the floating WhatsApp widget clear of the Mizan contents index on desktop. */

@@ -720,3 +720,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 .mizan-wa-close::after{content:"";position:absolute;inset:-7px;min-height:44px;min-width:44px}
 .mizan-hero__bottom a{position:relative}
 .mizan-hero__bottom a::after{content:"";position:absolute;inset:-10px -6px;min-height:44px}
+
+/* WCAG AA contrast for faint labels */
+.path-step-hint{color:rgba(35,72,62,.78)!important}
+.mizan-hero--cinematic .mizan-hero__index b{color:rgba(255,255,255,.45)!important}

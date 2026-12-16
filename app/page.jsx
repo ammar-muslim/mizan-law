@@ -82,7 +82,7 @@ export default function Home() {
             <Reveal>
               <p className="h2">
                 المكتب ليس مجموعة نصوص.
-                <span className="block text-ink/50">هو طريقة في قراءة الملف.</span>
+                <span className="block text-ink/70">هو طريقة في قراءة الملف.</span>
               </p>
             </Reveal>
           </div>

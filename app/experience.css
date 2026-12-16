@@ -652,7 +652,7 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
 
 /* Keep the floating WhatsApp widget clear of the Mizan contents index on desktop. */
 @media(min-width:768px){
-  .mizan-wa-widget{bottom:104px!important}
+  .mizan-wa-widget{bottom:max(24px,env(safe-area-inset-bottom))!important}
   #mizan-intro{padding-bottom:5.5rem!important}
 }
 .mizan-wa-hint{opacity:0;transform:translateX(10px);pointer-events:none;transition:opacity .3s,transform .3s!important}
@@ -699,3 +699,15 @@ main>section:first-child:not(.mizan-hero) .lede{max-width:62ch;line-height:2}
     inset:-1px 0;
   }
 }
+
+/* Method: static four-step grid */
+.mizan-method__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(23,61,54,.14);border:1px solid rgba(23,61,54,.14)}
+.mizan-method__card{background:#f7f4ec;padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.mizan-method__num{font-size:12px;letter-spacing:.12em;color:#9a6b3f}
+.mizan-method__eyebrow{margin:0;font-size:11.5px;letter-spacing:.06em;color:rgba(23,61,54,.62)}
+.mizan-method__card h3{margin:0;font-size:19px;line-height:1.5;color:#123c35}
+.mizan-method__body{margin:0;font-size:13.5px;line-height:1.9;color:rgba(23,61,54,.78)}
+.mizan-method__deliver{margin-top:auto;padding-top:.9rem;border-top:1px solid rgba(23,61,54,.12);font-size:12.5px;color:rgba(23,61,54,.8)}
+.mizan-method__deliver span{display:block;font-size:10.5px;letter-spacing:.08em;color:rgba(23,61,54,.55);margin-bottom:.25rem}
+@media(max-width:900px){.mizan-method__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mizan-method__grid{grid-template-columns:1fr}}
